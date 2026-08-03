@@ -508,6 +508,7 @@ Colours are resolved through a canvas rather than string-parsed; computed backgr
    `continuity/page.tsx` and `package.json` independently. Both survived, but a `git diff` review
    before commit is advisable, and shared `.next` collisions will recur while both run.
 4. **Dark mode has no visual-regression coverage**, same as light — the audit is scripted ad hoc.
-5. Dark mode was verified programmatically on every route and visually on the landing, operations and
-   bypass pages; the remaining routes were not screenshotted in dark.
+5. Dark mode was verified programmatically on every route and visually screenshotted on all six
+   (landing, operations, partners, continuity, settings, bypass) at desktop width. Dark was not
+   screenshotted at every mobile breakpoint — the programmatic audit covers those.
 6. All pass-1 and pass-2 risks that were not addressed here remain open.

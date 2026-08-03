@@ -95,6 +95,13 @@ const AUTHORITY_EVIDENCE_TYPES = [
   "court_order",
 ] as const;
 
+const MILESTONE_STATUS_LABELS = {
+  not_started: "Not started",
+  in_progress: "In progress",
+  blocked: "Blocked",
+  done: "Done",
+} as const;
+
 const EXTERNAL_STATUS_LABELS = {
   not_started: "Not started",
   requested: "Requested",
@@ -174,11 +181,14 @@ function blockers(
       owner: "Reviewer",
     });
   }
+  /* Only evidence the policy marks required can block. An optional supporting
+     document that is absent is not a risk, and listing it as one would train
+     people to ignore this table (§9, §63). */
   for (const missing of eventMissing) {
     list.push({
-      title: `Missing: ${missing.toLowerCase()}`,
+      title: `Missing: ${lowerFirst(missing)}`,
       consequence: "Escalation cannot proceed past evidence.",
-      action: `Request ${missing.toLowerCase()}`,
+      action: `Request ${lowerFirst(missing)}`,
       owner: "Reviewer",
     });
   }
@@ -256,7 +266,9 @@ export default async function BypassPage({
   const risks = blockers(
     bypassCase,
     event.conflicts,
-    event.missingEvidence,
+    /* A supported event's remaining gaps are optional corroboration, not
+       blockers — they only stop the case while it is unsupported. */
+    event.sufficientlySupported ? [] : event.missingEvidence,
     quorum.missing.map((m) => m.nextAction),
   );
 
@@ -347,10 +359,10 @@ export default async function BypassPage({
           </p>
 
           <div className="flex flex-wrap items-center gap-3 pt-1">
-            {/* Specific action labels are long by design (§23). Buttons default
-                to whitespace-nowrap, which would push the column past a 390px
-                viewport, so this one wraps and grows instead. */}
-            <Button className="h-auto min-h-11 py-2.5 text-left whitespace-normal">
+            {/* Specific action labels are long by design (§23). The button base
+                is `shrink-0 whitespace-nowrap`, which would push this column
+                past a 390px viewport, so this one wraps and shrinks instead. */}
+            <Button className="h-auto min-h-11 max-w-full shrink py-2.5 text-left whitespace-normal">
               {next.label}
               <ArrowRight className="size-4" aria-hidden />
             </Button>
@@ -476,7 +488,7 @@ export default async function BypassPage({
           description="Establishing what happened and establishing who may run or sell the company are separate questions. Orion never merges them."
         />
         <Surface pad="none" className="px-2 py-2">
-          <Table className="[&_td]:whitespace-normal">
+          <Table className="[&_td]:whitespace-normal min-w-[34rem]">
             <TableHeader>
               <TableRow>
                 <TableHead scope="col" className="w-1/3">
@@ -515,7 +527,7 @@ export default async function BypassPage({
           description="Only the minimum needed to decide. Orion does not request or store a diagnosis, treatment notes, or any clinical record."
         />
         <Surface pad="none" className="px-2 py-2">
-          <Table className="[&_td]:whitespace-normal">
+          <Table className="[&_td]:whitespace-normal min-w-[34rem]">
             <TableHeader>
               <TableRow>
                 <TableHead scope="col" className="w-1/4">
@@ -609,7 +621,7 @@ export default async function BypassPage({
           description="Confirmers attest to what they observed, disclose what they stand to gain, and can always abstain."
         />
         <Surface pad="none" className="px-2 py-2">
-          <Table className="[&_td]:whitespace-normal">
+          <Table className="[&_td]:whitespace-normal min-w-[34rem]">
             <TableHeader>
               <TableRow>
                 <TableHead scope="col">Person</TableHead>
@@ -823,7 +835,7 @@ export default async function BypassPage({
                 Preparation checklist
               </h3>
               <div className="rounded-inset bg-surface-muted px-2 py-2">
-                <Table className="[&_td]:whitespace-normal">
+                <Table className="[&_td]:whitespace-normal min-w-[34rem]">
                   <TableHeader>
                     <TableRow>
                       <TableHead scope="col">Step</TableHead>
@@ -865,7 +877,7 @@ export default async function BypassPage({
                                     : "neutral"
                             }
                           >
-                            {m.status.replace(/_/g, " ")}
+                            {MILESTONE_STATUS_LABELS[m.status]}
                           </StatusBadge>
                         </TableCell>
                       </TableRow>
@@ -936,7 +948,7 @@ export default async function BypassPage({
           </Surface>
         ) : (
           <Surface pad="none" className="px-2 py-2">
-            <Table className="[&_td]:whitespace-normal">
+            <Table className="[&_td]:whitespace-normal min-w-[34rem]">
               <TableHeader>
                 <TableRow>
                   <TableHead scope="col" className="w-2/5">
@@ -990,7 +1002,7 @@ export default async function BypassPage({
           description="Every consequential action, including the ones Orion refused."
         />
         <Surface pad="none" className="px-2 py-2">
-          <Table className="[&_td]:whitespace-normal">
+          <Table className="[&_td]:whitespace-normal min-w-[34rem]">
             <TableHeader>
               <TableRow>
                 <TableHead scope="col" className="w-24">
@@ -1075,7 +1087,7 @@ function CapabilityTable({
         </Surface>
       ) : (
         <Surface pad="none" className="px-2 py-2">
-          <Table className="[&_td]:whitespace-normal">
+          <Table className="[&_td]:whitespace-normal min-w-[34rem]">
             <TableHeader>
               <TableRow>
                 <TableHead scope="col" className="w-2/5">
