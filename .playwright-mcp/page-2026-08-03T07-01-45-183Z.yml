@@ -1,0 +1,74 @@
+- generic:
+  - generic [active]:
+    - generic [ref=f49e3]:
+      - generic [ref=f49e4]:
+        - navigation [ref=f49e6]:
+          - button [disabled] [ref=f49e7]:
+            - img "previous" [ref=f49e8]
+          - generic [ref=f49e10]:
+            - generic [ref=f49e11]: 1/
+            - text: "1"
+          - button [disabled] [ref=f49e12]:
+            - img "next" [ref=f49e13]
+        - link "Next.js 15.5.22 (outdated) Turbopack" [ref=f49e16] [cursor=pointer]:
+          - /url: https://nextjs.org/docs/messages/version-staleness
+          - generic "An outdated version detected (latest is 16.2.12), upgrade is highly recommended!" [ref=f49e19]: Next.js 15.5.22 (outdated)
+          - generic [ref=f49e20]: Turbopack
+      - dialog "Build Error" [ref=f49e22]:
+        - generic [ref=f49e25]:
+          - generic [ref=f49e26]:
+            - generic [ref=f49e27]:
+              - generic [ref=f49e28]: Build Error
+              - generic [ref=f49e30]:
+                - button "Copy Error Info" [ref=f49e31] [cursor=pointer]
+                - button "No related documentation found" [disabled] [ref=f49e34]
+                - link "Learn more about enabling Node.js inspector for server code with Chrome DevTools" [ref=f49e37] [cursor=pointer]:
+                  - /url: https://nextjs.org/docs/app/building-your-application/configuring/debugging#server-side-code
+            - paragraph [ref=f49e47]: Parsing ecmascript source code failed
+          - generic [ref=f49e49]:
+            - generic [ref=f49e51]:
+              - generic [ref=f49e56]: ./src/components/orion/dashboard-header.tsx (57:13)
+              - button "Open in editor" [ref=f49e57] [cursor=pointer]
+            - generic [ref=f49e62]:
+              - generic [ref=f49e63]: Parsing ecmascript source code failed
+              - generic [ref=f49e64]: 55 |
+              - generic [ref=f49e65]: surfaces placed on it, not as stacked bordered slabs. The page title is
+              - generic [ref=f49e66]: 56 |
+              - generic [ref=f49e67]: not repeated here — it is already the h1 immediately below (§29). */
+              - generic [ref=f49e68]: "}"
+              - text: ">"
+              - generic [ref=f49e69]: 57 |
+              - text: <header
+              - generic [ref=f49e70]: className
+              - text: =
+              - generic [ref=f49e71]: "\"bg-canvas/85 sticky top-0 z-20 flex h-16 shrink-0 items-center gap-2 px-4 backdrop-blur-sm sm:px-6\""
+              - text: ">"
+              - generic [ref=f49e72]: "|"
+              - text: ^^^^^^^^^
+              - generic [ref=f49e73]: 58 |
+              - text: <SidebarTrigger
+              - generic [ref=f49e74]: className
+              - text: ="-ml-1" />
+              - generic [ref=f49e75]: 59 |
+              - text: <span
+              - generic [ref=f49e76]: className
+              - text: ="sr-only"
+              - generic [ref=f49e77]: aria
+              - text: "-live=\"polite\">"
+              - generic [ref=f49e78]: 60 |
+              - generic [ref=f49e79]: "{current"
+              - text: "?."
+              - generic [ref=f49e80]: label
+              - text: "?? \"Dashboard\"}"
+              - generic [ref=f49e81]: "Expected ',', got 'className' Import trace: Server Component: ./src/components/orion/dashboard-header.tsx ./src/app/(dashboard)/layout.tsx"
+        - generic [ref=f49e82]:
+          - generic [ref=f49e83]: "1"
+          - generic [ref=f49e84]: "2"
+    - generic [ref=f49e89] [cursor=pointer]:
+      - button "Open Next.js Dev Tools" [ref=f49e90]
+      - button "Open issues overlay" [ref=f49e95]:
+        - generic [ref=f49e96]:
+          - generic [ref=f49e97]: "0"
+          - generic [ref=f49e98]: "1"
+        - generic [ref=f49e99]: Issue
+  - alert [ref=f49e100]

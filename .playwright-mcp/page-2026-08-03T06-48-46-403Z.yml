@@ -1,0 +1,1072 @@
+- generic [active] [ref=f1e1]:
+  - link [ref=f1e2] [cursor=pointer]:
+    - /url: "#"
+    - text: ___
+  - navigation "Main" [ref=f1e4]:
+    - generic [ref=f1e8]:
+      - generic [ref=f1e9]:
+        - button "close" [ref=f1e10] [cursor=pointer]
+        - generic [ref=f1e13]:
+          - paragraph [ref=f1e14]: "New: AI Token Spend Management — see, understand, and control your AI bill."
+          - link "Learn more" [ref=f1e15] [cursor=pointer]:
+            - /url: /ai-cost-monitoring
+      - generic [ref=f1e17]:
+        - generic [ref=f1e18]:
+          - link [ref=f1e21] [cursor=pointer]:
+            - /url: /
+            - img "Go to homepage" [ref=f1e22]
+          - list [ref=f1e29]:
+            - listitem [ref=f1e30]:
+              - button "Products" [ref=f1e31] [cursor=pointer]
+            - listitem [ref=f1e34]:
+              - button "Partners" [ref=f1e35] [cursor=pointer]
+            - listitem [ref=f1e38]:
+              - button "Solutions" [ref=f1e39] [cursor=pointer]
+            - listitem [ref=f1e42]:
+              - button "Resources" [ref=f1e43] [cursor=pointer]
+            - listitem [ref=f1e46]:
+              - link "Customers" [ref=f1e47] [cursor=pointer]:
+                - /url: /customers
+            - listitem [ref=f1e48]:
+              - link "Pricing" [ref=f1e49] [cursor=pointer]:
+                - /url: /pricing
+        - generic [ref=f1e51]:
+          - button [ref=f1e52] [cursor=pointer]:
+            - link "Sign in" [ref=f1e54]:
+              - /url: https://app.ramp.com/sign-in
+          - link "See a demo" [ref=f1e55] [cursor=pointer]:
+            - /url: /see-a-demo
+  - main [ref=f1e56]:
+    - generic [ref=f1e59]:
+      - generic [ref=f1e60]:
+        - generic [ref=f1e61]: "US corporate payments processed by Ramp:"
+        - img "0.8103671%" [ref=f1e64]:
+          - generic [ref=f1e66]:
+            - generic [ref=f1e67]: "0"
+            - generic [ref=f1e70]:
+              - generic [ref=f1e71]: .
+              - generic [ref=f1e73]: "8"
+              - generic [ref=f1e75]: "1"
+              - generic [ref=f1e77]: "0"
+              - generic [ref=f1e79]: "3"
+              - generic [ref=f1e81]: "6"
+              - generic [ref=f1e83]: "7"
+              - generic [ref=f1e85]: "1"
+          - generic [ref=f1e87]: "%"
+      - generic [ref=f1e90]:
+        - heading "Time is money. Save both." [level=1] [ref=f1e91]
+        - generic [ref=f1e92]:
+          - text: Cards, expenses, bill payments, and
+          - button [ref=f1e93] [cursor=pointer]:
+            - generic [ref=f1e94]:
+              - text: banking
+              - superscript [ref=f1e95]: "*"
+          - text: – in the blink of AI.
+      - generic [ref=f1e98]:
+        - generic [ref=f1e99]: Email
+        - textbox "Enter your work email" [ref=f1e102]:
+          - /placeholder: What’s your work email?
+        - button "Get started for free" [ref=f1e104] [cursor=pointer]
+    - generic [ref=f1e108]:
+      - generic [ref=f1e111]:
+        - generic [ref=f1e114]:
+          - generic [ref=f1e115]: "AGENTS AT WORK TODAY:"
+          - group [ref=f1e128]:
+            - listitem [ref=f1e129]:
+              - generic [ref=f1e130]:
+                - generic [ref=f1e131]: "Receipts processed:"
+                - img "524,409" [ref=f1e133]:
+                  - generic [ref=f1e136]:
+                    - generic [ref=f1e137]: "5"
+                    - generic [ref=f1e139]: "2"
+                    - generic [ref=f1e141]:
+                      - generic [ref=f1e142]: "0"
+                      - generic [ref=f1e143]: "1"
+                      - generic [ref=f1e144]: "2"
+                      - generic [ref=f1e145]: "3"
+                      - generic [ref=f1e146]: "4"
+                      - generic [ref=f1e147]: "5"
+                      - generic [ref=f1e148]: "6"
+                      - generic [ref=f1e149]: "7"
+                      - generic [ref=f1e150]: "8"
+                      - generic [ref=f1e151]: "9"
+                    - generic [ref=f1e152]: ","
+                    - generic [ref=f1e154]:
+                      - generic [ref=f1e155]: "0"
+                      - generic [ref=f1e156]: "1"
+                      - generic [ref=f1e157]: "2"
+                      - generic [ref=f1e158]: "3"
+                      - generic [ref=f1e159]: "4"
+                      - generic [ref=f1e160]: "5"
+                      - generic [ref=f1e161]: "6"
+                      - generic [ref=f1e162]: "7"
+                      - generic [ref=f1e163]: "8"
+                      - generic [ref=f1e164]: "9"
+                    - generic [ref=f1e165]:
+                      - generic [ref=f1e166]: "0"
+                      - generic [ref=f1e167]: "1"
+                      - generic [ref=f1e168]: "2"
+                      - generic [ref=f1e169]: "3"
+                      - generic [ref=f1e170]: "4"
+                      - generic [ref=f1e171]: "5"
+                      - generic [ref=f1e172]: "6"
+                      - generic [ref=f1e173]: "7"
+                      - generic [ref=f1e174]: "8"
+                      - generic [ref=f1e175]: "9"
+                    - generic [ref=f1e176]:
+                      - generic [ref=f1e177]: "0"
+                      - generic [ref=f1e178]: "1"
+                      - generic [ref=f1e179]: "2"
+                      - generic [ref=f1e180]: "3"
+                      - generic [ref=f1e181]: "4"
+                      - generic [ref=f1e182]: "5"
+                      - generic [ref=f1e183]: "6"
+                      - generic [ref=f1e184]: "7"
+                      - generic [ref=f1e185]: "8"
+                      - generic [ref=f1e186]: "9"
+            - listitem [ref=f1e187]:
+              - generic [ref=f1e188]:
+                - generic [ref=f1e189]: "Accounting fields coded:"
+                - img "120,754" [ref=f1e191]:
+                  - generic [ref=f1e194]:
+                    - generic [ref=f1e195]: "1"
+                    - generic [ref=f1e197]: "2"
+                    - generic [ref=f1e199]: "0"
+                    - generic [ref=f1e201]: ","
+                    - generic [ref=f1e203]:
+                      - generic [ref=f1e204]: "0"
+                      - generic [ref=f1e205]: "1"
+                      - generic [ref=f1e206]: "2"
+                      - generic [ref=f1e207]: "3"
+                      - generic [ref=f1e208]: "4"
+                      - generic [ref=f1e209]: "5"
+                      - generic [ref=f1e210]: "6"
+                      - generic [ref=f1e211]: "7"
+                      - generic [ref=f1e212]: "8"
+                      - generic [ref=f1e213]: "9"
+                    - generic [ref=f1e214]:
+                      - generic [ref=f1e215]: "0"
+                      - generic [ref=f1e216]: "1"
+                      - generic [ref=f1e217]: "2"
+                      - generic [ref=f1e218]: "3"
+                      - generic [ref=f1e219]: "4"
+                      - generic [ref=f1e220]: "5"
+                      - generic [ref=f1e221]: "6"
+                      - generic [ref=f1e222]: "7"
+                      - generic [ref=f1e223]: "8"
+                      - generic [ref=f1e224]: "9"
+                    - generic [ref=f1e225]:
+                      - generic [ref=f1e226]: "0"
+                      - generic [ref=f1e227]: "1"
+                      - generic [ref=f1e228]: "2"
+                      - generic [ref=f1e229]: "3"
+                      - generic [ref=f1e230]: "4"
+                      - generic [ref=f1e231]: "5"
+                      - generic [ref=f1e232]: "6"
+                      - generic [ref=f1e233]: "7"
+                      - generic [ref=f1e234]: "8"
+                      - generic [ref=f1e235]: "9"
+            - listitem [ref=f1e236]:
+              - generic [ref=f1e237]:
+                - generic [ref=f1e238]: "Agent interactions:"
+                - img "116" [ref=f1e240]:
+                  - generic [ref=f1e243]:
+                    - generic [ref=f1e244]: "1"
+                    - generic [ref=f1e246]: "1"
+                    - generic [ref=f1e248]: "6"
+            - listitem [ref=f1e250]:
+              - generic [ref=f1e251]:
+                - generic [ref=f1e252]: "Expenses reviewed:"
+                - img "24,269" [ref=f1e254]:
+                  - generic [ref=f1e257]:
+                    - generic [ref=f1e258]: "2"
+                    - generic [ref=f1e260]: "4"
+                    - generic [ref=f1e262]: ","
+                    - generic [ref=f1e264]: "2"
+                    - generic [ref=f1e266]:
+                      - generic [ref=f1e267]: "0"
+                      - generic [ref=f1e268]: "1"
+                      - generic [ref=f1e269]: "2"
+                      - generic [ref=f1e270]: "3"
+                      - generic [ref=f1e271]: "4"
+                      - generic [ref=f1e272]: "5"
+                      - generic [ref=f1e273]: "6"
+                      - generic [ref=f1e274]: "7"
+                      - generic [ref=f1e275]: "8"
+                      - generic [ref=f1e276]: "9"
+                    - generic [ref=f1e277]:
+                      - generic [ref=f1e278]: "0"
+                      - generic [ref=f1e279]: "1"
+                      - generic [ref=f1e280]: "2"
+                      - generic [ref=f1e281]: "3"
+                      - generic [ref=f1e282]: "4"
+                      - generic [ref=f1e283]: "5"
+                      - generic [ref=f1e284]: "6"
+                      - generic [ref=f1e285]: "7"
+                      - generic [ref=f1e286]: "8"
+                      - generic [ref=f1e287]: "9"
+            - listitem [ref=f1e288]:
+              - generic [ref=f1e289]:
+                - generic [ref=f1e290]: "Spend allocated:"
+                - img "1,275" [ref=f1e292]:
+                  - generic [ref=f1e295]:
+                    - generic [ref=f1e296]: "1"
+                    - generic [ref=f1e298]: ","
+                    - generic [ref=f1e300]: "2"
+                    - generic [ref=f1e302]: "7"
+                    - generic [ref=f1e304]:
+                      - generic [ref=f1e305]: "0"
+                      - generic [ref=f1e306]: "1"
+                      - generic [ref=f1e307]: "2"
+                      - generic [ref=f1e308]: "3"
+                      - generic [ref=f1e309]: "4"
+                      - generic [ref=f1e310]: "5"
+                      - generic [ref=f1e311]: "6"
+                      - generic [ref=f1e312]: "7"
+                      - generic [ref=f1e313]: "8"
+                      - generic [ref=f1e314]: "9"
+            - listitem [ref=f1e315]:
+              - generic [ref=f1e316]:
+                - generic [ref=f1e317]: "Invoices processed:"
+                - img "2,271" [ref=f1e319]:
+                  - generic [ref=f1e322]:
+                    - generic [ref=f1e323]: "2"
+                    - generic [ref=f1e325]: ","
+                    - generic [ref=f1e327]: "2"
+                    - generic [ref=f1e329]:
+                      - generic [ref=f1e330]: "0"
+                      - generic [ref=f1e331]: "1"
+                      - generic [ref=f1e332]: "2"
+                      - generic [ref=f1e333]: "3"
+                      - generic [ref=f1e334]: "4"
+                      - generic [ref=f1e335]: "5"
+                      - generic [ref=f1e336]: "6"
+                      - generic [ref=f1e337]: "7"
+                      - generic [ref=f1e338]: "8"
+                      - generic [ref=f1e339]: "9"
+                    - generic [ref=f1e340]:
+                      - generic [ref=f1e341]: "0"
+                      - generic [ref=f1e342]: "1"
+                      - generic [ref=f1e343]: "2"
+                      - generic [ref=f1e344]: "3"
+                      - generic [ref=f1e345]: "4"
+                      - generic [ref=f1e346]: "5"
+                      - generic [ref=f1e347]: "6"
+                      - generic [ref=f1e348]: "7"
+                      - generic [ref=f1e349]: "8"
+                      - generic [ref=f1e350]: "9"
+            - listitem [ref=f1e351]:
+              - generic [ref=f1e352]:
+                - generic [ref=f1e353]: "Violations classified:"
+                - img "512" [ref=f1e355]:
+                  - generic [ref=f1e358]:
+                    - generic [ref=f1e359]: "5"
+                    - generic [ref=f1e361]: "1"
+                    - generic [ref=f1e363]: "2"
+            - listitem [ref=f1e365]:
+              - generic [ref=f1e366]:
+                - generic [ref=f1e367]: "Total AI actions:"
+                - img "673,607" [ref=f1e369]:
+                  - generic [ref=f1e372]:
+                    - generic [ref=f1e373]: "6"
+                    - generic [ref=f1e375]: "7"
+                    - generic [ref=f1e377]:
+                      - generic [ref=f1e378]: "0"
+                      - generic [ref=f1e379]: "1"
+                      - generic [ref=f1e380]: "2"
+                      - generic [ref=f1e381]: "3"
+                      - generic [ref=f1e382]: "4"
+                      - generic [ref=f1e383]: "5"
+                      - generic [ref=f1e384]: "6"
+                      - generic [ref=f1e385]: "7"
+                      - generic [ref=f1e386]: "8"
+                      - generic [ref=f1e387]: "9"
+                    - generic [ref=f1e388]: ","
+                    - generic [ref=f1e390]:
+                      - generic [ref=f1e391]: "0"
+                      - generic [ref=f1e392]: "1"
+                      - generic [ref=f1e393]: "2"
+                      - generic [ref=f1e394]: "3"
+                      - generic [ref=f1e395]: "4"
+                      - generic [ref=f1e396]: "5"
+                      - generic [ref=f1e397]: "6"
+                      - generic [ref=f1e398]: "7"
+                      - generic [ref=f1e399]: "8"
+                      - generic [ref=f1e400]: "9"
+                    - generic [ref=f1e401]:
+                      - generic [ref=f1e402]: "0"
+                      - generic [ref=f1e403]: "1"
+                      - generic [ref=f1e404]: "2"
+                      - generic [ref=f1e405]: "3"
+                      - generic [ref=f1e406]: "4"
+                      - generic [ref=f1e407]: "5"
+                      - generic [ref=f1e408]: "6"
+                      - generic [ref=f1e409]: "7"
+                      - generic [ref=f1e410]: "8"
+                      - generic [ref=f1e411]: "9"
+                    - generic [ref=f1e412]:
+                      - generic [ref=f1e413]: "0"
+                      - generic [ref=f1e414]: "1"
+                      - generic [ref=f1e415]: "2"
+                      - generic [ref=f1e416]: "3"
+                      - generic [ref=f1e417]: "4"
+                      - generic [ref=f1e418]: "5"
+                      - generic [ref=f1e419]: "6"
+                      - generic [ref=f1e420]: "7"
+                      - generic [ref=f1e421]: "8"
+                      - generic [ref=f1e422]: "9"
+        - generic [ref=f1e423]:
+          - heading "Join 70,000 of the world’s most ambitious companies growing 3.2x faster than the average American business." [level=2] [ref=f1e424]
+          - link [ref=f1e425] [cursor=pointer]:
+            - /url: /blog/ramp-customers-grow-revenue-3x-faster
+        - generic [ref=f1e429]:
+          - generic [ref=f1e436]:
+            - generic [ref=f1e438]: arrow_forward
+            - link "Read the eight sleep customer story" [ref=f1e440] [cursor=pointer]:
+              - /url: /customers/eight-sleep
+          - generic [ref=f1e447]:
+            - generic [ref=f1e449]:
+              - img "perplexity" [ref=f1e450]
+              - generic: arrow_forward
+            - link "Read the perplexity customer story" [ref=f1e451] [cursor=pointer]:
+              - /url: /customers/perplexity
+          - generic [ref=f1e473]:
+            - generic [ref=f1e475]: arrow_forward
+            - link "Read the webflow customer story" [ref=f1e477] [cursor=pointer]:
+              - /url: /customers/webflow
+          - generic [ref=f1e479]:
+            - generic [ref=f1e481]: arrow_forward
+            - link "Read the glossier customer story" [ref=f1e483] [cursor=pointer]:
+              - /url: /customers/glossier
+          - img "shopify" [ref=f1e493]
+          - generic [ref=f1e494]:
+            - generic [ref=f1e495]:
+              - img "Notion" [ref=f1e496]
+              - generic [ref=f1e498]:
+                - img "notion" [ref=f1e500]
+                - paragraph [ref=f1e501]: $1M+
+                - paragraph [ref=f1e503]: saved on global spend
+            - generic: arrow_forward
+            - link "Read the Notion customer story" [ref=f1e504] [cursor=pointer]:
+              - /url: /customers/notion
+      - generic [ref=f1e506]:
+        - heading "One platform for all of finance. Agents for every workflow, working 24/7." [level=2] [ref=f1e507]
+        - generic [ref=f1e508]:
+          - link "Switch in days, not months" [ref=f1e509] [cursor=pointer]:
+            - /url: /switch
+          - link "View Demo" [ref=f1e511] [cursor=pointer]:
+            - /url: /see-a-demo
+        - generic [ref=f1e513]:
+          - link "Cards & Expenses that handle themselves arrow_outward" [ref=f1e514] [cursor=pointer]:
+            - /url: /corporate-cards
+            - generic [ref=f1e515]:
+              - heading "Cards & Expenses that handle themselves" [level=3] [ref=f1e516]:
+                - text: Cards & Expenses
+                - generic [ref=f1e517]: that handle themselves
+              - generic [ref=f1e518]: arrow_outward
+            - generic:
+              - generic:
+                - figure:
+                  - img:
+                    - generic:
+                      - generic:
+                        - generic "$44.76 at Target, spent from \"Trip to New York\"."
+                        - generic "We’re grabbing your receipt... no action from you!"
+                        - generic "Memo set to “Office supplies”"
+                      - generic:
+                        - generic "Receipt added for $44.76 at Target. Your transaction is complete!"
+          - link "Procure to pay without chasing approvals arrow_outward" [ref=f1e521] [cursor=pointer]:
+            - /url: /accounts-payable
+            - generic [ref=f1e522]:
+              - heading "Procure to pay without chasing approvals" [level=3] [ref=f1e523]:
+                - text: Procure to pay
+                - generic [ref=f1e524]: without chasing approvals
+              - generic [ref=f1e525]: arrow_outward
+            - generic:
+              - generic:
+                - figure:
+                  - img:
+                    - generic:
+                      - generic:
+                        - generic "Ramp.Admin"
+                        - generic:
+                          - generic:
+                            - generic "Drop your invoice"
+                            - generic "Location"
+                            - generic "Location"
+                            - generic "Location"
+                            - generic "Department"
+                            - generic "Department"
+                            - generic "Department"
+                            - generic "Category"
+                            - generic "Category"
+                            - generic "Category"
+                            - generic "Line Items"
+                            - generic "$5,000.00"
+                            - generic "Support"
+                            - generic "01"
+                            - generic "$50,000.00"
+                            - generic "Development Services"
+                            - generic "01"
+                            - generic "$11,250.00"
+                            - generic "Software License"
+                            - generic "01"
+                            - 'generic "Draft Invoice #Cl-14884"'
+                            - generic:
+                              - generic "Loft Labs Development"
+                              - generic "71 5TH AVE"
+                              - generic "New York, NY, 10003"
+                              - generic "Sales tax (8%):"
+                              - generic "Subtotal:"
+                              - generic "Total due:"
+                              - generic "$2,000.00"
+                              - generic "$66,250.00"
+                              - generic "$68,250.00"
+                              - generic "Invoice details:"
+                              - generic "Bill to:"
+                              - generic "Invoice date"
+                              - 'generic "Invoice #"'
+                              - generic "Due date"
+                              - generic "05/03/26"
+                              - generic "CI-14884"
+                              - generic "05/31/26"
+                              - generic "Amount"
+                              - generic "Rate"
+                              - generic "Description"
+                              - generic "$11,250.00"
+                              - generic "$225.00"
+                              - generic "Software License"
+                              - generic "$50,000.00"
+                              - generic "$1,000.00"
+                              - generic "Development Services"
+                              - generic "$5,000.00"
+                              - generic "$5,000.00"
+                              - generic "Support"
+                            - generic:
+                              - generic "Loft Labs Development"
+                              - generic "71 5TH AVE"
+                              - generic "New York, NY, 10003"
+                              - generic "Sales tax (8%):"
+                              - generic "Subtotal:"
+                              - generic "Total due:"
+                              - generic "$2,000.00"
+                              - generic "$66,250.00"
+                              - generic "$68,250.00"
+                              - generic "Invoice details:"
+                              - generic "Bill to:"
+                              - generic "Invoice date"
+                              - 'generic "Invoice #"'
+                              - generic "Due date"
+                              - generic "05/03/26"
+                              - generic "CI-14884"
+                              - generic "05/31/26"
+                              - generic "Amount"
+                              - generic "Rate"
+                              - generic "Description"
+                              - generic "$11,250.00"
+                              - generic "$225.00"
+                              - generic "Software License"
+                              - generic "$50,000.00"
+                              - generic "$1,000.00"
+                              - generic "Development Services"
+                              - generic "$5,000.00"
+                              - generic "$5,000.00"
+                              - generic "Support"
+                            - generic:
+                              - generic "Loft Labs Development"
+                              - generic "71 5TH AVE"
+                              - generic "New York, NY, 10003"
+                              - generic "Sales tax (8%):"
+                              - generic "Subtotal:"
+                              - generic "Total due:"
+                              - generic "$2,000.00"
+                              - generic "$66,250.00"
+                              - generic "$68,250.00"
+                              - generic "Invoice details:"
+                              - generic "Bill to:"
+                              - generic "Invoice date"
+                              - 'generic "Invoice #"'
+                              - generic "Due date"
+                              - generic "05/03/26"
+                              - generic "CI-14884"
+                              - generic "05/31/26"
+                              - generic "Amount"
+                              - generic "Rate"
+                              - generic "Description"
+                              - generic "$11,250.00"
+                              - generic "$225.00"
+                              - generic "Software License"
+                              - generic "$50,000.00"
+                              - generic "$1,000.00"
+                              - generic "Development Services"
+                              - generic "$5,000.00"
+                              - generic "$5,000.00"
+                              - generic "Support"
+                            - generic:
+                              - generic "Loft Labs Development"
+                              - generic "71 5TH AVE"
+                              - generic "New York, NY, 10003"
+                              - generic "Sales tax (8%):"
+                              - generic "Subtotal:"
+                              - generic "Total due:"
+                              - generic "$2,000.00"
+                              - generic "$66,250.00"
+                              - generic "$68,250.00"
+                              - generic "Invoice details:"
+                              - generic "Bill to:"
+                              - generic "Invoice date"
+                              - 'generic "Invoice #"'
+                              - generic "Due date"
+                              - generic "05/03/26"
+                              - generic "CI-14884"
+                              - generic "05/31/26"
+                              - generic "Amount"
+                              - generic "Rate"
+                              - generic "Description"
+                              - generic "$11,250.00"
+                              - generic "$225.00"
+                              - generic "Software License"
+                              - generic "$50,000.00"
+                              - generic "$1,000.00"
+                              - generic "Development Services"
+                              - generic "$5,000.00"
+                              - generic "$5,000.00"
+                              - generic "Support"
+                            - generic:
+                              - generic "Loft Labs Development"
+                              - generic "71 5TH AVE"
+                              - generic "New York, NY, 10003"
+                              - generic "Sales tax (8%):"
+                              - generic "Subtotal:"
+                              - generic "Total due:"
+                              - generic "$2,000.00"
+                              - generic "$66,250.00"
+                              - generic "$68,250.00"
+                              - generic "Invoice details:"
+                              - generic "Bill to:"
+                              - generic "Invoice date"
+                              - 'generic "Invoice #"'
+                              - generic "Due date"
+                              - generic "05/03/26"
+                              - generic "CI-14884"
+                              - generic "05/31/26"
+                              - generic "Amount"
+                              - generic "Rate"
+                              - generic "Description"
+                              - generic "$11,250.00"
+                              - generic "$225.00"
+                              - generic "Software License"
+                              - generic "$50,000.00"
+                              - generic "$1,000.00"
+                              - generic "Development Services"
+                              - generic "$5,000.00"
+                              - generic "$5,000.00"
+                              - generic "Support"
+        - generic [ref=f1e528]:
+          - link "Accounting automation eliminates month-end madness arrow_outward" [ref=f1e529] [cursor=pointer]:
+            - /url: /accounting-automation-software
+            - generic [ref=f1e530]:
+              - heading "Accounting automation eliminates month-end madness" [level=3] [ref=f1e531]:
+                - text: Accounting automation
+                - generic [ref=f1e532]: eliminates month-end madness
+              - generic [ref=f1e533]: arrow_outward
+            - generic:
+              - generic:
+                - figure
+          - link "Banking that flows money to the highest return arrow_outward" [ref=f1e536] [cursor=pointer]:
+            - /url: /business-banking
+            - generic [ref=f1e537]:
+              - heading "Banking that flows money to the highest return" [level=3] [ref=f1e538]:
+                - text: Banking
+                - generic [ref=f1e539]: that flows money to the highest return
+              - generic [ref=f1e540]: arrow_outward
+          - link "200+ Integrations to the tools you already use arrow_outward" [ref=f1e543] [cursor=pointer]:
+            - /url: /integrations
+            - generic [ref=f1e544]:
+              - heading "200+ Integrations to the tools you already use" [level=3] [ref=f1e545]:
+                - text: 200+ Integrations
+                - generic [ref=f1e546]: to the tools you already use
+              - generic [ref=f1e547]: arrow_outward
+      - generic [ref=f1e553]:
+        - figure [ref=f1e555]:
+          - img [ref=f1e556]:
+            - generic [ref=f1e557]:
+              - generic "[UNPAID] invoices" [ref=f1e577]
+              - generic "Receipts" [ref=f1e644]
+              - generic "invoice.pdf" [ref=f1e679]
+              - generic [ref=f1e748]:
+                - generic "What’s your mother’s pet’s name?" [ref=f1e757]
+                - generic "Security code" [ref=f1e870]
+                - generic "Expiry date" [ref=f1e919]
+                - generic "Enter your card details" [ref=f1e960]
+                - generic "**** **** **** ****" [ref=f1e1053]
+                - generic "08/28" [ref=f1e1118]
+              - generic "3,209" [ref=f1e1179]
+        - figure [ref=f1e1202]:
+          - img [ref=f1e1203]:
+            - generic [ref=f1e1204]:
+              - generic [ref=f1e1211]:
+                - generic "NEW CARD EXPENSE" [ref=f1e1220]
+                - generic "TAQUIZA 7450 OCEAN TERRACE MIAMI, FL" [ref=f1e1283]
+                - generic "$23.50" [ref=f1e1408]
+                - generic "TOTAL" [ref=f1e1433]
+                - generic "$4.00" [ref=f1e1454]
+                - generic "Tip" [ref=f1e1475]
+                - generic "$1.00" [ref=f1e1488]
+                - generic "Tax" [ref=f1e1509]
+                - generic "$3.50" [ref=f1e1522]
+                - generic "1x Sparkling Water" [ref=f1e1543]
+                - generic "$15.00" [ref=f1e1608]
+                - generic "3x Al Pastor tacos" [ref=f1e1633]
+              - generic "MATCHING ATTENDEES" [ref=f1e1701]
+              - generic [ref=f1e1782]:
+                - generic "SOFTWARE BUDGET" [ref=f1e1811]
+                - generic "WFH STIPEND" [ref=f1e1868]
+                - generic "MIAMI OFFSITE" [ref=f1e1909]
+                - generic "OFFICE SUPPLIES" [ref=f1e1958]
+                - generic "MATCHING" [ref=f1e2015]
+              - generic [ref=f1e2048]:
+                - generic "CHECKING POLICY" [ref=f1e2052]
+                - generic "IN POLICY" [ref=f1e2114]
+                - generic "OUT OF POLICY" [ref=f1e2150]
+              - generic [ref=f1e2198]:
+                - generic "18" [ref=f1e2224]
+                - generic "SAT" [ref=f1e2233]
+                - generic "17" [ref=f1e2246]
+                - generic "FRI" [ref=f1e2255]
+                - generic "16" [ref=f1e2268]
+                - generic "THU" [ref=f1e2277]
+                - generic "15" [ref=f1e2290]
+                - generic "WED" [ref=f1e2299]
+                - generic "14" [ref=f1e2312]
+                - generic "TUE" [ref=f1e2321]
+                - generic "13" [ref=f1e2334]
+                - generic "MON" [ref=f1e2343]
+                - generic "12" [ref=f1e2356]
+                - generic "SUN" [ref=f1e2365]
+                - generic "CHECKING CALENDAR" [ref=f1e2378]
+              - generic [ref=f1e2443]:
+                - generic "$300" [ref=f1e2451]
+                - generic "8:05 AM - 11:00 PM" [ref=f1e2468]
+                - generic "DL1528" [ref=f1e2525]
+                - generic "$325" [ref=f1e2560]
+                - generic "DL2347" [ref=f1e2577]
+                - generic "9:30 AM - 12:35 PM" [ref=f1e2602]
+                - generic "SEARCHING FLIGHTS" [ref=f1e2669]
+                - generic "2 FLIGHTS FOUND IN POLICY" [ref=f1e2734]
+              - generic "I need to book my flights and hotel for the Miami offsite" [ref=f1e2834]
+        - generic [ref=f1e3030]:
+          - heading "Systems that never spoke" [level=2] [ref=f1e3031]
+          - paragraph [ref=f1e3032]: This is what five separate systems to reimburse a flight looks like.
+      - generic [ref=f1e3035]:
+        - generic [ref=f1e3036]:
+          - heading "Built on the intelligence of 70k+ finance teams. One platform for the agentic era." [level=2] [ref=f1e3037]:
+            - generic [ref=f1e3038]:
+              - text: Built on the intelligence of
+              - generic [ref=f1e3039]: 70k+
+              - text: finance teams.
+            - generic [ref=f1e3040]: One platform for the agentic era.
+          - link "Explore Ramp Intelligence" [ref=f1e3041] [cursor=pointer]:
+            - /url: /intelligence
+        - generic [ref=f1e3043]:
+          - button "Play Stack by Ramp video" [ref=f1e3046] [cursor=pointer]:
+            - img "Stack by Ramp" [ref=f1e3047]
+            - generic:
+              - generic:
+                - generic: play_arrow
+                - generic: Watch Video
+          - generic [ref=f1e3048]:
+            - heading "Introducing Stack by Ramp. The AI operating system built for today's top accounting firms." [level=2] [ref=f1e3049]
+            - link [ref=f1e3051] [cursor=pointer]:
+              - /url: /stack
+          - generic [ref=f1e3055]:
+            - paragraph [ref=f1e3056]: “ Stack has finally automated what we all knew was coming with AI, but it did it in a reliable and consistent manner.”
+            - generic [ref=f1e3058]:
+              - paragraph [ref=f1e3059]: Tyler Otto
+              - paragraph [ref=f1e3060]: President, Specialized Accounting
+            - link [ref=f1e3062] [cursor=pointer]:
+              - /url: /blog/rampstack
+        - generic [ref=f1e3066]:
+          - button "Play Perplexity customer story video" [ref=f1e3069] [cursor=pointer]:
+            - generic:
+              - generic:
+                - generic: play_arrow
+                - generic: Watch Video
+          - generic [ref=f1e3070]:
+            - heading "Keep your finance team focused on strategy. Let agents handle the busywork." [level=2] [ref=f1e3071]
+            - link [ref=f1e3073] [cursor=pointer]:
+              - /url: /intelligence
+          - generic [ref=f1e3077]:
+            - paragraph [ref=f1e3078]: “ Gone are the days of scrambling to chase receipts, manually coding really large data sets. All of that has been automatically addressed throughout the month in real time.”
+            - generic [ref=f1e3080]:
+              - paragraph [ref=f1e3081]: Lauren Feeney
+              - paragraph [ref=f1e3082]: Controller, Perplexity
+            - link [ref=f1e3084] [cursor=pointer]:
+              - /url: /customers/perplexity
+        - generic [ref=f1e3088]:
+          - generic [ref=f1e3093]:
+            - heading "AI that learns from your team. And gets smarter with every team that joins." [level=2] [ref=f1e3094]
+            - link [ref=f1e3096] [cursor=pointer]:
+              - /url: /expense-management
+          - generic [ref=f1e3100]:
+            - paragraph [ref=f1e3101]: “ We have thousands of transactions a month, and the number of manual edits I make has dropped drastically. Ramp's AI just keeps getting smarter every week.”
+            - generic [ref=f1e3103]:
+              - paragraph [ref=f1e3104]: Neusha Sayadian
+              - paragraph [ref=f1e3105]: Fractional CFO, Valence
+      - generic [ref=f1e3108]:
+        - generic [ref=f1e3109]:
+          - paragraph [ref=f1e3110]: See what agents can automate.
+          - paragraph [ref=f1e3111]: Get a personalized look at the busy work agents can take off your team's plate.
+        - link "View Demo" [ref=f1e3113] [cursor=pointer]:
+          - /url: /see-a-demo
+      - generic [ref=f1e3116]:
+        - generic [ref=f1e3118]:
+          - heading "Scale the team. Shrink the paperwork." [level=2] [ref=f1e3119]:
+            - generic [ref=f1e3120]: Scale the team.
+            - generic [ref=f1e3121]: Shrink the paperwork.
+          - paragraph [ref=f1e3122]: You had a bureaucracy. Now you have a business again.
+        - generic [ref=f1e3123]:
+          - link "Bill-creation workflow with amount threshold, department approvals, and vendor notification Set user access on autopilot. Provision cards, permissions, and limits automatically based on role, location, department and custom fields. Enterprise Solutions" [ref=f1e3124] [cursor=pointer]:
+            - /url: /enterprise
+            - generic [ref=f1e3125]:
+              - img "Bill-creation workflow with amount threshold, department approvals, and vendor notification" [ref=f1e3127]
+              - generic [ref=f1e3128]:
+                - heading "Set user access on autopilot." [level=2] [ref=f1e3130]
+                - generic [ref=f1e3131]: Provision cards, permissions, and limits automatically based on role, location, department and custom fields.
+                - generic [ref=f1e3132]: Enterprise Solutions
+          - link "Stippled globe with sample card spend in Tokyo, London, Stockholm, and Mexico City One platform for all your global spend. Issue cards in 30+ currencies and reimburse employees in local currencies, including pounds, euros, yen, and pesos. Global Spend Management" [ref=f1e3136] [cursor=pointer]:
+            - /url: /global
+            - generic [ref=f1e3137]:
+              - img "Stippled globe with sample card spend in Tokyo, London, Stockholm, and Mexico City" [ref=f1e3139]
+              - generic [ref=f1e3140]:
+                - heading "One platform for all your global spend." [level=2] [ref=f1e3142]
+                - generic [ref=f1e3143]: Issue cards in 30+ currencies and reimburse employees in local currencies, including pounds, euros, yen, and pesos.
+                - generic [ref=f1e3144]: Global Spend Management
+      - generic [ref=f1e3149]:
+        - generic [ref=f1e3151]:
+          - paragraph [ref=f1e3152]: 70,000 teams and counting
+          - heading "We've got the receipts." [level=2] [ref=f1e3153]
+        - link "View Demo" [ref=f1e3155] [cursor=pointer]:
+          - /url: /see-a-demo
+        - generic [ref=f1e3157]:
+          - group [ref=f1e3160]:
+            - listitem [ref=f1e3161]:
+              - article [ref=f1e3162]:
+                - generic [ref=f1e3166]:
+                  - paragraph [ref=f1e3167]: Shannon McCormick
+                  - paragraph [ref=f1e3168]: International Workplace Experience Lead, Notion
+                - paragraph [ref=f1e3169]: As soon as I texted my first Ramp receipt, I realized Ramp is a game-changer. It’s incredibly intuitive.
+            - listitem [ref=f1e3170]:
+              - article [ref=f1e3171]:
+                - generic [ref=f1e3175]:
+                  - paragraph [ref=f1e3176]: Heather Bruzus
+                  - paragraph [ref=f1e3177]: Principal Accountant, Mindbody & ClassPass
+                - paragraph [ref=f1e3178]: We got positive feedback, which just doesn't happen very often. That proved this was the right decision.
+            - listitem [ref=f1e3179]:
+              - article [ref=f1e3180]:
+                - generic [ref=f1e3184]:
+                  - paragraph [ref=f1e3185]: Tzu-San Hung
+                  - paragraph [ref=f1e3186]: Head of Strategic Finance, Notion
+                - paragraph [ref=f1e3187]: Beautiful tools use beautiful tools.
+            - listitem [ref=f1e3188]:
+              - article [ref=f1e3189]:
+                - generic [ref=f1e3193]:
+                  - paragraph [ref=f1e3194]: Matteo Franceschetti
+                  - paragraph [ref=f1e3195]: CEO, Eight Sleep
+                - paragraph [ref=f1e3196]: Ramp was a complete game changer. It's a single platform that can handle every aspect of our spending.
+            - listitem [ref=f1e3197]:
+              - article [ref=f1e3198]:
+                - generic [ref=f1e3202]:
+                  - paragraph [ref=f1e3203]: Christine Mimnagh-Fleming
+                  - paragraph [ref=f1e3204]: Sr. Manager, Finance Transformation, Shopify
+                - paragraph [ref=f1e3205]: Ramp is so intuitive, people get it right away.
+            - listitem [ref=f1e3206]:
+              - article [ref=f1e3207]:
+                - generic [ref=f1e3211]:
+                  - paragraph [ref=f1e3212]: Carey Peek
+                  - paragraph [ref=f1e3213]: CFO, KIPP Nashville Public Schools
+                - paragraph [ref=f1e3214]: Implementing Ramp has been my biggest win as CFO. Employees love it and often go out of their way to tell me so.
+          - group [ref=f1e3217]:
+            - listitem [ref=f1e3218]:
+              - article [ref=f1e3219]:
+                - generic [ref=f1e3223]:
+                  - paragraph [ref=f1e3224]: Mayor Neil Bradshaw
+                  - paragraph [ref=f1e3225]: Mayor, City of Ketchum, ID
+                - paragraph [ref=f1e3226]: Ramp gives us the ability to make more informed financial policy decisions. It was one of the best decisions we've ever made.
+            - listitem [ref=f1e3227]:
+              - article [ref=f1e3228]:
+                - generic [ref=f1e3232]:
+                  - paragraph [ref=f1e3233]: Bret Taylor
+                  - paragraph [ref=f1e3234]: CEO, Sierra
+                - paragraph [ref=f1e3235]: It's almost like we're a more self-actualized company because everyone is just working on what we do differently.
+            - listitem [ref=f1e3236]:
+              - article [ref=f1e3237]:
+                - generic [ref=f1e3241]:
+                  - paragraph [ref=f1e3242]: Michael Bohn
+                  - paragraph [ref=f1e3243]: Head of Business Operations, Foursquare
+                - paragraph [ref=f1e3244]: The average person can figure Ramp out without training. That’s what drives 100% adoption.
+            - listitem [ref=f1e3245]:
+              - article [ref=f1e3246]:
+                - generic [ref=f1e3250]:
+                  - paragraph [ref=f1e3251]: Ben Whipple
+                  - paragraph [ref=f1e3252]: Director of Public Works, City of Ketchum, ID
+                - paragraph [ref=f1e3253]: I snap a picture of the receipt, Ramp handles the rest like magic, and I move on.
+            - listitem [ref=f1e3254]:
+              - article [ref=f1e3255]:
+                - generic [ref=f1e3259]:
+                  - paragraph [ref=f1e3260]: Michael Litwin
+                  - paragraph [ref=f1e3261]: VP Controller, Virgin Voyages
+                - paragraph [ref=f1e3262]: Before Ramp it was a process from the dark ages. We had people just doing expenses full-time. It was miserable.
+            - listitem [ref=f1e3263]:
+              - article [ref=f1e3264]:
+                - generic [ref=f1e3268]:
+                  - paragraph [ref=f1e3269]: Staci Robinson
+                  - paragraph [ref=f1e3270]: AP Manager, Pair Eyewear
+                - paragraph [ref=f1e3271]: Ramp's AI has given me a better work-life balance. I have more time for my family now that the AI handles much of the work I used to do manually.
+          - group [ref=f1e3274]:
+            - listitem [ref=f1e3275]:
+              - article [ref=f1e3276]:
+                - generic [ref=f1e3280]:
+                  - paragraph [ref=f1e3281]: Irish Rose
+                  - paragraph [ref=f1e3282]: Controller, Eight Sleep
+                - paragraph [ref=f1e3283]: Closing the books with Ramp is effortless.
+            - listitem [ref=f1e3284]:
+              - article [ref=f1e3285]:
+                - generic [ref=f1e3289]:
+                  - paragraph [ref=f1e3290]: Andrew Clarke
+                  - paragraph [ref=f1e3291]: SVP Finance, Studs
+                - paragraph [ref=f1e3292]: We've consolidated four platforms into one with Ramp.
+            - listitem [ref=f1e3293]:
+              - article [ref=f1e3294]:
+                - generic [ref=f1e3298]:
+                  - paragraph [ref=f1e3299]: Jason Penegar
+                  - paragraph [ref=f1e3300]: VP Controller, Boys & Girls Clubs of America
+                - paragraph [ref=f1e3301]: The Ramp journey has been incredible. A flawless implementation…
+            - listitem [ref=f1e3302]:
+              - article [ref=f1e3303]:
+                - generic [ref=f1e3307]:
+                  - paragraph [ref=f1e3308]: Sarah Bird
+                  - paragraph [ref=f1e3309]: Controller, Seed Health
+                - paragraph [ref=f1e3310]: It's rare to feel like a company and a team is a partner, and that they really want to understand what you need. That's what we've experienced with Ramp.
+            - listitem [ref=f1e3311]:
+              - article [ref=f1e3312]:
+                - generic [ref=f1e3316]:
+                  - paragraph [ref=f1e3317]: Carolynn Yipp
+                  - paragraph [ref=f1e3318]: Assistant Controller, Poshmark
+                - paragraph [ref=f1e3319]: It's very easy to use, very intuitive, and requires almost zero training.
+      - generic [ref=f1e3322]:
+        - heading "Time is money. Save both." [level=2] [ref=f1e3323]
+        - generic [ref=f1e3327]:
+          - generic [ref=f1e3328]: Email
+          - textbox "Enter your work email" [ref=f1e3331]:
+            - /placeholder: What’s your work email?
+          - button "Get started for free" [ref=f1e3333] [cursor=pointer]
+  - contentinfo [ref=f1e3335]:
+    - generic [ref=f1e3343]:
+      - generic [ref=f1e3344]:
+        - generic [ref=f1e3345]:
+          - link "About us" [ref=f1e3346] [cursor=pointer]:
+            - /url: /about-us
+          - link "Careers" [ref=f1e3347] [cursor=pointer]:
+            - /url: /careers
+          - link "Emerging talent" [ref=f1e3348] [cursor=pointer]:
+            - /url: /emerging-talent
+          - link "Customers" [ref=f1e3349] [cursor=pointer]:
+            - /url: /customers
+          - link "Help center" [ref=f1e3350] [cursor=pointer]:
+            - /url: https://support.ramp.com/hc/en-us
+          - link "Product releases" [ref=f1e3351] [cursor=pointer]:
+            - /url: /product-releases
+          - link "Ramp for Agents" [ref=f1e3352] [cursor=pointer]:
+            - /url: https://agents.ramp.com
+          - link "Ramp Labs" [ref=f1e3353] [cursor=pointer]:
+            - /url: https://labs.ramp.com
+          - link "API documentation" [ref=f1e3354] [cursor=pointer]:
+            - /url: https://docs.ramp.com
+          - link "Versus" [ref=f1e3355] [cursor=pointer]:
+            - /url: /versus
+        - generic [ref=f1e3357]:
+          - link "Products" [ref=f1e3359] [cursor=pointer]:
+            - /url: /products
+          - generic [ref=f1e3362]:
+            - link "Corporate cards" [ref=f1e3363] [cursor=pointer]:
+              - /url: /corporate-cards
+            - link "Expense management" [ref=f1e3364] [cursor=pointer]:
+              - /url: /expense-management
+            - link "Spend management" [ref=f1e3365] [cursor=pointer]:
+              - /url: /spend-management
+            - link "Budgets" [ref=f1e3366] [cursor=pointer]:
+              - /url: /budgets
+            - link "Banking" [ref=f1e3367] [cursor=pointer]:
+              - /url: /business-banking
+            - link "Travel" [ref=f1e3368] [cursor=pointer]:
+              - /url: /travel
+            - link "Reimbursements" [ref=f1e3369] [cursor=pointer]:
+              - /url: /reimbursements
+            - link "Procurement" [ref=f1e3370] [cursor=pointer]:
+              - /url: /procurement
+            - link "Accounts payable" [ref=f1e3371] [cursor=pointer]:
+              - /url: /accounts-payable
+            - link "Vendor management" [ref=f1e3372] [cursor=pointer]:
+              - /url: /vendor-management
+            - link "Approvals" [ref=f1e3373] [cursor=pointer]:
+              - /url: /streamlined-approvals
+            - link "Security" [ref=f1e3374] [cursor=pointer]:
+              - /url: /security
+            - link "Trust" [ref=f1e3375] [cursor=pointer]:
+              - /url: https://trust.ramp.com/
+            - link "Bank connections" [ref=f1e3376] [cursor=pointer]:
+              - /url: /bank-connections
+            - link "Mobile app" [ref=f1e3377] [cursor=pointer]:
+              - /url: /mobile-app
+            - link "Ramp Sheets" [ref=f1e3378] [cursor=pointer]:
+              - /url: https://ramp.com/sheets
+      - generic [ref=f1e3379]:
+        - generic [ref=f1e3381]:
+          - generic [ref=f1e3382]: Platform
+          - generic [ref=f1e3386]:
+            - link "Platform overview" [ref=f1e3387] [cursor=pointer]:
+              - /url: /platform
+            - link "Accounting automation" [ref=f1e3388] [cursor=pointer]:
+              - /url: /accounting-automation-software
+            - link "Intelligence" [ref=f1e3389] [cursor=pointer]:
+              - /url: /intelligence
+            - link "Reporting" [ref=f1e3390] [cursor=pointer]:
+              - /url: /reporting
+            - link "Savings" [ref=f1e3391] [cursor=pointer]:
+              - /url: /savings-calculator
+            - link "Integrations" [ref=f1e3392] [cursor=pointer]:
+              - /url: /integrations
+            - link "Multi-entity" [ref=f1e3393] [cursor=pointer]:
+              - /url: /multi-entity
+            - link "Global" [ref=f1e3394] [cursor=pointer]:
+              - /url: /global
+            - link "AI Token Spend Management" [ref=f1e3395] [cursor=pointer]:
+              - /url: /ai-cost-monitoring?utm_source=web&utm_campaign=ai-token-spend-usage&utm_medium=footer
+        - generic [ref=f1e3397]:
+          - link "Partners" [ref=f1e3399] [cursor=pointer]:
+            - /url: /partnerships
+          - generic [ref=f1e3402]:
+            - link "Accounting firms" [ref=f1e3403] [cursor=pointer]:
+              - /url: /accounting-partnerships
+            - link "Private equity" [ref=f1e3404] [cursor=pointer]:
+              - /url: /pe-partnerships
+            - link "Venture capital" [ref=f1e3405] [cursor=pointer]:
+              - /url: /vc-partnerships
+            - link "System integrators" [ref=f1e3406] [cursor=pointer]:
+              - /url: /services-partnerships
+            - link "Technology partners" [ref=f1e3407] [cursor=pointer]:
+              - /url: /technology-partnerships
+            - link "Spend and payroll partners" [ref=f1e3408] [cursor=pointer]:
+              - /url: /hris-tech-partners
+            - link "Reseller partners" [ref=f1e3409] [cursor=pointer]:
+              - /url: /reseller-partnerships
+            - link "Franchise partners" [ref=f1e3410] [cursor=pointer]:
+              - /url: /franchise-partners
+      - generic [ref=f1e3411]:
+        - generic [ref=f1e3413]:
+          - generic [ref=f1e3414]: Solutions
+          - generic [ref=f1e3418]:
+            - link "Startups" [ref=f1e3419] [cursor=pointer]:
+              - /url: /startups
+            - link "Small business" [ref=f1e3420] [cursor=pointer]:
+              - /url: /small-business
+            - link "Mid market" [ref=f1e3421] [cursor=pointer]:
+              - /url: /mid-market
+            - link "Enterprise" [ref=f1e3422] [cursor=pointer]:
+              - /url: /enterprise
+        - generic [ref=f1e3424]:
+          - link "Free tools and resources" [ref=f1e3426] [cursor=pointer]:
+            - /url: /free-tools
+          - generic [ref=f1e3429]:
+            - link "Perks and rewards" [ref=f1e3430] [cursor=pointer]:
+              - /url: /rewards
+            - link "Find an accountant" [ref=f1e3431] [cursor=pointer]:
+              - /url: https://accountants.ramp.com/
+            - link "Find a services partner" [ref=f1e3432] [cursor=pointer]:
+              - /url: /services-partners
+            - link "Savings calculator" [ref=f1e3433] [cursor=pointer]:
+              - /url: /savings-calculator
+            - link "Mission statement generator" [ref=f1e3434] [cursor=pointer]:
+              - /url: /mission-statement-generator
+            - link "Charge finder" [ref=f1e3435] [cursor=pointer]:
+              - /url: /charge-finder
+            - link "Per diem calculator" [ref=f1e3436] [cursor=pointer]:
+              - /url: /per-diem-calculator
+            - link "Mileage reimbursement calculator" [ref=f1e3437] [cursor=pointer]:
+              - /url: /mileage-reimbursement-calculator
+            - link "Card comparison tool" [ref=f1e3438] [cursor=pointer]:
+              - /url: /business-credit-cards
+            - link "Investor database" [ref=f1e3439] [cursor=pointer]:
+              - /url: /vc-database
+            - link "Expense categorization" [ref=f1e3440] [cursor=pointer]:
+              - /url: /expense-category
+            - link "Expense policy builder" [ref=f1e3441] [cursor=pointer]:
+              - /url: /expense-policy-builder
+            - link "Vendor directory" [ref=f1e3442] [cursor=pointer]:
+              - /url: /vendors
+            - link "Virtual cards" [ref=f1e3443] [cursor=pointer]:
+              - /url: /virtual-cards
+            - link "Answers Hub" [ref=f1e3444] [cursor=pointer]:
+              - /url: /answers
+      - separator [ref=f1e3445]
+      - generic [ref=f1e3446]:
+        - generic [ref=f1e3448]:
+          - link "Terms of Service" [ref=f1e3449] [cursor=pointer]:
+            - /url: /legal/platform-agreement
+          - link "Editorial Guidelines" [ref=f1e3451] [cursor=pointer]:
+            - /url: /editorial-guidelines
+          - link "Privacy Policy" [ref=f1e3453] [cursor=pointer]:
+            - /url: /legal/privacy-policy
+          - link "Your Privacy Choices" [ref=f1e3455] [cursor=pointer]:
+            - /url: /data-privacy-opt-out
+        - generic [ref=f1e3463]:
+          - generic [ref=f1e3464]: © 2026 Ramp Business Corporation. "Ramp" and the Ramp logo are registered trademarks of the company.
+          - generic [ref=f1e3465]: "Ramp Support: +1-855-206-7283"
+          - generic [ref=f1e3466]: The Ramp Visa Corporate Card is issued in the U.S. by Celtic Bank, and to U.S. corporations operating globally by Column N.A., Member FDIC, and is subject to credit approval. The Ramp Visa Commercial Card is issued by Sutton Bank, Member FDIC. The Ramp Visa Business Card is issued by Lead Bank, Member FDIC. Each card is issued pursuant to a license from Visa USA Inc.
+          - generic [ref=f1e3467]: Ramp Visa Business Cards are issued in Canada by Peoples Trust Company, pursuant to license by Visa* International. Visa Int./Peoples Trust Company, Licensed User. Card Balance not insured by the Canada Deposit Insurance Corporation. Ramp Business Corporation is registered as a Payment Service Provider with the Bank of Canada.
+          - generic [ref=f1e3468]: "Ramp cards are issued in the UK by Stripe Payments UK Limited, an electronic money institution authorized by the Financial Conduct Authority (firm reference number: 900461). Ramp cards are issued in the EEA by Stripe Technology Europe Limited, an electronic money institution authorized by the Central Bank of Ireland (firm reference number: C187865). Cards are issued under the Visa card scheme pursuant to a license from Visa Europe Limited."
+          - generic [ref=f1e3469]: Visa is a registered trademark of Visa International Service Association. All other trademarks and service marks belong to their respective owners.
+          - generic [ref=f1e3470]:
+            - generic [ref=f1e3471]: "*Ramp Business Corporation is a financial technology company and is not a bank. Bank deposit services provided by First Internet Bank of Indiana, Member FDIC."
+            - generic [ref=f1e3472]:
+              - text: †Investment account with portfolios managed by Moment Advisors, LLC. Investing involves risk, including possible loss of principal. Asset allocation does not guarantee profit or protect against loss. Past performance does not guarantee future results. Additional information can be found
+              - link "here" [ref=f1e3473] [cursor=pointer]:
+                - /url: https://moment.com/advisors/disclosures/important-information.pdf
+              - text: . Securities products offered by Apex Clearing Corporation, member FINRA, SIPC. The Investment Account is not insured by the FDIC, not a deposit product, and may lose value.
+          - generic [ref=f1e3474]:
+            - text: Ramp Payments Corporation - NMLS 2371465
+            - link "Disclosures" [ref=f1e3475] [cursor=pointer]:
+              - /url: https://ramp.com/legal/state-disclosures
+            - text: ", Ramp Financing Corporation - NMLS 2431387"
+        - generic [ref=f1e3476]:
+          - generic [ref=f1e3477]:
+            - text: Join the
+            - generic [ref=f1e3478]: 70,000+ businesses
+            - text: simplifying their finances with Ramp.
+          - generic [ref=f1e3481]:
+            - generic [ref=f1e3482]: Email
+            - textbox "Enter your work email" [ref=f1e3485]:
+              - /placeholder: What’s your work email?
+            - button "Get started for free" [ref=f1e3487] [cursor=pointer]
+      - generic [ref=f1e3489]: Ramp Business Corporation28 West 23rd Street, Floor 2New York, NY 10010
+      - generic [ref=f1e3491]:
+        - img "Obviously NYC" [ref=f1e3493]
+        - generic [ref=f1e3494]:
+          - link [ref=f1e3495] [cursor=pointer]:
+            - /url: https://apps.apple.com/us/app/ramp/id1628197245?pt=125123265&ct=website-footer-11-17-22&mt=8
+            - img "App Store" [ref=f1e3497]
+          - link [ref=f1e3498] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=com.ramp.android.app
+            - img "Google Play" [ref=f1e3500]
+        - generic [ref=f1e3501]:
+          - link "LinkedIn" [ref=f1e3502] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/ramp
+          - link "X" [ref=f1e3504] [cursor=pointer]:
+            - /url: https://x.com/tryramp
+          - link "Facebook" [ref=f1e3506] [cursor=pointer]:
+            - /url: https://www.facebook.com/rampcard
+  - alert [ref=f1e3508]
+  - iframe
+  - iframe
+  - iframe

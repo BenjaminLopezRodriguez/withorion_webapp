@@ -1,0 +1,17 @@
+[     241ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/3c2b7_next_dist_compiled_react-dom_016ff004._.js:14537
+[   49713ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   49743ms] [LOG] [Fast Refresh] done in 70ms @ http://localhost:3000/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[   53145ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   53181ms] [LOG] [Fast Refresh] done in 138ms @ http://localhost:3000/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[   77231ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   77231ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   77237ms] [LOG] [Fast Refresh] done in 108ms @ http://localhost:3000/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[   77238ms] [LOG] [Fast Refresh] done in 107ms @ http://localhost:3000/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[   86179ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   86179ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   86184ms] [LOG] [Fast Refresh] done in 107ms @ http://localhost:3000/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[   86184ms] [LOG] [Fast Refresh] done in 107ms @ http://localhost:3000/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[   87441ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   87441ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   87449ms] [LOG] [Fast Refresh] done in 109ms @ http://localhost:3000/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[   87449ms] [LOG] [Fast Refresh] done in 109ms @ http://localhost:3000/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816

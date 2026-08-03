@@ -1,0 +1,23 @@
+[     111ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[     142ms] [LOG] [Fast Refresh] done in 132ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[     243ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[     402ms] [LOG] [Fast Refresh] done in 259ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[     533ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_react-dom_016ff004._.js:14537
+[   22581ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   22593ms] [ERROR] ./src/components/orion/absence-drill.tsx:183:14
+Parsing ecmascript source code failed
+  181 |       {result ? (
+  182 |         {/* Drill findings are a muted inset, not another bordered card (§34). */}
+> 183 |         <div className="bg-surface-muted rounded-inset mt-4 p-4">
+      |              ^^^^^^^^^
+  184 |           <h3 className="text-foreground text-sm font-semibold">
+  185 |             What the last drill found
+  186 |           </h3>
+
+Expected '</', got 'className'
+
+Import trace:
+  Server Component:
+    ./src/components/orion/absence-drill.tsx
+    ./src/app/(dashboard)/dashboard/continuity/page.tsx @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_d8d3ba12._.js:2417
+[   22595ms] [LOG] {file: Object} @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_next-devtools_index_8cea3767.js:16058

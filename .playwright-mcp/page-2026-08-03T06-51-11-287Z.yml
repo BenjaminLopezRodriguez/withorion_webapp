@@ -1,0 +1,422 @@
+- generic [ref=f48e2]:
+  - generic [ref=f48e4]:
+    - generic [ref=f48e7]:
+      - menubar [ref=f48e8]:
+        - menuitem [ref=f48e9] [cursor=pointer]
+        - menuitem "Products" [ref=f48e16] [cursor=pointer]
+        - menuitem "Pricing" [ref=f48e17] [cursor=pointer]
+        - menuitem "Docs" [ref=f48e18] [cursor=pointer]
+        - menuitem "Community" [ref=f48e19] [cursor=pointer]
+        - menuitem "Company" [ref=f48e20] [cursor=pointer]
+        - menuitem "More" [ref=f48e21] [cursor=pointer]
+      - complementary [ref=f48e23]:
+        - link "Get started – free" [ref=f48e26] [cursor=pointer]:
+          - /url: https://app.posthog.com/signup
+        - button [ref=f48e30] [cursor=pointer]
+        - button [ref=f48e35] [cursor=pointer]
+        - menubar [ref=f48e40]:
+          - menuitem [ref=f48e41] [cursor=pointer]
+    - generic [ref=f48e44]:
+      - generic:
+        - generic:
+          - navigation:
+            - generic:
+              - list [ref=f48e45]:
+                - listitem [ref=f48e46]:
+                  - figure [ref=f48e48]:
+                    - link "Home" [ref=f48e50] [cursor=pointer]:
+                      - /url: /
+                - listitem [ref=f48e62]:
+                  - figure [ref=f48e64]:
+                    - link "Self-driving product" [ref=f48e66] [cursor=pointer]:
+                      - /url: /self-driving
+                - listitem [ref=f48e78]:
+                  - figure [ref=f48e80]:
+                    - link "Context warehouse" [ref=f48e82] [cursor=pointer]:
+                      - /url: /context-warehouse
+                - listitem [ref=f48e94]:
+                  - figure [ref=f48e96]:
+                    - link "Pricing" [ref=f48e98] [cursor=pointer]:
+                      - /url: /pricing
+                - listitem [ref=f48e119]:
+                  - figure [ref=f48e121]:
+                    - link "Docs" [ref=f48e123] [cursor=pointer]:
+                      - /url: /docs
+                - listitem [ref=f48e135]:
+                  - figure [ref=f48e137]:
+                    - link "Demo" [ref=f48e139] [cursor=pointer]:
+                      - /url: /demo
+                - listitem [ref=f48e144]:
+                  - figure [ref=f48e146]:
+                    - link "Talk to a human" [ref=f48e148] [cursor=pointer]:
+                      - /url: /talk-to-a-human
+              - list [ref=f48e160]:
+                - listitem [ref=f48e161]:
+                  - figure [ref=f48e163]:
+                    - link "About us" [ref=f48e165] [cursor=pointer]:
+                      - /url: /about
+                - listitem [ref=f48e192]:
+                  - figure [ref=f48e194]:
+                    - link "Changelog" [ref=f48e196] [cursor=pointer]:
+                      - /url: /changelog
+                - listitem [ref=f48e208]:
+                  - figure [ref=f48e210]:
+                    - link "Company handbook" [ref=f48e212] [cursor=pointer]:
+                      - /url: /handbook
+                - listitem [ref=f48e230]:
+                  - figure [ref=f48e232]:
+                    - link "Store" [ref=f48e234] [cursor=pointer]:
+                      - /url: /merch
+                - listitem [ref=f48e252]:
+                  - figure [ref=f48e254]:
+                    - link "Careers" [ref=f48e256] [cursor=pointer]:
+                      - /url: /careers
+                - listitem [ref=f48e277]:
+                  - figure [ref=f48e279]:
+                    - link "Trash" [ref=f48e281] [cursor=pointer]:
+                      - /url: /trash
+      - generic [ref=f48e294]:
+        - generic [ref=f48e295]:
+          - button [ref=f48e299] [cursor=pointer]
+          - button [ref=f48e306] [cursor=pointer]
+        - article [ref=f48e317]:
+          - generic [ref=f48e320]:
+            - generic [ref=f48e321]:
+              - heading [level=1] [ref=f48e322]
+              - heading "Shift your product into self-driving mode" [level=1] [ref=f48e336]
+              - generic [ref=f48e337]:
+                - generic [ref=f48e338]:
+                  - paragraph [ref=f48e339]: PostHog already knows your customers, which features they use, and the issues they have.
+                  - paragraph [ref=f48e340]: Now, PostHog automatically diagnoses problems, fixes bugs, and generates pull requests – all without you having to prompt it.
+                  - paragraph [ref=f48e341]: Join 500,000+ teams already shipping with PostHog.
+                - generic [ref=f48e342]:
+                  - generic [ref=f48e344]:
+                    - generic [ref=f48e345]:
+                      - heading "Get started" [level=3] [ref=f48e347]
+                      - link "Sign up via web" [ref=f48e354] [cursor=pointer]:
+                        - /url: https://app.posthog.com/signup
+                    - generic [ref=f48e357]:
+                      - code [ref=f48e359]: npx @posthog/wizard self-driving
+                      - button "Copy to clipboard" [ref=f48e361] [cursor=pointer]
+                    - paragraph [ref=f48e365]:
+                      - text: Supports Next.js, React, Python, and
+                      - button "22 more" [ref=f48e367]
+                  - paragraph [ref=f48e368]:
+                    - link "MCP" [ref=f48e370] [cursor=pointer]:
+                      - /url: /docs/model-context-protocol
+                    - generic [ref=f48e373]: •
+                    - link "Watch a demo" [ref=f48e375] [cursor=pointer]:
+                      - /url: /demo
+                    - generic [ref=f48e378]: •
+                    - link "Talk to a human" [ref=f48e380] [cursor=pointer]:
+                      - /url: /talk-to-a-human
+            - generic [ref=f48e385]:
+              - generic [ref=f48e386]: "Built-in tools for your agents:"
+              - generic [ref=f48e388]:
+                - list [ref=f48e389]:
+                  - listitem [ref=f48e390]:
+                    - link "Product Analytics" [ref=f48e394] [cursor=pointer]:
+                      - /url: /product-analytics
+                  - listitem [ref=f48e395]:
+                    - link "Web Analytics" [ref=f48e400] [cursor=pointer]:
+                      - /url: /web-analytics
+                  - listitem [ref=f48e401]:
+                    - link "Session Replay" [ref=f48e406] [cursor=pointer]:
+                      - /url: /session-replay
+                  - listitem [ref=f48e407]:
+                    - link "Feature Flags" [ref=f48e412] [cursor=pointer]:
+                      - /url: /feature-flags
+                  - listitem [ref=f48e413]:
+                    - link "Experiments" [ref=f48e418] [cursor=pointer]:
+                      - /url: /experiments
+                  - listitem [ref=f48e419]:
+                    - link "Surveys" [ref=f48e425] [cursor=pointer]:
+                      - /url: /surveys
+                  - listitem [ref=f48e426]:
+                    - link "Error Tracking" [ref=f48e431] [cursor=pointer]:
+                      - /url: /error-tracking
+                  - listitem [ref=f48e432]:
+                    - link "Managed warehouse" [ref=f48e436] [cursor=pointer]:
+                      - /url: /context-warehouse/managed-warehouse
+                  - listitem [ref=f48e437]:
+                    - link "CDP" [ref=f48e441] [cursor=pointer]:
+                      - /url: /cdp
+                  - listitem [ref=f48e442]:
+                    - link "Workflows" [ref=f48e447] [cursor=pointer]:
+                      - /url: /workflows
+                  - listitem [ref=f48e448]:
+                    - link "Logs" [ref=f48e452] [cursor=pointer]:
+                      - /url: /logs
+                  - listitem [ref=f48e453]:
+                    - link "AI Observability" [ref=f48e458] [cursor=pointer]:
+                      - /url: /ai-observability
+                  - listitem [ref=f48e459]:
+                    - link "Endpoints" [ref=f48e465] [cursor=pointer]:
+                      - /url: /endpoints
+                  - listitem [ref=f48e466]:
+                    - link "Inbox" [ref=f48e470] [cursor=pointer]:
+                      - /url: /docs/self-driving/inbox
+                  - listitem [ref=f48e471]:
+                    - link "Traces" [ref=f48e475] [cursor=pointer]:
+                      - /url: /traces
+                  - listitem [ref=f48e476]:
+                    - link "Heatmaps" [ref=f48e480] [cursor=pointer]:
+                      - /url: /heatmaps
+                  - listitem [ref=f48e481]:
+                    - link "Replay Vision" [ref=f48e485] [cursor=pointer]:
+                      - /url: /replay-vision
+                  - listitem [ref=f48e486]:
+                    - link "No-code A/B Testing" [ref=f48e491] [cursor=pointer]:
+                      - /url: /docs/experiments/no-code-web-experiments
+                - list [ref=f48e492]:
+                  - listitem [ref=f48e493]:
+                    - link [ref=f48e497] [cursor=pointer]:
+                      - /url: /product-analytics
+                      - text: Product Analytics
+                  - listitem [ref=f48e498]:
+                    - link [ref=f48e503] [cursor=pointer]:
+                      - /url: /web-analytics
+                      - text: Web Analytics
+                  - listitem [ref=f48e504]:
+                    - link [ref=f48e509] [cursor=pointer]:
+                      - /url: /session-replay
+                      - text: Session Replay
+                  - listitem [ref=f48e510]:
+                    - link [ref=f48e515] [cursor=pointer]:
+                      - /url: /feature-flags
+                      - text: Feature Flags
+                  - listitem [ref=f48e516]:
+                    - link [ref=f48e521] [cursor=pointer]:
+                      - /url: /experiments
+                      - text: Experiments
+                  - listitem [ref=f48e522]:
+                    - link [ref=f48e528] [cursor=pointer]:
+                      - /url: /surveys
+                      - text: Surveys
+                  - listitem [ref=f48e529]:
+                    - link [ref=f48e534] [cursor=pointer]:
+                      - /url: /error-tracking
+                      - text: Error Tracking
+                  - listitem [ref=f48e535]:
+                    - link [ref=f48e539] [cursor=pointer]:
+                      - /url: /context-warehouse/managed-warehouse
+                      - text: Managed warehouse
+                  - listitem [ref=f48e540]:
+                    - link [ref=f48e544] [cursor=pointer]:
+                      - /url: /cdp
+                      - text: CDP
+                  - listitem [ref=f48e545]:
+                    - link [ref=f48e550] [cursor=pointer]:
+                      - /url: /workflows
+                      - text: Workflows
+                  - listitem [ref=f48e551]:
+                    - link [ref=f48e555] [cursor=pointer]:
+                      - /url: /logs
+                      - text: Logs
+                  - listitem [ref=f48e556]:
+                    - link [ref=f48e561] [cursor=pointer]:
+                      - /url: /ai-observability
+                      - text: AI Observability
+                  - listitem [ref=f48e562]:
+                    - link [ref=f48e568] [cursor=pointer]:
+                      - /url: /endpoints
+                      - text: Endpoints
+                  - listitem [ref=f48e569]:
+                    - link [ref=f48e573] [cursor=pointer]:
+                      - /url: /docs/self-driving/inbox
+                      - text: Inbox
+                  - listitem [ref=f48e574]:
+                    - link [ref=f48e578] [cursor=pointer]:
+                      - /url: /traces
+                      - text: Traces
+                  - listitem [ref=f48e579]:
+                    - link [ref=f48e583] [cursor=pointer]:
+                      - /url: /heatmaps
+                      - text: Heatmaps
+                  - listitem [ref=f48e584]:
+                    - link [ref=f48e588] [cursor=pointer]:
+                      - /url: /replay-vision
+                      - text: Replay Vision
+                  - listitem [ref=f48e589]:
+                    - link [ref=f48e594] [cursor=pointer]:
+                      - /url: /docs/experiments/no-code-web-experiments
+                      - text: No-code A/B Testing
+            - generic [ref=f48e595]:
+              - heading "Social proof" [level=2] [ref=f48e596]
+              - paragraph [ref=f48e597]: Yes they actually use us, no it's not just some random engineer who tried us out 2+ years ago.
+              - generic [ref=f48e602]:
+                - generic [ref=f48e604]:
+                  - generic [ref=f48e605]: Colorful logos
+                  - generic [ref=f48e606]: "\"Sleek\" logos"
+                  - generic [ref=f48e608]:
+                    - link [ref=f48e612] [cursor=pointer]:
+                      - /url: /customers/ycombinator
+                    - link [ref=f48e642] [cursor=pointer]:
+                      - /url: /customers/lovable
+                    - link [ref=f48e658] [cursor=pointer]:
+                      - /url: /customers/supabase
+                    - link [ref=f48e744] [cursor=pointer]:
+                      - /url: /blog/posthog-marketing
+                      - img "PostHog" [ref=f48e745]
+                  - generic [ref=f48e748]:
+                    - link [ref=f48e769] [cursor=pointer]:
+                      - /url: /customers/researchgate
+                    - link [ref=f48e777] [cursor=pointer]:
+                      - /url: /customers/elevenlabs
+                    - link [ref=f48e797] [cursor=pointer]:
+                      - /url: /customers/exa
+                    - link [ref=f48e807] [cursor=pointer]:
+                      - /url: /customers/hasura
+                - button [ref=f48e867] [cursor=pointer]
+              - link "Open Customers" [ref=f48e873] [cursor=pointer]:
+                - /url: /customers
+            - generic [ref=f48e875]:
+              - heading "All your data, working together" [level=2] [ref=f48e876]
+              - generic [ref=f48e877]:
+                - paragraph [ref=f48e878]:
+                  - strong [ref=f48e879]: "Built-in, the context warehouse ships with:"
+                - list [ref=f48e881]:
+                  - listitem [ref=f48e882]: A data warehouse
+                  - listitem [ref=f48e889]: 120+ sources/destinations
+                  - listitem [ref=f48e890]: SQL editor + BI + data viz
+                  - listitem [ref=f48e891]: User activity feed (CDP-lite)
+                  - listitem [ref=f48e892]: API, webhooks
+              - generic [ref=f48e1041]:
+                - paragraph [ref=f48e1042]:
+                  - text: Whether you're analyzing customer usage or directing AI, you should be operating with the
+                  - emphasis [ref=f48e1043]: full
+                  - text: context.
+                - paragraph [ref=f48e1044]: "Combine everything in PostHog's context warehouse so that you, your agents, and your dashboard can query it directly. That includes:"
+                - list [ref=f48e1045]:
+                  - listitem [ref=f48e1046]: Data from 120+ external sources like Stripe, Postgres, and HubSpot
+                  - listitem [ref=f48e1047]: Insights from every other PostHog tool like Session Replays and Experiments
+                - paragraph [ref=f48e1048]: The data your agents need to make good decisions is already here. Ready to turn "tell me what happened" into "here's what to fix next."
+              - link "Connect your first data source" [ref=f48e1050] [cursor=pointer]:
+                - /url: /context-warehouse/sources
+            - generic [ref=f48e1051]:
+              - heading "Usage-based pricing" [level=2] [ref=f48e1052]
+              - paragraph [ref=f48e1055]: Our whole philosophy is that you shouldn't have to worry about pricing.
+              - paragraph [ref=f48e1056]: All our paid products are pay-per-use with generous monthly free tiers. In fact, 98% of our customers use PostHog for free.
+              - paragraph [ref=f48e1057]: We aim to match the cheapest option at scale – PostHog should be a no-brainer. You never have to "jump on a quick call" with sales.
+              - paragraph [ref=f48e1058]: "Here are some examples of how we charge for most popular products:"
+              - generic [ref=f48e1067]:
+                - generic [ref=f48e1069]: Product
+                - generic [ref=f48e1070]: Free tier
+                - generic [ref=f48e1071]: Pricing (decreases with volume)
+                - generic [ref=f48e1072]: "1"
+                - link "Product Analytics" [ref=f48e1074] [cursor=pointer]:
+                  - /url: /product-analytics
+                - generic [ref=f48e1078]: 1 million events/mo
+                - generic [ref=f48e1079]: $0.00005/event
+                - generic [ref=f48e1081]: "2"
+                - link "Session Replay" [ref=f48e1083] [cursor=pointer]:
+                  - /url: /session-replay
+                - generic [ref=f48e1088]: 5,000 recordings/mo
+                - generic [ref=f48e1089]: $0.005/recording
+                - generic [ref=f48e1091]: "3"
+                - link "Feature Flags" [ref=f48e1093] [cursor=pointer]:
+                  - /url: /feature-flags
+                - generic [ref=f48e1098]: 1 million requests/mo
+                - generic [ref=f48e1099]: $0.0001/request
+                - generic [ref=f48e1101]: "4"
+                - link "Managed warehouse" [ref=f48e1103] [cursor=pointer]:
+                  - /url: /context-warehouse/managed-warehouse
+                - generic [ref=f48e1107]: 1 million rows/mo
+                - generic [ref=f48e1108]: $0.000015/row
+              - link "Explore pricing" [ref=f48e1111] [cursor=pointer]:
+                - /url: /pricing
+            - generic [ref=f48e1112]:
+              - heading "Why PostHog?" [level=2] [ref=f48e1113]
+              - paragraph [ref=f48e1116]: "We're different from most companies for a bunch of reasons:"
+              - list [ref=f48e1117]:
+                - listitem [ref=f48e1118]:
+                  - strong [ref=f48e1119]: Transparency.
+                  - text: You can read our
+                  - link "company handbook" [ref=f48e1121] [cursor=pointer]:
+                    - /url: /handbook
+                  - text: ", our"
+                  - link "sales manual" [ref=f48e1123] [cursor=pointer]:
+                    - /url: /handbook/growth/sales/overview
+                  - text: ", and"
+                  - link "company strategy" [ref=f48e1125] [cursor=pointer]:
+                    - /url: /handbook/why-does-posthog-exist
+                  - text: .
+                - listitem [ref=f48e1126]:
+                  - strong [ref=f48e1127]: We ship fast.
+                  - text: See our
+                  - link "changelog" [ref=f48e1129] [cursor=pointer]:
+                    - /url: /changelog
+                  - text: .
+              - list [ref=f48e1130]:
+                - listitem [ref=f48e1131]:
+                  - strong [ref=f48e1132]:
+                    - emphasis [ref=f48e1133]: Actually
+                    - text: "-technical support."
+                  - text: Our
+                  - link "support folks" [ref=f48e1137] [cursor=pointer]:
+                    - /url: /teams/support
+                  - text: all have engineering backgrounds.
+              - link "Read more about us" [ref=f48e1141] [cursor=pointer]:
+                - /url: /about
+            - generic [ref=f48e1142]:
+              - heading "Bedtime reading" [level=2] [ref=f48e1143]
+              - paragraph [ref=f48e1146]: "Still here? We've got some links that may be mildly interesting to you:"
+              - list [ref=f48e1147]:
+                - listitem [ref=f48e1148]:
+                  - link "demo.mov" [ref=f48e1150] [cursor=pointer]:
+                    - /url: /demo
+                - listitem [ref=f48e1151]:
+                  - link "Technical docs" [ref=f48e1153] [cursor=pointer]:
+                    - /url: /docs
+                - listitem [ref=f48e1154]:
+                  - link "API" [ref=f48e1156] [cursor=pointer]:
+                    - /url: /docs/api
+                - listitem [ref=f48e1157]:
+                  - link "Ask a question" [ref=f48e1159] [cursor=pointer]:
+                    - /url: /questions
+                - listitem [ref=f48e1160]:
+                  - link "Small teams at PostHog" [ref=f48e1162] [cursor=pointer]:
+                    - /url: /teams
+            - generic [ref=f48e1163]:
+              - heading "Shameless CTA" [level=2] [ref=f48e1164]
+              - paragraph [ref=f48e1165]: If nothing else has sold you on PostHog, hopefully these classic marketing tactics will.
+              - generic [ref=f48e1173]:
+                - generic [ref=f48e1174]:
+                  - generic [ref=f48e1175]:
+                    - img "PostHog Web" [ref=f48e1177]
+                    - img "People on G2 think we're great" [ref=f48e1180]
+                  - paragraph [ref=f48e1185]:
+                    - generic [ref=f48e1186]: Not
+                    - text: endorsed by Kim K
+                  - paragraph [ref=f48e1188]:
+                    - text: "*PostHog is a web product and cannot be installed by CD.We"
+                    - emphasis [ref=f48e1189]: did
+                    - text: once send some customers a floppy disk but it was a Rickroll.
+                - generic [ref=f48e1190]:
+                  - generic [ref=f48e1191]:
+                    - generic [ref=f48e1192]: Eco-friendly
+                    - paragraph [ref=f48e1199]: PostHog Web
+                    - paragraph [ref=f48e1200]: Digital download*
+                  - list [ref=f48e1201]:
+                    - listitem [ref=f48e1202]:
+                      - strong [ref=f48e1203]: Select your cloud
+                      - list [ref=f48e1204]:
+                        - listitem [ref=f48e1205]:
+                          - button "US (Virginia)" [ref=f48e1206] [cursor=pointer]
+                        - listitem [ref=f48e1207]:
+                          - button "EU (Frankfurt)" [ref=f48e1208] [cursor=pointer]
+                    - listitem [ref=f48e1209]:
+                      - strong [ref=f48e1210]: "Starts at:"
+                      - generic [ref=f48e1211]:
+                        - generic [ref=f48e1212]: $0
+                        - generic [ref=f48e1213]: Free
+                        - generic [ref=f48e1214]: ">1 left at this price!!"
+                  - link "Get started" [ref=f48e1217] [cursor=pointer]:
+                    - /url: https://app.posthog.com/signup
+                  - paragraph [ref=f48e1223]:
+                    - strong [ref=f48e1224]: "Hurry:"
+                    - text: Tons of companies signed up
+                    - button "today" [ref=f48e1225] [cursor=pointer]
+                    - text: . Act now and get $0 off your first order.
+  - region "Notifications (F8)":
+    - list

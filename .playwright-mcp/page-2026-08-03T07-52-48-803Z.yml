@@ -1,0 +1,467 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to main content" [ref=e3] [cursor=pointer]:
+      - /url: "#main"
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]: Orion
+        - list [ref=e16]:
+          - listitem [ref=e17]:
+            - 'button "Current business: Northstar Coffee. Switch business" [ref=e18]':
+              - generic [ref=e24]:
+                - generic [ref=e25]: Northstar Coffee
+                - generic [ref=e26]: Pasadena, California
+      - generic [ref=e31]:
+        - generic [ref=e32]: Workspace
+        - list [ref=e34]:
+          - listitem [ref=e35]:
+            - link "Operations" [ref=e36] [cursor=pointer]:
+              - /url: /dashboard/operations
+          - listitem [ref=e42]:
+            - link "Partners" [ref=e43] [cursor=pointer]:
+              - /url: /dashboard/partners
+          - listitem [ref=e50]:
+            - link "Continuity" [ref=e51] [cursor=pointer]:
+              - /url: /dashboard/continuity
+          - listitem [ref=e56]:
+            - link "Settings" [ref=e57] [cursor=pointer]:
+              - /url: /dashboard/settings
+      - list [ref=e63]:
+        - listitem [ref=e64]:
+          - link "Help and support" [ref=e65] [cursor=pointer]:
+            - /url: mailto:support@orion.example
+      - button "Toggle Sidebar" [ref=e74]
+    - main [ref=e75]:
+      - generic [ref=e76]:
+        - button "Toggle Sidebar" [ref=e77]
+        - generic [ref=e79]: Continuity
+        - generic [ref=e80]:
+          - button "Search ⌘K" [ref=e81]:
+            - text: Search
+            - generic [ref=e85]: ⌘K
+          - 'button "Theme: Dark. Change theme" [ref=e86]'
+          - button "Notifications, 4 needing attention" [ref=e87]
+          - button "Account menu for Dana Ruiz" [ref=e89]:
+            - generic [ref=e90]: DR
+      - generic [ref=e94]:
+        - generic [ref=e96]:
+          - heading "Bypass" [level=1] [ref=e97]
+          - paragraph [ref=e98]: What happens to the business if you die, cannot manage it, or decide to hand it on — and exactly where Orion's part of that ends.
+        - navigation "Bypass cases" [ref=e99]:
+          - list [ref=e100]:
+            - listitem [ref=e101]:
+              - link "Temporary incapacity" [ref=e102] [cursor=pointer]:
+                - /url: /dashboard/continuity/bypass?case=incapacity
+            - listitem [ref=e103]:
+              - link "Death" [ref=e104] [cursor=pointer]:
+                - /url: /dashboard/continuity/bypass?case=death
+            - listitem [ref=e105]:
+              - link "Planned transfer" [ref=e106] [cursor=pointer]:
+                - /url: /dashboard/continuity/bypass?case=transfer
+        - region "Case status" [ref=e107]:
+          - generic [ref=e108]:
+            - generic [ref=e109]:
+              - generic [ref=e110]: Limited activation
+              - generic [ref=e112]: Temporarily unable to manage business affairs · reported 2026-07-28 by Rafael Ruiz
+            - heading "Your operator has the day-to-day access you pre-authorized. Ownership, banking and payroll authority are unchanged." [level=2] [ref=e113]
+            - paragraph [ref=e114]: Marisol Vega can view the operating dashboard, schedule staff, contact vendors, and 5 more. 1 more capability is prepared but waiting on an outside institution.
+            - button "Set a transition objective" [ref=e116]
+            - paragraph [ref=e117]: Decide what this period is for and when it ends. Preparation periods are never open-ended.
+            - generic [ref=e118]:
+              - button "See what the reviewer checked" [ref=e119]
+              - paragraph [ref=e120]: Six stages · 7 of 7 conditions met
+          - generic [ref=e121]:
+            - generic [ref=e122]:
+              - term [ref=e123]: Evidence
+              - definition [ref=e124]: Independently corroborated
+              - definition [ref=e125]: Oldest document expires 2026-08-11
+            - generic [ref=e126]:
+              - term [ref=e127]: Confirmations
+              - definition [ref=e128]: Required classes in, independently
+              - definition [ref=e129]: Independence satisfied
+            - generic [ref=e130]:
+              - term [ref=e131]: Authority to manage
+              - definition [ref=e132]: Instrument verified
+              - definition [ref=e133]: Separate from the event itself
+            - generic [ref=e134]:
+              - term [ref=e135]: Outside authorization
+              - definition [ref=e136]: 0 of 3 granted
+              - definition [ref=e137]: Banks, payroll, landlords and licensing boards decide on their own terms
+            - generic [ref=e138]:
+              - term [ref=e139]: Activation ends
+              - definition [ref=e140]: 2026-08-27
+              - definition [ref=e141]: 24 days remaining, then access closes automatically
+            - generic [ref=e142]:
+              - term [ref=e143]: Governing policy
+              - definition [ref=e144]: v3 · Single-member LLC
+              - definition [ref=e145]: California, United States
+        - paragraph [ref=e146]:
+          - generic [ref=e149]: Bypass opens Orion permissions the owner authorized in advance and prepares a transition. It does not transfer ownership, add bank signatories, move licenses, or create legal authority of any kind. Authority comes from the operating agreement, a court appointment, or instruments prepared with your attorney — see docs/bypass-research.md.
+        - region "Who may act" [ref=e150]:
+          - generic [ref=e152]:
+            - heading "Who may act" [level=2] [ref=e153]
+            - paragraph [ref=e154]: Establishing what happened and establishing who may run or sell the company are separate questions. Orion never merges them.
+          - table [ref=e157]:
+            - rowgroup [ref=e158]:
+              - row [ref=e159]:
+                - columnheader "Question" [ref=e160]
+                - columnheader "Where it stands" [ref=e161]
+                - columnheader "Status" [ref=e162]
+            - rowgroup [ref=e163]:
+              - row [ref=e164]:
+                - cell "Temporarily unable to manage business affairs established" [ref=e165]
+                - cell "Verified evidence from an accepted issuer supports the event." [ref=e166]
+                - cell "Established" [ref=e167]
+              - row [ref=e169]:
+                - cell "Authority to manage the business" [ref=e170]
+                - cell "Power of attorney verified — this governs who may act, not the event." [ref=e171]
+                - cell "Established" [ref=e172]
+              - row [ref=e174]:
+                - cell "Authority to transfer ownership" [ref=e175]
+                - cell "Established only by documents executed outside Orion, with counsel. Orion never grants it." [ref=e176]
+                - cell "Not established" [ref=e177]
+              - row [ref=e179]:
+                - cell "Meridian Payroll — authorize Marisol Vega to submit payroll for approval" [ref=e180]
+                - cell "Requested. Typically 5–10 business days." [ref=e181]
+                - cell "Not established" [ref=e182]
+              - row [ref=e184]:
+                - cell "Pasadena Community Bank — recognize the agent under the durable power of attorney" [ref=e185]
+                - cell "In review. Typically 2–4 weeks." [ref=e186]
+                - cell "Not established" [ref=e187]
+              - row [ref=e189]:
+                - cell "California ABC — report the change in day-to-day control of the beer and wine license" [ref=e190]
+                - cell "Not started. Typically report within 10 days of the change; a transfer proceeds as a new application." [ref=e191]
+                - cell "Not established" [ref=e192]
+        - region "Evidence" [ref=e194]:
+          - generic [ref=e196]:
+            - heading "Evidence" [level=2] [ref=e197]
+            - paragraph [ref=e198]: Only the minimum needed to decide. Orion does not request or store a diagnosis, treatment notes, or any clinical record.
+          - table [ref=e201]:
+            - rowgroup [ref=e202]:
+              - row [ref=e203]:
+                - columnheader "Document" [ref=e204]
+                - columnheader "Issuer and dates" [ref=e205]
+                - columnheader "What Orion stores" [ref=e206]
+                - columnheader "Status" [ref=e207]
+            - rowgroup [ref=e208]:
+              - row [ref=e209]:
+                - cell "Capacity attestation Illustrative mock — not verified against any registry" [ref=e210]:
+                  - text: Capacity attestation
+                  - generic [ref=e211]: Illustrative mock — not verified against any registry
+                - cell "Dr. Anne Whitcomb Licensed physician · California Issued 2026-07-28 · review by 2026-08-11" [ref=e212]:
+                  - text: Dr. Anne Whitcomb
+                  - generic [ref=e213]: Licensed physician · California
+                  - generic [ref=e214]: Issued 2026-07-28 · review by 2026-08-11
+                - cell "Cannot manage business affairs at present. Reassessment expected 11 August 2026. No diagnosis, treatment or prognosis recorded." [ref=e215]
+                - cell "Verified" [ref=e216]
+              - row [ref=e218]:
+                - cell "Power of attorney Illustrative mock — not verified against any registry" [ref=e219]:
+                  - text: Power of attorney
+                  - generic [ref=e220]: Illustrative mock — not verified against any registry
+                - cell "Kim & Associates Attorney · California Issued 2024-03-14" [ref=e221]:
+                  - text: Kim & Associates
+                  - generic [ref=e222]: Attorney · California
+                  - generic [ref=e223]: Issued 2024-03-14
+                - 'cell "Durable financial power of attorney. Agent: Rafael Ruiz. Springs on the written determination of one licensed physician. Does not cover health care decisions." [ref=e224]'
+                - cell "Verified" [ref=e225]
+          - heading [level=3] [ref=e229]:
+            - button "How Orion reached “independently corroborated”" [ref=e230]
+        - region "Confirmations" [ref=e231]:
+          - generic [ref=e233]:
+            - heading "Confirmations" [level=2] [ref=e234]
+            - paragraph [ref=e235]: Confirmers attest to what they observed, disclose what they stand to gain, and can always abstain.
+          - table [ref=e238]:
+            - rowgroup [ref=e239]:
+              - row [ref=e240]:
+                - columnheader "Person" [ref=e241]
+                - columnheader "Roles" [ref=e242]
+                - columnheader "What they gain" [ref=e243]
+                - columnheader "Identity" [ref=e244]
+                - columnheader "Decision" [ref=e245]
+            - rowgroup [ref=e246]:
+              - row [ref=e247]:
+                - cell "Rafael Ruiz Family or loved one" [ref=e248]:
+                  - text: Rafael Ruiz
+                  - generic [ref=e249]: Family or loved one
+                - 'cell "Relationship: Spouse Legal: Agent under the durable financial power of attorney Orion: Emergency contact" [ref=e250]':
+                  - generic [ref=e251]: "Relationship: Spouse"
+                  - generic [ref=e252]: "Legal: Agent under the durable financial power of attorney"
+                  - generic [ref=e253]: "Orion: Emergency contact"
+                - cell "Stands to inherit" [ref=e254]
+                - cell "Identity document checked 2026-07-28" [ref=e255]:
+                  - text: Identity document checked
+                  - generic [ref=e256]: 2026-07-28
+                - cell "Confirmed Counted." [ref=e257]:
+                  - generic [ref=e258]: Confirmed
+                  - generic [ref=e259]: Counted.
+              - row [ref=e260]:
+                - cell "Nora Kim Legal representative" [ref=e261]:
+                  - text: Nora Kim
+                  - generic [ref=e262]: Legal representative
+                - 'cell "Relationship: None Legal: Counsel to the LLC; confirmed the agent''s authority under the instrument Orion: Legal contact" [ref=e263]':
+                  - generic [ref=e264]: "Relationship: None"
+                  - generic [ref=e265]: "Legal: Counsel to the LLC; confirmed the agent's authority under the instrument"
+                  - generic [ref=e266]: "Orion: Legal contact"
+                - cell "Paid advisor to the business" [ref=e267]
+                - cell "Security key (phishing-resistant) 2026-07-29" [ref=e268]:
+                  - text: Security key (phishing-resistant)
+                  - generic [ref=e269]: 2026-07-29
+                - cell "Confirmed Counted." [ref=e270]:
+                  - generic [ref=e271]: Confirmed
+                  - generic [ref=e272]: Counted.
+              - row [ref=e273]:
+                - cell "Amanda Cole Independent professional" [ref=e274]:
+                  - text: Amanda Cole
+                  - generic [ref=e275]: Independent professional
+                - 'cell "Relationship: None Orion: Financial contact" [ref=e276]':
+                  - generic [ref=e277]: "Relationship: None"
+                  - generic [ref=e278]: "Orion: Financial contact"
+                - cell "No financial interest disclosed" [ref=e279]
+                - cell "Identity document checked 2026-07-29" [ref=e280]:
+                  - text: Identity document checked
+                  - generic [ref=e281]: 2026-07-29
+                - cell "Confirmed Counted." [ref=e282]:
+                  - generic [ref=e283]: Confirmed
+                  - generic [ref=e284]: Counted.
+              - row [ref=e285]:
+                - cell "Marisol Vega Trusted operator" [ref=e286]:
+                  - text: Marisol Vega
+                  - generic [ref=e287]: Trusted operator
+                - 'cell "Relationship: None Business: General manager Orion: Proposed interim operator" [ref=e288]':
+                  - generic [ref=e289]: "Relationship: None"
+                  - generic [ref=e290]: "Business: General manager"
+                  - generic [ref=e291]: "Orion: Proposed interim operator"
+                - cell "Proposed interim operator" [ref=e292]
+                - cell "Identity document checked 2026-07-28" [ref=e293]:
+                  - text: Identity document checked
+                  - generic [ref=e294]: 2026-07-28
+                - cell "Abstained Abstained. Abstention is always available and is never penalised." [ref=e295]:
+                  - generic [ref=e296]: Abstained
+                  - generic [ref=e297]: Abstained. Abstention is always available and is never penalised.
+          - generic [ref=e298]:
+            - heading "These confirmations are independent of each other" [level=3] [ref=e299]
+            - list [ref=e300]:
+              - listitem [ref=e301]: "One legal representative: satisfied by Nora Kim."
+              - listitem [ref=e302]: "One independent professional with nothing to gain: satisfied by Amanda Cole."
+              - listitem [ref=e303]: "One family member or loved one: satisfied by Rafael Ruiz."
+              - listitem [ref=e304]: "Independence met: confirmations come from 3 separate interest groups, including at least one person with nothing to gain."
+            - generic [ref=e305]:
+              - button "Raise a concern privately" [ref=e306]
+              - button "Find independent counsel" [ref=e307]
+            - paragraph [ref=e308]: A private concern is seen only by the reviewer and never by the other confirmers. Abstaining is always available and is never held against you.
+        - region "Temporary capabilities" [ref=e309]:
+          - generic [ref=e311]:
+            - heading "What is actually open" [level=2] [ref=e312]
+            - paragraph [ref=e313]: Each capability is decided on its own. There is no switch that opens all of them.
+          - generic [ref=e314]:
+            - heading "Open in Orion right now" [level=3] [ref=e315]
+            - table [ref=e318]:
+              - rowgroup [ref=e319]:
+                - row [ref=e320]:
+                  - columnheader "What the person can do" [ref=e321]
+                  - columnheader "Source of authority" [ref=e322]
+                  - columnheader "Limit" [ref=e323]
+                  - columnheader "Status" [ref=e324]
+              - rowgroup [ref=e325]:
+                - row [ref=e326]:
+                  - cell "Marisol Vega can view the operating dashboard without you. View the operating dashboard · ends 2026-08-27" [ref=e327]:
+                    - text: Marisol Vega can view the operating dashboard without you.
+                    - generic [ref=e328]: View the operating dashboard · ends 2026-08-27
+                  - cell "Pre-authorized by the owner under Bypass policy v3, §temporary capabilities." [ref=e329]
+                  - cell "—" [ref=e330]
+                  - cell "Enabled in Orion" [ref=e331]
+                - row [ref=e333]:
+                  - cell "Marisol Vega can schedule staff without you. Schedule staff · ends 2026-08-27" [ref=e334]:
+                    - text: Marisol Vega can schedule staff without you.
+                    - generic [ref=e335]: Schedule staff · ends 2026-08-27
+                  - cell "Pre-authorized by the owner under Bypass policy v3, §temporary capabilities." [ref=e336]
+                  - cell "—" [ref=e337]
+                  - cell "Enabled in Orion" [ref=e338]
+                - row [ref=e340]:
+                  - cell "Marisol Vega can contact vendors without you. Contact vendors · ends 2026-08-27" [ref=e341]:
+                    - text: Marisol Vega can contact vendors without you.
+                    - generic [ref=e342]: Contact vendors · ends 2026-08-27
+                  - cell "Pre-authorized by the owner under Bypass policy v3, §temporary capabilities." [ref=e343]
+                  - cell "—" [ref=e344]
+                  - cell "Enabled in Orion" [ref=e345]
+                - row [ref=e347]:
+                  - cell "Marisol Vega can run opening and closing procedures without you. Run opening and closing procedures · ends 2026-08-27" [ref=e348]:
+                    - text: Marisol Vega can run opening and closing procedures without you.
+                    - generic [ref=e349]: Run opening and closing procedures · ends 2026-08-27
+                  - cell "Pre-authorized by the owner under Bypass policy v3, §temporary capabilities." [ref=e350]
+                  - cell "—" [ref=e351]
+                  - cell "Enabled in Orion" [ref=e352]
+                - row [ref=e354]:
+                  - cell "Marisol Vega can respond to routine customers without you. Respond to routine customers · ends 2026-08-27" [ref=e355]:
+                    - text: Marisol Vega can respond to routine customers without you.
+                    - generic [ref=e356]: Respond to routine customers · ends 2026-08-27
+                  - cell "Pre-authorized by the owner under Bypass policy v3, §temporary capabilities." [ref=e357]
+                  - cell "—" [ref=e358]
+                  - cell "Enabled in Orion" [ref=e359]
+                - row [ref=e361]:
+                  - cell "Marisol Vega can approve refunds up to $500 without you. Approve refunds · ends 2026-08-27" [ref=e362]:
+                    - text: Marisol Vega can approve refunds up to $500 without you.
+                    - generic [ref=e363]: Approve refunds · ends 2026-08-27
+                  - cell "Pre-authorized by the owner under Bypass policy v3, §temporary capabilities." [ref=e364]
+                  - cell "$500" [ref=e365]
+                  - cell "Enabled in Orion" [ref=e366]
+                - row [ref=e368]:
+                  - cell "Marisol Vega can view selected documents without you. View selected documents · ends 2026-08-27" [ref=e369]:
+                    - text: Marisol Vega can view selected documents without you.
+                    - generic [ref=e370]: View selected documents · ends 2026-08-27
+                  - cell "Pre-authorized by the owner under Bypass policy v3, §temporary capabilities." [ref=e371]
+                  - cell "—" [ref=e372]
+                  - cell "Enabled in Orion" [ref=e373]
+                - row [ref=e375]:
+                  - cell "Marisol Vega can prepare payroll without you. Prepare payroll · ends 2026-08-27" [ref=e376]:
+                    - text: Marisol Vega can prepare payroll without you.
+                    - generic [ref=e377]: Prepare payroll · ends 2026-08-27
+                  - cell "Pre-authorized by the owner under Bypass policy v3, §temporary capabilities." [ref=e378]
+                  - cell "—" [ref=e379]
+                  - cell "Enabled in Orion" [ref=e380]
+          - generic [ref=e382]:
+            - heading "Prepared by Orion, waiting on an outside institution" [level=3] [ref=e383]
+            - table [ref=e386]:
+              - rowgroup [ref=e387]:
+                - row [ref=e388]:
+                  - columnheader "What the person can do" [ref=e389]
+                  - columnheader "Source of authority" [ref=e390]
+                  - columnheader "Limit" [ref=e391]
+                  - columnheader "Status" [ref=e392]
+              - rowgroup [ref=e393]:
+                - row [ref=e394]:
+                  - cell "Marisol Vega can prepare this, but cannot complete it until Meridian Payroll authorizes their side. Submit payroll for authorized approval · ends 2026-08-27" [ref=e395]:
+                    - text: Marisol Vega can prepare this, but cannot complete it until Meridian Payroll authorizes their side.
+                    - generic [ref=e396]: Submit payroll for authorized approval · ends 2026-08-27
+                  - cell "Orion has done what it can. Meridian Payroll has its own authorization process and its own timeline." [ref=e397]
+                  - cell "—" [ref=e398]
+                  - cell "Pending outside authorization" [ref=e399]
+          - heading [level=3] [ref=e403]:
+            - button [ref=e404]
+          - paragraph [ref=e409]:
+            - generic [ref=e412]: Access inside Orion is not authority outside it. Banks, payroll providers, landlords, insurers and licensing boards each run their own authorization process, and a license transfer can be refused on the successor’s own qualification.
+        - region "Transition" [ref=e413]:
+          - generic [ref=e415]:
+            - heading "Transition" [level=2] [ref=e416]
+            - paragraph [ref=e417]: A preparation period has an objective, a lead, and an end date. It is never open-ended.
+          - generic [ref=e418]:
+            - paragraph [ref=e419]: No transition objective has been set. This case is temporary operation only, and it ends on 2026-08-27.
+            - paragraph [ref=e420]: Setting an objective opens document, diligence and approval tracking. It does not change ownership and it does not extend anyone’s access.
+            - list [ref=e421]:
+              - listitem [ref=e422]:
+                - generic [ref=e423]: Temporary operation
+                - generic [ref=e424]: 30 days
+              - listitem [ref=e425]:
+                - generic [ref=e426]: Employee or operator succession
+                - generic [ref=e427]: 120 days
+              - listitem [ref=e428]:
+                - generic [ref=e429]: Third-party sale
+                - generic [ref=e430]: 180 days
+        - region "Blockers" [ref=e431]:
+          - generic [ref=e433]:
+            - heading "Blockers" [level=2] [ref=e434]
+            - paragraph [ref=e435]: Everything standing between this case and the outcome it is preparing for.
+          - table [ref=e438]:
+            - rowgroup [ref=e439]:
+              - row [ref=e440]:
+                - columnheader "Blocker" [ref=e441]
+                - columnheader "What it stops" [ref=e442]
+                - columnheader "Owner" [ref=e443]
+                - columnheader "Next step" [ref=e444]
+            - rowgroup [ref=e445]:
+              - row [ref=e446]:
+                - 'cell "Meridian Payroll: Provider requires its own agent certification form, notarized. The statutory power of attorney alone was not accepted." [ref=e447]'
+                - cell "Authorize Marisol Vega to submit payroll for approval" [ref=e448]
+                - cell "Legal contact" [ref=e449]
+                - cell [ref=e450]:
+                  - button "Follow up with Meridian Payroll — typically 5–10 business days" [ref=e451]
+              - row [ref=e452]:
+                - 'cell "Pasadena Community Bank: Bank legal review in progress; a bank-specific POA form was requested." [ref=e453]'
+                - cell "Recognize the agent under the durable power of attorney" [ref=e454]
+                - cell "Legal contact" [ref=e455]
+                - cell [ref=e456]:
+                  - button "Follow up with Pasadena Community Bank — typically 2–4 weeks" [ref=e457]
+              - row [ref=e458]:
+                - 'cell "California ABC: Nobody has been assigned to file the report." [ref=e459]'
+                - cell "Report the change in day-to-day control of the beer and wine license" [ref=e460]
+                - cell "Legal contact" [ref=e461]
+                - cell [ref=e462]:
+                  - button "Follow up with California ABC — typically report within 10 days of the change; a transfer proceeds as a new application" [ref=e463]
+        - region "Audit trail" [ref=e464]:
+          - generic [ref=e466]:
+            - heading "Audit trail" [level=2] [ref=e467]
+            - paragraph [ref=e468]: Every consequential action, including the ones Orion refused.
+          - table [ref=e471]:
+            - rowgroup [ref=e472]:
+              - row [ref=e473]:
+                - columnheader "When" [ref=e474]
+                - columnheader "Who" [ref=e475]
+                - columnheader "What" [ref=e476]
+                - columnheader "Why" [ref=e477]
+                - columnheader "State" [ref=e478]
+            - rowgroup [ref=e479]:
+              - row [ref=e480]:
+                - cell "2026-08-01 14:22" [ref=e481]:
+                  - text: 2026-08-01
+                  - generic [ref=e482]: 14:22
+                - cell "Marisol Vega Manual · web · Pasadena, CA" [ref=e483]:
+                  - text: Marisol Vega
+                  - generic [ref=e484]: Manual · web · Pasadena, CA
+                - cell "Approved a $120 refund" [ref=e485]
+                - cell "Wholesale order cancelled by the customer; within the $500 ceiling." [ref=e486]
+                - cell "Limited activation Policy v3" [ref=e487]:
+                  - text: Limited activation
+                  - generic [ref=e488]: Policy v3
+              - row [ref=e489]:
+                - cell "2026-07-29 09:30" [ref=e490]:
+                  - text: 2026-07-29
+                  - generic [ref=e491]: 09:30
+                - cell "Nora Kim Manual · web · security key · Pasadena, CA" [ref=e492]:
+                  - text: Nora Kim
+                  - generic [ref=e493]: Manual · web · security key · Pasadena, CA
+                - cell "Approve limited activation" [ref=e494]
+                - cell "Attestation verified, instrument confirmed, three independent confirmation classes in, no dispute." [ref=e495]
+                - cell "Under review → Limited activation Policy v3" [ref=e496]:
+                  - text: Under review → Limited activation
+                  - generic [ref=e497]: Policy v3
+              - row [ref=e498]:
+                - cell "2026-07-29 10:05" [ref=e499]:
+                  - text: 2026-07-29
+                  - generic [ref=e500]: 10:05
+                - cell "Orion Automated · scheduled evaluation" [ref=e501]:
+                  - text: Orion
+                  - generic [ref=e502]: Automated · scheduled evaluation
+                - cell "Send to review" [ref=e503]
+                - cell "Required confirmation classes satisfied with independence." [ref=e504]
+                - cell "Confirmations pending → Under review Policy v3" [ref=e505]:
+                  - text: Confirmations pending → Under review
+                  - generic [ref=e506]: Policy v3
+              - row [ref=e507]:
+                - cell "2026-07-29 09:06" [ref=e508]:
+                  - text: 2026-07-29
+                  - generic [ref=e509]: 09:06
+                - cell "Nora Kim Manual · web · Los Angeles, CA" [ref=e510]:
+                  - text: Nora Kim
+                  - generic [ref=e511]: Manual · web · Los Angeles, CA
+                - cell "Open confirmations" [ref=e512]
+                - cell "Capacity statement verified; issuer is an accepted class for this event." [ref=e513]
+                - cell "Evidence pending → Confirmations pending Policy v3" [ref=e514]:
+                  - text: Evidence pending → Confirmations pending
+                  - generic [ref=e515]: Policy v3
+              - row [ref=e516]:
+                - cell "2026-07-28 07:40" [ref=e517]:
+                  - text: 2026-07-28
+                  - generic [ref=e518]: 07:40
+                - cell "Rafael Ruiz Manual · mobile · Pasadena, CA" [ref=e519]:
+                  - text: Rafael Ruiz
+                  - generic [ref=e520]: Manual · mobile · Pasadena, CA
+                - cell "Report an event" [ref=e521]
+                - cell "Reported that Dana cannot manage business affairs. No access changed." [ref=e522]
+                - cell "Monitoring → Event reported Policy v3" [ref=e523]:
+                  - text: Monitoring → Event reported
+                  - generic [ref=e524]: Policy v3
+          - paragraph [ref=e525]:
+            - generic [ref=e528]: "Prototype: audit records are held in memory and evidence verification is a deterministic mock. Immutable storage, signed policy versions and real issuer verification are named as unresolved in docs/bypass-security-model.md."
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e534] [cursor=pointer]
+  - alert [ref=e538]

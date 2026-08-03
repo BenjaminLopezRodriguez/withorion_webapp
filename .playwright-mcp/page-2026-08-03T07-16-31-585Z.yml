@@ -1,0 +1,91 @@
+- generic [active] [ref=f64e1]:
+  - generic [ref=f64e2]:
+    - link "Skip to main content" [ref=f64e3] [cursor=pointer]:
+      - /url: "#main"
+    - generic [ref=f64e6]:
+      - generic [ref=f64e7]:
+        - generic [ref=f64e8]: Orion
+        - list [ref=f64e16]:
+          - listitem [ref=f64e17]:
+            - 'button "Current business: Northstar Coffee. Switch business" [ref=f64e18]':
+              - generic [ref=f64e24]:
+                - generic [ref=f64e25]: Northstar Coffee
+                - generic [ref=f64e26]: Pasadena, California
+      - generic [ref=f64e31]:
+        - generic [ref=f64e32]: Workspace
+        - list [ref=f64e34]:
+          - listitem [ref=f64e35]:
+            - link "Operations" [ref=f64e36] [cursor=pointer]:
+              - /url: /dashboard/operations
+          - listitem [ref=f64e42]:
+            - link "Partners" [ref=f64e43] [cursor=pointer]:
+              - /url: /dashboard/partners
+          - listitem [ref=f64e50]:
+            - link "Continuity" [ref=f64e51] [cursor=pointer]:
+              - /url: /dashboard/continuity
+          - listitem [ref=f64e56]:
+            - link "Settings" [ref=f64e57] [cursor=pointer]:
+              - /url: /dashboard/settings
+      - list [ref=f64e63]:
+        - listitem [ref=f64e64]:
+          - link "Help and support" [ref=f64e65] [cursor=pointer]:
+            - /url: mailto:support@orion.example
+      - button "Toggle Sidebar" [ref=f64e74]
+    - main [ref=f64e75]:
+      - generic [ref=f64e76]:
+        - button "Toggle Sidebar" [ref=f64e77]
+        - generic [ref=f64e79]: Settings
+        - generic [ref=f64e80]:
+          - button "Search ⌘K" [ref=f64e81]:
+            - text: Search
+            - generic [ref=f64e85]: ⌘K
+          - button "Notifications, 4 needing attention" [ref=f64e86]
+          - button "Account menu for Dana Ruiz" [ref=f64e88]:
+            - generic [ref=f64e89]: DR
+      - generic [ref=f64e93]:
+        - generic [ref=f64e95]:
+          - heading "Settings" [level=1] [ref=f64e96]
+          - paragraph [ref=f64e97]: Business details, team access, billing, and the controls that protect your account.
+        - generic [ref=f64e98]:
+          - tablist [ref=f64e100]:
+            - tab "Business" [selected] [ref=f64e101]
+            - tab "Team" [ref=f64e102]
+            - tab "Billing" [ref=f64e103]
+            - tab "Notifications" [ref=f64e104]
+            - tab "Security" [ref=f64e105]
+          - tabpanel "Business" [ref=f64e106]:
+            - generic [ref=f64e109]:
+              - generic [ref=f64e111]:
+                - heading "Business details" [level=2] [ref=f64e112]
+                - paragraph [ref=f64e113]: Used across continuity plans, partner matching, and handover documents.
+              - group "Identity" [ref=f64e114]:
+                - generic [ref=f64e116]:
+                  - generic [ref=f64e117]:
+                    - generic [ref=f64e118]: Business name
+                    - textbox "Business name" [ref=f64e119]: Northstar Coffee
+                  - generic [ref=f64e120]:
+                    - generic [ref=f64e121]: Business type
+                    - textbox "Business type" [ref=f64e122]: Independent coffee shop
+                  - generic [ref=f64e123]:
+                    - generic [ref=f64e124]: Location
+                    - textbox "Location" [ref=f64e125]: Pasadena, California
+                  - generic [ref=f64e126]:
+                    - generic [ref=f64e127]: Owner
+                    - textbox "Owner" [ref=f64e128]: Dana Ruiz
+              - group "How the business runs" [ref=f64e129]:
+                - generic [ref=f64e131]:
+                  - generic [ref=f64e132]:
+                    - generic [ref=f64e133]: Operating hours
+                    - textbox "Operating hours" [ref=f64e134]: Mon–Sun · 6:00 AM – 7:00 PM
+                    - paragraph [ref=f64e135]: Sets the shift windows on your coverage plan.
+                  - generic [ref=f64e136]:
+                    - generic [ref=f64e137]: Employee count
+                    - spinbutton "Employee count" [ref=f64e138]: "12"
+                  - generic [ref=f64e139]:
+                    - generic [ref=f64e140]: Annual revenue range
+                    - combobox "Annual revenue range" [ref=f64e141]
+                    - combobox [ref=f64e142]
+                    - paragraph [ref=f64e143]: A range, never an exact figure. Used only to size your closure exposure and recommend a plan. Visible to you and anyone you invite as an owner.
+              - button "Save changes" [ref=f64e145]
+  - region "Notifications alt+T"
+  - alert [ref=f64e146]

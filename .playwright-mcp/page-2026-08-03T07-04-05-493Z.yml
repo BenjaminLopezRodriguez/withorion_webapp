@@ -1,0 +1,46 @@
+- generic [active] [ref=f56e1]:
+  - generic [ref=f56e2]:
+    - link "Skip to main content" [ref=f56e3] [cursor=pointer]:
+      - /url: "#main"
+    - generic [ref=f56e6]:
+      - generic [ref=f56e7]:
+        - generic [ref=f56e8]: Orion
+        - list [ref=f56e16]:
+          - listitem [ref=f56e17]:
+            - 'button "Current business: Northstar Coffee. Switch business" [ref=f56e18]':
+              - generic [ref=f56e24]:
+                - generic [ref=f56e25]: Northstar Coffee
+                - generic [ref=f56e26]: Pasadena, California
+      - generic [ref=f56e31]:
+        - generic [ref=f56e32]: Workspace
+        - list [ref=f56e34]:
+          - listitem [ref=f56e35]:
+            - link "Operations" [ref=f56e36] [cursor=pointer]:
+              - /url: /dashboard/operations
+          - listitem [ref=f56e42]:
+            - link "Partners" [ref=f56e43] [cursor=pointer]:
+              - /url: /dashboard/partners
+          - listitem [ref=f56e50]:
+            - link "Continuity" [ref=f56e51] [cursor=pointer]:
+              - /url: /dashboard/continuity
+          - listitem [ref=f56e56]:
+            - link "Settings" [ref=f56e57] [cursor=pointer]:
+              - /url: /dashboard/settings
+      - list [ref=f56e63]:
+        - listitem [ref=f56e64]:
+          - link "Help and support" [ref=f56e65] [cursor=pointer]:
+            - /url: mailto:support@orion.example
+      - button "Toggle Sidebar" [ref=f56e74]
+    - main [ref=f56e75]:
+      - generic [ref=f56e76]:
+        - button "Toggle Sidebar" [ref=f56e77]
+        - generic [ref=f56e79]: Operations
+        - generic [ref=f56e80]:
+          - button "Search ⌘K" [ref=f56e81]:
+            - text: Search
+            - generic [ref=f56e85]: ⌘K
+          - button "Notifications, 4 needing attention" [ref=f56e86]
+          - button "Account menu for Dana Ruiz" [ref=f56e88]:
+            - generic [ref=f56e89]: DR
+      - generic "Loading operations" [ref=f56e93]
+  - region "Notifications alt+T"

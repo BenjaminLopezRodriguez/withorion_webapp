@@ -1,0 +1,362 @@
+[     310ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_react-dom_016ff004._.js:14537
+[   33386ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   33460ms] [ERROR] ./src/components/orion/partners-browser.tsx:386:29
+Parsing ecmascript source code failed
+  384 |                   />
+  385 |                 ))}
+> 386 |               </CardContent>
+      |                             ^
+> 387 |             </Card>
+      | ^^^^^^^^^^^^^
+  388 |           )}
+  389 |         </TabsContent>
+  390 |
+
+Expected '</', got 'jsx text (
+            )'
+
+Import trace:
+  Server Component:
+    ./src/components/orion/partners-browser.tsx
+    ./src/app/(dashboard)/dashboard/partners/page.tsx @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_d8d3ba12._.js:2417
+[   33462ms] [LOG] {file: Object} @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_next-devtools_index_8cea3767.js:16058
+[   38638ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   38902ms] [LOG] [Fast Refresh] done in 241ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[   57028ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   57122ms] [LOG] [Fast Refresh] done in 194ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[   63642ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   63671ms] [LOG] [Fast Refresh] done in 88ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[  115075ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[  115078ms] [LOG] [Fast Refresh] done in 102ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[  120855ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[  120891ms] [LOG] [Fast Refresh] done in 137ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[  137906ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[  137912ms] [LOG] [Fast Refresh] done in 107ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[  164926ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[  164927ms] [LOG] [Fast Refresh] done in 103ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[  192271ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[  192299ms] [LOG] [Fast Refresh] done in 75ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[  211299ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[  211329ms] [LOG] [Fast Refresh] done in 60ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[  219500ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[  219698ms] [ERROR] ./src/components/landing/hero.tsx:10:14
+Parsing ecmascript source code failed
+   8 |     {/* Calm central composition: substantial whitespace, one editorial
+   9 |         headline at display weight, one dominant action. Not a bento grid. */}
+> 10 |     <section className="pt-24 pb-20 sm:pt-32 sm:pb-28">
+     |              ^^^^^^^^^
+  11 |       <div className="mx-auto max-w-6xl px-6">
+  12 |         <div className="max-w-3xl">
+  13 |           <h1 className="text-display text-foreground text-balance">
+
+Expected ',', got 'className'
+
+Import trace:
+  Server Component:
+    ./src/components/landing/hero.tsx
+    ./src/app/page.tsx @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_d8d3ba12._.js:2417
+[  219698ms] [ERROR] ./src/components/landing/site-header.tsx:12:13
+Parsing ecmascript source code failed
+  10 |     {/* Minimal navigation, no hard rule: the reference sites that read as
+  11 |         confident all use text-only nav on an unbroken canvas. */}
+> 12 |     <header className="bg-canvas/85 sticky top-0 z-40 backdrop-blur-sm">
+     |             ^^^^^^^^^
+  13 |       <div className="mx-auto flex h-20 max-w-6xl items-center gap-6 px-6">
+  14 |         <Link href="/" aria-label="Orion home" className="rounded-control">
+  15 |           <OrionMark showName />
+
+Expected ',', got 'className'
+
+Import trace:
+  Server Component:
+    ./src/components/landing/site-header.tsx
+    ./src/app/page.tsx @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_d8d3ba12._.js:2417
+[  219699ms] [LOG] {file: Object} @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_next-devtools_index_8cea3767.js:16058
+[  219726ms] [ERROR] ./src/components/landing/hero.tsx:10:14
+Parsing ecmascript source code failed
+   8 |     {/* Calm central composition: substantial whitespace, one editorial
+   9 |         headline at display weight, one dominant action. Not a bento grid. */}
+> 10 |     <section className="pt-24 pb-20 sm:pt-32 sm:pb-28">
+     |              ^^^^^^^^^
+  11 |       <div className="mx-auto max-w-6xl px-6">
+  12 |         <div className="max-w-3xl">
+  13 |           <h1 className="text-display text-foreground text-balance">
+
+Expected ',', got 'className'
+
+Import trace:
+  Server Component:
+    ./src/components/landing/hero.tsx
+    ./src/app/page.tsx @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_d8d3ba12._.js:2417
+[  219726ms] [ERROR] ./src/components/landing/site-header.tsx:12:13
+Parsing ecmascript source code failed
+  10 |     {/* Minimal navigation, no hard rule: the reference sites that read as
+  11 |         confident all use text-only nav on an unbroken canvas. */}
+> 12 |     <header className="bg-canvas/85 sticky top-0 z-40 backdrop-blur-sm">
+     |             ^^^^^^^^^
+  13 |       <div className="mx-auto flex h-20 max-w-6xl items-center gap-6 px-6">
+  14 |         <Link href="/" aria-label="Orion home" className="rounded-control">
+  15 |           <OrionMark showName />
+
+Expected ',', got 'className'
+
+Import trace:
+  Server Component:
+    ./src/components/landing/site-header.tsx
+    ./src/app/page.tsx @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_d8d3ba12._.js:2417
+[  219807ms] [ERROR] ./src/components/landing/hero.tsx:10:14
+Parsing ecmascript source code failed
+   8 |     {/* Calm central composition: substantial whitespace, one editorial
+   9 |         headline at display weight, one dominant action. Not a bento grid. */}
+> 10 |     <section className="pt-24 pb-20 sm:pt-32 sm:pb-28">
+     |              ^^^^^^^^^
+  11 |       <div className="mx-auto max-w-6xl px-6">
+  12 |         <div className="max-w-3xl">
+  13 |           <h1 className="text-display text-foreground text-balance">
+
+Expected ',', got 'className'
+
+Import trace:
+  Server Component:
+    ./src/components/landing/hero.tsx
+    ./src/app/page.tsx @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_d8d3ba12._.js:2417
+[  219807ms] [ERROR] ./src/components/landing/site-header.tsx:12:13
+Parsing ecmascript source code failed
+  10 |     {/* Minimal navigation, no hard rule: the reference sites that read as
+  11 |         confident all use text-only nav on an unbroken canvas. */}
+> 12 |     <header className="bg-canvas/85 sticky top-0 z-40 backdrop-blur-sm">
+     |             ^^^^^^^^^
+  13 |       <div className="mx-auto flex h-20 max-w-6xl items-center gap-6 px-6">
+  14 |         <Link href="/" aria-label="Orion home" className="rounded-control">
+  15 |           <OrionMark showName />
+
+Expected ',', got 'className'
+
+Import trace:
+  Server Component:
+    ./src/components/landing/site-header.tsx
+    ./src/app/page.tsx @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_d8d3ba12._.js:2417
+[  219830ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[  220005ms] [ERROR] ./src/components/landing/hero.tsx:10:14
+Parsing ecmascript source code failed
+   8 |     {/* Calm central composition: substantial whitespace, one editorial
+   9 |         headline at display weight, one dominant action. Not a bento grid. */}
+> 10 |     <section className="pt-24 pb-20 sm:pt-32 sm:pb-28">
+     |              ^^^^^^^^^
+  11 |       <div className="mx-auto max-w-6xl px-6">
+  12 |         <div className="max-w-3xl">
+  13 |           <h1 className="text-display text-foreground text-balance">
+
+Expected ',', got 'className'
+
+Import trace:
+  Server Component:
+    ./src/components/landing/hero.tsx
+    ./src/app/page.tsx @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_d8d3ba12._.js:2417
+[  220005ms] [ERROR] ./src/components/landing/site-header.tsx:12:13
+Parsing ecmascript source code failed
+  10 |     {/* Minimal navigation, no hard rule: the reference sites that read as
+  11 |         confident all use text-only nav on an unbroken canvas. */}
+> 12 |     <header className="bg-canvas/85 sticky top-0 z-40 backdrop-blur-sm">
+     |             ^^^^^^^^^
+  13 |       <div className="mx-auto flex h-20 max-w-6xl items-center gap-6 px-6">
+  14 |         <Link href="/" aria-label="Orion home" className="rounded-control">
+  15 |           <OrionMark showName />
+
+Expected ',', got 'className'
+
+Import trace:
+  Server Component:
+    ./src/components/landing/site-header.tsx
+    ./src/app/page.tsx @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_d8d3ba12._.js:2417
+[  220092ms] [ERROR] ./src/components/landing/hero.tsx:10:14
+Parsing ecmascript source code failed
+   8 |     {/* Calm central composition: substantial whitespace, one editorial
+   9 |         headline at display weight, one dominant action. Not a bento grid. */}
+> 10 |     <section className="pt-24 pb-20 sm:pt-32 sm:pb-28">
+     |              ^^^^^^^^^
+  11 |       <div className="mx-auto max-w-6xl px-6">
+  12 |         <div className="max-w-3xl">
+  13 |           <h1 className="text-display text-foreground text-balance">
+
+Expected ',', got 'className'
+
+Import trace:
+  Server Component:
+    ./src/components/landing/hero.tsx
+    ./src/app/page.tsx @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_d8d3ba12._.js:2417
+[  220092ms] [ERROR] ./src/components/landing/site-header.tsx:12:13
+Parsing ecmascript source code failed
+  10 |     {/* Minimal navigation, no hard rule: the reference sites that read as
+  11 |         confident all use text-only nav on an unbroken canvas. */}
+> 12 |     <header className="bg-canvas/85 sticky top-0 z-40 backdrop-blur-sm">
+     |             ^^^^^^^^^
+  13 |       <div className="mx-auto flex h-20 max-w-6xl items-center gap-6 px-6">
+  14 |         <Link href="/" aria-label="Orion home" className="rounded-control">
+  15 |           <OrionMark showName />
+
+Expected ',', got 'className'
+
+Import trace:
+  Server Component:
+    ./src/components/landing/site-header.tsx
+    ./src/app/page.tsx @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_d8d3ba12._.js:2417
+[  220110ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[  220382ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[  220759ms] [ERROR] ./src/components/landing/hero.tsx:10:14
+Parsing ecmascript source code failed
+   8 |     {/* Calm central composition: substantial whitespace, one editorial
+   9 |         headline at display weight, one dominant action. Not a bento grid. */}
+> 10 |     <section className="pt-24 pb-20 sm:pt-32 sm:pb-28">
+     |              ^^^^^^^^^
+  11 |       <div className="mx-auto max-w-6xl px-6">
+  12 |         <div className="max-w-3xl">
+  13 |           <h1 className="text-display text-foreground text-balance">
+
+Expected ',', got 'className'
+
+Import trace:
+  Server Component:
+    ./src/components/landing/hero.tsx
+    ./src/app/page.tsx @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_d8d3ba12._.js:2417
+[  220759ms] [ERROR] ./src/components/landing/site-header.tsx:12:13
+Parsing ecmascript source code failed
+  10 |     {/* Minimal navigation, no hard rule: the reference sites that read as
+  11 |         confident all use text-only nav on an unbroken canvas. */}
+> 12 |     <header className="bg-canvas/85 sticky top-0 z-40 backdrop-blur-sm">
+     |             ^^^^^^^^^
+  13 |       <div className="mx-auto flex h-20 max-w-6xl items-center gap-6 px-6">
+  14 |         <Link href="/" aria-label="Orion home" className="rounded-control">
+  15 |           <OrionMark showName />
+
+Expected ',', got 'className'
+
+Import trace:
+  Server Component:
+    ./src/components/landing/site-header.tsx
+    ./src/app/page.tsx @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_d8d3ba12._.js:2417
+[  220842ms] [ERROR] ./src/components/landing/hero.tsx:10:14
+Parsing ecmascript source code failed
+   8 |     {/* Calm central composition: substantial whitespace, one editorial
+   9 |         headline at display weight, one dominant action. Not a bento grid. */}
+> 10 |     <section className="pt-24 pb-20 sm:pt-32 sm:pb-28">
+     |              ^^^^^^^^^
+  11 |       <div className="mx-auto max-w-6xl px-6">
+  12 |         <div className="max-w-3xl">
+  13 |           <h1 className="text-display text-foreground text-balance">
+
+Expected ',', got 'className'
+
+Import trace:
+  Server Component:
+    ./src/components/landing/hero.tsx
+    ./src/app/page.tsx @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_d8d3ba12._.js:2417
+[  220842ms] [ERROR] ./src/components/landing/site-header.tsx:12:13
+Parsing ecmascript source code failed
+  10 |     {/* Minimal navigation, no hard rule: the reference sites that read as
+  11 |         confident all use text-only nav on an unbroken canvas. */}
+> 12 |     <header className="bg-canvas/85 sticky top-0 z-40 backdrop-blur-sm">
+     |             ^^^^^^^^^
+  13 |       <div className="mx-auto flex h-20 max-w-6xl items-center gap-6 px-6">
+  14 |         <Link href="/" aria-label="Orion home" className="rounded-control">
+  15 |           <OrionMark showName />
+
+Expected ',', got 'className'
+
+Import trace:
+  Server Component:
+    ./src/components/landing/site-header.tsx
+    ./src/app/page.tsx @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_d8d3ba12._.js:2417
+[  220861ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[  221346ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[  221627ms] [ERROR] ./src/components/landing/hero.tsx:10:14
+Parsing ecmascript source code failed
+   8 |     {/* Calm central composition: substantial whitespace, one editorial
+   9 |         headline at display weight, one dominant action. Not a bento grid. */}
+> 10 |     <section className="pt-24 pb-20 sm:pt-32 sm:pb-28">
+     |              ^^^^^^^^^
+  11 |       <div className="mx-auto max-w-6xl px-6">
+  12 |         <div className="max-w-3xl">
+  13 |           <h1 className="text-display text-foreground text-balance">
+
+Expected ',', got 'className'
+
+Import trace:
+  Server Component:
+    ./src/components/landing/hero.tsx
+    ./src/app/page.tsx @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_d8d3ba12._.js:2417
+[  221627ms] [ERROR] ./src/components/landing/site-header.tsx:12:13
+Parsing ecmascript source code failed
+  10 |     {/* Minimal navigation, no hard rule: the reference sites that read as
+  11 |         confident all use text-only nav on an unbroken canvas. */}
+> 12 |     <header className="bg-canvas/85 sticky top-0 z-40 backdrop-blur-sm">
+     |             ^^^^^^^^^
+  13 |       <div className="mx-auto flex h-20 max-w-6xl items-center gap-6 px-6">
+  14 |         <Link href="/" aria-label="Orion home" className="rounded-control">
+  15 |           <OrionMark showName />
+
+Expected ',', got 'className'
+
+Import trace:
+  Server Component:
+    ./src/components/landing/site-header.tsx
+    ./src/app/page.tsx @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_d8d3ba12._.js:2417
+[  221719ms] [ERROR] ./src/components/landing/hero.tsx:10:14
+Parsing ecmascript source code failed
+   8 |     {/* Calm central composition: substantial whitespace, one editorial
+   9 |         headline at display weight, one dominant action. Not a bento grid. */}
+> 10 |     <section className="pt-24 pb-20 sm:pt-32 sm:pb-28">
+     |              ^^^^^^^^^
+  11 |       <div className="mx-auto max-w-6xl px-6">
+  12 |         <div className="max-w-3xl">
+  13 |           <h1 className="text-display text-foreground text-balance">
+
+Expected ',', got 'className'
+
+Import trace:
+  Server Component:
+    ./src/components/landing/hero.tsx
+    ./src/app/page.tsx @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_d8d3ba12._.js:2417
+[  221719ms] [ERROR] ./src/components/landing/site-header.tsx:12:13
+Parsing ecmascript source code failed
+  10 |     {/* Minimal navigation, no hard rule: the reference sites that read as
+  11 |         confident all use text-only nav on an unbroken canvas. */}
+> 12 |     <header className="bg-canvas/85 sticky top-0 z-40 backdrop-blur-sm">
+     |             ^^^^^^^^^
+  13 |       <div className="mx-auto flex h-20 max-w-6xl items-center gap-6 px-6">
+  14 |         <Link href="/" aria-label="Orion home" className="rounded-control">
+  15 |           <OrionMark showName />
+
+Expected ',', got 'className'
+
+Import trace:
+  Server Component:
+    ./src/components/landing/site-header.tsx
+    ./src/app/page.tsx @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_d8d3ba12._.js:2417
+[  221727ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[  237629ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[  237633ms] [ERROR] ./src/components/landing/site-header.tsx:12:13
+Parsing ecmascript source code failed
+  10 |     {/* Minimal navigation, no hard rule: the reference sites that read as
+  11 |         confident all use text-only nav on an unbroken canvas. */}
+> 12 |     <header className="bg-canvas/85 sticky top-0 z-40 backdrop-blur-sm">
+     |             ^^^^^^^^^
+  13 |       <div className="mx-auto flex h-20 max-w-6xl items-center gap-6 px-6">
+  14 |         <Link href="/" aria-label="Orion home" className="rounded-control">
+  15 |           <OrionMark showName />
+
+Expected ',', got 'className'
+
+Import trace:
+  Server Component:
+    ./src/components/landing/site-header.tsx
+    ./src/app/page.tsx @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_d8d3ba12._.js:2417
+[  237634ms] [LOG] {file: Object} @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_next-devtools_index_8cea3767.js:16058
+[  243858ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[  243942ms] [LOG] [Fast Refresh] done in 89ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[  252797ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[  252816ms] [LOG] [Fast Refresh] done in 119ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[  277717ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[  277942ms] [LOG] [Fast Refresh] done in 132ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[  302560ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[  302566ms] [LOG] [Fast Refresh] done in 107ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816

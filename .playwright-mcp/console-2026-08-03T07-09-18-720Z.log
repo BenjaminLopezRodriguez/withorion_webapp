@@ -1,0 +1,9 @@
+[     226ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_react-dom_016ff004._.js:14537
+[   32502ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   32632ms] [LOG] [Fast Refresh] done in 100ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[   63756ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   63875ms] [LOG] [Fast Refresh] done in 182ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[   64059ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   64340ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3001/?_rsc=_mjR7ylJSLpkZcZ3:0
+[   64343ms] [LOG] [Fast Refresh] done in 385ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[   65088ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_react-dom_016ff004._.js:14537

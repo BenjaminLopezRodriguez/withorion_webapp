@@ -1,0 +1,186 @@
+- generic [active] [ref=f59e1]:
+  - generic [ref=f59e2]:
+    - link "Skip to main content" [ref=f59e3] [cursor=pointer]:
+      - /url: "#main"
+    - generic [ref=f59e6]:
+      - generic [ref=f59e7]:
+        - generic [ref=f59e8]: Orion
+        - list [ref=f59e16]:
+          - listitem [ref=f59e17]:
+            - 'button "Current business: Northstar Coffee. Switch business" [ref=f59e18]':
+              - generic [ref=f59e24]:
+                - generic [ref=f59e25]: Northstar Coffee
+                - generic [ref=f59e26]: Pasadena, California
+      - generic [ref=f59e31]:
+        - generic [ref=f59e32]: Workspace
+        - list [ref=f59e34]:
+          - listitem [ref=f59e35]:
+            - link "Operations" [ref=f59e36] [cursor=pointer]:
+              - /url: /dashboard/operations
+          - listitem [ref=f59e42]:
+            - link "Partners" [ref=f59e43] [cursor=pointer]:
+              - /url: /dashboard/partners
+          - listitem [ref=f59e50]:
+            - link "Continuity" [ref=f59e51] [cursor=pointer]:
+              - /url: /dashboard/continuity
+          - listitem [ref=f59e56]:
+            - link "Settings" [ref=f59e57] [cursor=pointer]:
+              - /url: /dashboard/settings
+      - list [ref=f59e63]:
+        - listitem [ref=f59e64]:
+          - link "Help and support" [ref=f59e65] [cursor=pointer]:
+            - /url: mailto:support@orion.example
+      - button "Toggle Sidebar" [ref=f59e74]
+    - main [ref=f59e75]:
+      - generic [ref=f59e76]:
+        - button "Toggle Sidebar" [ref=f59e77]
+        - generic [ref=f59e79]: Partners
+        - generic [ref=f59e80]:
+          - button "Search ⌘K" [ref=f59e81]:
+            - text: Search
+            - generic [ref=f59e85]: ⌘K
+          - button "Notifications, 4 needing attention" [ref=f59e86]
+          - button "Account menu for Dana Ruiz" [ref=f59e88]:
+            - generic [ref=f59e89]: DR
+      - generic [ref=f59e93]:
+        - generic [ref=f59e95]:
+          - heading "Partners" [level=1] [ref=f59e96]
+          - paragraph [ref=f59e97]: Develop the people who could run your business — your own team first, the operator network second.
+        - generic [ref=f59e99]:
+          - tablist [ref=f59e100]:
+            - tab "Your bench (5)" [selected] [ref=f59e101]
+            - tab "Find operators" [ref=f59e102]
+            - tab "Saved (3)" [ref=f59e103]
+          - tabpanel "Your bench (5)" [ref=f59e104]:
+            - generic [ref=f59e106]:
+              - heading "Who could cover you" [level=2] [ref=f59e107]
+              - paragraph [ref=f59e108]: Your own team and your connected partners, ranked by how much they have actually run.
+            - generic [ref=f59e110]:
+              - generic [ref=f59e111]:
+                - generic [ref=f59e112]: MO
+                - generic [ref=f59e114]:
+                  - generic [ref=f59e115]:
+                    - generic [ref=f59e116]:
+                      - button "Marcus Okafor" [ref=f59e117]
+                      - generic [ref=f59e118]: Multi-unit general manager, Verve Coffee
+                      - generic [ref=f59e119]: Partner network
+                    - generic [ref=f59e121]:
+                      - paragraph [ref=f59e122]:
+                        - text: Named backup operator
+                        - generic [ref=f59e123]: · stage 5 of 5
+                      - 'list "Trust stage: Named backup operator, stage 5 of 5" [ref=f59e124]':
+                        - listitem [ref=f59e125]
+                        - listitem [ref=f59e127]
+                        - listitem [ref=f59e129]
+                        - listitem [ref=f59e131]
+                        - listitem [ref=f59e133]
+                    - list [ref=f59e135]:
+                      - listitem [ref=f59e136]: 14 recorded assignments over 11 years
+                      - listitem [ref=f59e137]: "Bluebird Roasters: 4 months — revenue flat, zero turnover"
+                      - listitem [ref=f59e138]: Reputation 96 from 14 assignments, 9 owner references, no unresolved incidents
+                  - generic [ref=f59e139]:
+                    - paragraph [ref=f59e140]: Weekends and short-notice coverage
+                    - button "Confirm availability" [ref=f59e141]
+              - generic [ref=f59e142]:
+                - generic [ref=f59e143]: MV
+                - generic [ref=f59e145]:
+                  - generic [ref=f59e146]:
+                    - generic [ref=f59e147]:
+                      - generic [ref=f59e148]: Marisol Vega
+                      - generic [ref=f59e149]: General manager
+                      - generic [ref=f59e150]: Your team
+                    - generic [ref=f59e152]:
+                      - paragraph [ref=f59e153]:
+                        - text: Worked a shift
+                        - generic [ref=f59e154]: · stage 3 of 5
+                      - 'list "Trust stage: Worked a shift, stage 3 of 5" [ref=f59e155]':
+                        - listitem [ref=f59e156]
+                        - listitem [ref=f59e158]
+                        - listitem [ref=f59e160]
+                        - listitem [ref=f59e162]
+                        - listitem [ref=f59e164]
+                    - list [ref=f59e166]:
+                      - listitem [ref=f59e167]: 11 shifts run with you off-site, 96 supervised
+                      - listitem [ref=f59e168]: Trained on opening & closing, inventory ordering, cash handling
+                    - paragraph [ref=f59e169]:
+                      - generic [ref=f59e172]: "Cannot yet: payroll run, Vendor contract negotiation"
+                  - generic [ref=f59e173]:
+                    - paragraph [ref=f59e174]: On shift now
+                    - button "Run one payroll cycle with Dana observing" [ref=f59e175]
+              - generic [ref=f59e176]:
+                - generic [ref=f59e177]: LW
+                - generic [ref=f59e179]:
+                  - generic [ref=f59e180]:
+                    - generic [ref=f59e181]:
+                      - button "Lena Whitfield" [ref=f59e182]
+                      - generic [ref=f59e183]: Independent operator, former café owner
+                      - generic [ref=f59e184]: Partner network
+                    - generic [ref=f59e186]:
+                      - paragraph [ref=f59e187]:
+                        - text: Worked a shift
+                        - generic [ref=f59e188]: · stage 3 of 5
+                      - 'list "Trust stage: Worked a shift, stage 3 of 5" [ref=f59e189]':
+                        - listitem [ref=f59e190]
+                        - listitem [ref=f59e192]
+                        - listitem [ref=f59e194]
+                        - listitem [ref=f59e196]
+                        - listitem [ref=f59e198]
+                    - list [ref=f59e200]:
+                      - listitem [ref=f59e201]: 9 recorded assignments over 8 years
+                      - listitem [ref=f59e202]: "Hearth Bakery: 2 weeks — owner sabbatical"
+                      - listitem [ref=f59e203]: Reputation 91 from 9 assignments, 4 owner references, no unresolved incidents
+                  - generic [ref=f59e204]:
+                    - paragraph [ref=f59e205]: Two days per week
+                    - button "Invite for a trial shift" [ref=f59e206]
+              - generic [ref=f59e207]:
+                - generic [ref=f59e208]: TB
+                - generic [ref=f59e210]:
+                  - generic [ref=f59e211]:
+                    - generic [ref=f59e212]:
+                      - generic [ref=f59e213]: Theo Blake
+                      - generic [ref=f59e214]: Shift lead
+                      - generic [ref=f59e215]: Your team
+                    - generic [ref=f59e217]:
+                      - paragraph [ref=f59e218]:
+                        - text: Connected
+                        - generic [ref=f59e219]: · stage 2 of 5
+                      - 'list "Trust stage: Connected, stage 2 of 5" [ref=f59e220]':
+                        - listitem [ref=f59e221]
+                        - listitem [ref=f59e223]
+                        - listitem [ref=f59e225]
+                        - listitem [ref=f59e227]
+                        - listitem [ref=f59e229]
+                    - list [ref=f59e231]:
+                      - listitem [ref=f59e232]: 3 shifts run with you off-site, 41 supervised
+                      - listitem [ref=f59e233]: Trained on opening & closing, customer recovery
+                    - paragraph [ref=f59e234]:
+                      - generic [ref=f59e237]: "Cannot yet: inventory ordering, Cash reconciliation, Payroll run"
+                  - generic [ref=f59e238]:
+                    - paragraph [ref=f59e239]: On shift now
+                    - button "Complete four supervised weekend closes" [ref=f59e240]
+              - generic [ref=f59e241]:
+                - generic [ref=f59e242]: SF
+                - generic [ref=f59e244]:
+                  - generic [ref=f59e245]:
+                    - generic [ref=f59e246]:
+                      - button "Soleil Ferrand" [ref=f59e247]
+                      - generic [ref=f59e248]: Shift lead, Cafe Mistral
+                      - generic [ref=f59e249]: Partner network
+                    - generic [ref=f59e251]:
+                      - paragraph [ref=f59e252]:
+                        - text: Connected
+                        - generic [ref=f59e253]: · stage 2 of 5
+                      - 'list "Trust stage: Connected, stage 2 of 5" [ref=f59e254]':
+                        - listitem [ref=f59e255]
+                        - listitem [ref=f59e257]
+                        - listitem [ref=f59e259]
+                        - listitem [ref=f59e261]
+                        - listitem [ref=f59e263]
+                    - list [ref=f59e265]:
+                      - listitem [ref=f59e266]: 3 recorded assignments over 4 years
+                      - listitem [ref=f59e267]: "Cafe Mistral: Ongoing — weekend close coverage"
+                      - listitem [ref=f59e268]: Reputation 84 from 3 assignments, 2 owner references, no unresolved incidents
+                  - generic [ref=f59e269]:
+                    - paragraph [ref=f59e270]: Evenings and weekends
+                    - button "Invite for a trial shift" [ref=f59e271]
+  - region "Notifications alt+T"

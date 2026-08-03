@@ -1,0 +1,24 @@
+[    1098ms] [LOG] %c​ 
+      font-weight:bold;
+      background-image: url(data:image/png;base64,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);
+      background-size: 200px 200px;
+      padding-bottom: 200px;
+      padding-right: 200px;
+      margin-top: 20px
+      background-position: center center;
+      background-repeat: no-repeat;
+      border-radius: 10px;
+      overflow: hidden;
+      font-size: 0px;
+     
+
+Hey there! 👋 We're looking for the most talented engineers and designers to help us build the financial stack of the future. Interested? We're hiring. 🚀 https://ramp.com/careers @ https://ramp.com/_next/static/chunks/14dakrupf5-j1.js?dpl=dpl_6X9BciW1DLXJiNV3KkHsYamCQRfs:3
+[    1098ms] [LOG] Loading Fides script: https://privacycenter.ramp.com/fides.js? @ https://ramp.com/_next/static/chunks/14dakrupf5-j1.js?dpl=dpl_6X9BciW1DLXJiNV3KkHsYamCQRfs:17
+[    1344ms] [WARNING] AdSense head tag doesn't support data-nscript attribute. @ https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3938919135399013:228
+[    1412ms] [LOG] Fides initialized, preparing to load GTM @ https://ramp.com/_next/static/chunks/14dakrupf5-j1.js?dpl=dpl_6X9BciW1DLXJiNV3KkHsYamCQRfs:17
+[    1420ms] [LOG] Loading GTM after Fides initialization @ https://ramp.com/_next/static/chunks/14dakrupf5-j1.js?dpl=dpl_6X9BciW1DLXJiNV3KkHsYamCQRfs:17
+[    1752ms] [INFO] [ChiliDeanonSnippet] v1.1966.0 loaded @ https://ramp-com.chilipiper.com/web-data/deanonymization/embed/index.js:15
+[    2437ms] [INFO] [ChiliDeanonIframe] v1.1966.0 loaded @ https://ramp-com.chilipiper.com/web-data/deanonymization/iframe/assets/index-Be3YuwoX.js:14
+[    3808ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://s.ad.smaato.net/c/?dspInit=1518&dspCookie=4279fc661c1f1000d0b53529044b:0
+[    4032ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:0
+[    8603ms] [WARNING] HTML5 Audio pool exhausted, returning potentially locked audio object. @ https://ramp-com.chilipiper.com/chat/assets/typedBroadcastChannel-R9PigF3m.js:3

@@ -1,0 +1,662 @@
+- generic:
+  - generic:
+    - link:
+      - /url: "#main"
+      - text: Skip to main content
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic: Orion
+            - list:
+              - listitem:
+                - button:
+                  - generic:
+                    - generic: Northstar Coffee
+                    - generic: Pasadena, California
+          - generic:
+            - generic:
+              - generic: Workspace
+              - generic:
+                - list:
+                  - listitem:
+                    - link:
+                      - /url: /dashboard/operations
+                      - generic: Operations
+                  - listitem:
+                    - link:
+                      - /url: /dashboard/partners
+                      - generic: Partners
+                  - listitem:
+                    - link:
+                      - /url: /dashboard/continuity
+                      - generic: Continuity
+                  - listitem:
+                    - link:
+                      - /url: /dashboard/settings
+                      - generic: Settings
+          - generic:
+            - list:
+              - listitem:
+                - link:
+                  - /url: mailto:support@orion.example
+                  - generic: Help and support
+          - button
+    - main:
+      - generic:
+        - button:
+          - generic: Toggle Sidebar
+        - generic: Continuity
+        - generic:
+          - button:
+            - text: Search
+            - generic: ⌘K
+          - button
+          - button:
+            - generic: DR
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - heading [level=1]: Continuity
+                - paragraph: Define how your business should operate when you are unavailable — then rehearse it.
+            - region:
+              - generic:
+                - generic:
+                  - generic: Tested
+                  - generic: Short absence · your default plan
+                - heading [level=2]: Rehearsed end to end. Known to work as written.
+                - paragraph: 2 other scenarios are configured but never rehearsed, and 3 are not set up at all.
+                - generic:
+                  - button: Run a one-day absence drill
+                  - paragraph: Last rehearsed 2026-05-02 · 2 blockers found
+                - generic:
+                  - heading [level=3]: What the last drill found
+                  - list:
+                    - listitem:
+                      - generic: Marcus could not approve the Sightglass invoice — over the $2,500 ceiling
+                    - listitem:
+                      - generic: Payroll run required the owner's login
+              - generic:
+                - generic:
+                  - term: Primary operator
+                  - definition: Marcus Okafor
+                  - definition: Available within 24 hours
+                - generic:
+                  - term: Secondary operator
+                  - definition: Lena Whitfield
+                  - definition: Two days per week
+                - generic:
+                  - term: Documentation
+                  - definition: 8 of 11 procedures documented
+                - generic:
+                  - term: Automation
+                  - definition: 2 triggers active, 1 paused
+                - generic:
+                  - term: Last reviewed
+                  - definition: 2026-06-14
+                  - definition: 50 days ago
+            - paragraph:
+              - generic: Orion coordinates operations and controls access inside Orion. It does not grant legal authority over your business, and it is not a law firm or a substitute for advice from one. Authority to act for an entity comes from its operating agreement, corporate resolutions, or documents prepared with your attorney.
+            - region:
+              - generic:
+                - generic:
+                  - heading [level=2]: Scenarios
+                  - paragraph: Each scenario decides who runs the business, for how long, and with what access.
+              - list:
+                - listitem:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - paragraph: Short absence
+                          - paragraph: Owner marks themselves unavailable for more than 24 hours
+                        - generic: Tested
+                      - generic:
+                        - paragraph: If this happens today
+                        - generic:
+                          - generic:
+                            - term: Assigned operator
+                            - definition: Marcus Okafor takes over
+                          - generic:
+                            - term: Duration
+                            - definition: Up to 7 days
+                          - generic:
+                            - term: Spend ceiling
+                            - definition: Can approve up to $5,000 without you
+                          - generic:
+                            - term: They can
+                            - definition: Schedule staff (full), Contact vendors (full), Approve expenses (limited), Issue refunds (limited), View finances (view only)
+                          - generic:
+                            - term: Orion notifies
+                            - definition: Primary partner, General manager, Owner daily summary
+                      - generic:
+                        - paragraph: What would still need you
+                        - list:
+                          - listitem:
+                            - generic: Payroll still requires the owner's login
+                          - listitem:
+                            - generic: Sightglass invoices exceed the $2,500 ceiling
+                      - generic:
+                        - generic: Last tested 2026-05-02
+                        - generic: Next review 2026-09-14
+                - listitem:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - paragraph: Medical leave
+                          - paragraph: Medical leave start date recorded
+                        - generic: Ready, untested
+                      - generic:
+                        - paragraph: If this happens today
+                        - generic:
+                          - generic:
+                            - term: Assigned operator
+                            - definition: Marcus Okafor takes over
+                          - generic:
+                            - term: Duration
+                            - definition: 2 – 12 weeks
+                          - generic:
+                            - term: Spend ceiling
+                            - definition: Can approve up to $7,500 without you
+                          - generic:
+                            - term: They can
+                            - definition: View finances (full), Schedule staff (full), Contact vendors (full), Approve expenses (limited), Manage payroll (limited), Issue refunds (limited)
+                          - generic:
+                            - term: Orion notifies
+                            - definition: Primary partner, Accountant, Family contact
+                      - generic:
+                        - paragraph: What would still need you
+                        - list:
+                          - listitem:
+                            - generic: Never rehearsed — no drill on record
+                      - generic:
+                        - generic: Never tested
+                        - generic: Next review 2026-08-16
+                - listitem:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - paragraph: Burnout recovery
+                          - paragraph: Owner activates recovery mode manually
+                        - generic: Ready, untested
+                      - generic:
+                        - paragraph: If this happens today
+                        - generic:
+                          - generic:
+                            - term: Assigned operator
+                            - definition: Lena Whitfield takes over
+                          - generic:
+                            - term: Duration
+                            - definition: 4 – 8 weeks
+                          - generic:
+                            - term: Spend ceiling
+                            - definition: Can approve up to $3,000 without you
+                          - generic:
+                            - term: They can
+                            - definition: Schedule staff (full), Approve expenses (limited), Contact vendors (limited), Issue refunds (limited), View finances (view only)
+                          - generic:
+                            - term: Orion notifies
+                            - definition: Secondary partner, General manager
+                      - generic:
+                        - paragraph: What would still need you
+                        - list:
+                          - listitem:
+                            - generic: Never rehearsed — no drill on record
+                      - generic:
+                        - generic: Never tested
+                        - generic: Next review 2026-08-09
+                - listitem:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - paragraph: Extended leave
+                          - paragraph: Calendar absence longer than 30 days
+                        - generic: Not set up
+                      - generic:
+                        - paragraph: If this happens today
+                        - generic:
+                          - generic:
+                            - term: Assigned operator
+                            - definition: Nobody takes over — the shop depends on you
+                          - generic:
+                            - term: Duration
+                            - definition: 1 – 6 months
+                          - generic:
+                            - term: Orion notifies
+                            - definition: No one
+                      - generic:
+                        - paragraph: What would still need you
+                        - list:
+                          - listitem:
+                            - generic: No operator assigned
+                          - listitem:
+                            - generic: No permissions defined
+                      - generic:
+                        - generic: Never tested
+                        - generic: No review scheduled
+                      - button: Set up extended leave
+                - listitem:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - paragraph: Emergency incapacity
+                          - paragraph: Emergency contact activation or 72 hours of inactivity
+                        - generic: Not set up
+                      - generic:
+                        - paragraph: If this happens today
+                        - generic:
+                          - generic:
+                            - term: Assigned operator
+                            - definition: Nobody takes over — the shop depends on you
+                          - generic:
+                            - term: Duration
+                            - definition: Until reassessed
+                          - generic:
+                            - term: Orion notifies
+                            - definition: No one
+                      - generic:
+                        - paragraph: What would still need you
+                        - list:
+                          - listitem:
+                            - generic: No operator assigned
+                          - listitem:
+                            - generic: No permissions defined
+                      - generic:
+                        - generic: Never tested
+                        - generic: No review scheduled
+                      - button: Set up emergency incapacity
+                - listitem:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - paragraph: Permanent succession
+                          - paragraph: Owner or estate initiates transition
+                        - generic: Not set up
+                      - generic:
+                        - paragraph: If this happens today
+                        - generic:
+                          - generic:
+                            - term: Assigned operator
+                            - definition: Nobody takes over — the shop depends on you
+                          - generic:
+                            - term: Duration
+                            - definition: Permanent
+                          - generic:
+                            - term: Orion notifies
+                            - definition: No one
+                      - generic:
+                        - paragraph: What would still need you
+                        - list:
+                          - listitem:
+                            - generic: No operator assigned
+                          - listitem:
+                            - generic: No permissions defined
+                      - generic:
+                        - generic: Never tested
+                        - generic: No review scheduled
+                      - button: Set up permanent succession
+            - region "Access matrix":
+              - generic:
+                - generic:
+                  - heading [level=2]: What your operator can do
+                  - paragraph: Access inside Orion, scoped to one scenario and one time window.
+              - generic:
+                - generic:
+                  - generic: Scenario Short absence
+                  - generic: Operator Marcus Okafor
+                  - generic: Expires Up to 7 days
+                  - generic: Spend ceiling $5,000
+                - generic:
+                  - generic:
+                    - generic:
+                      - table:
+                        - caption: Access granted to the assigned operator for each permission.
+                        - rowgroup:
+                          - row:
+                            - columnheader: Permission
+                            - columnheader:
+                              - generic: No access
+                              - generic: Cannot see or do this
+                            - columnheader:
+                              - generic: View only
+                              - generic: Can look, cannot change anything
+                            - columnheader:
+                              - generic: Limited
+                              - generic: Can act up to the scenario's spend limit
+                            - columnheader:
+                              - generic: Full
+                              - generic: Can act without a ceiling
+                        - rowgroup:
+                          - row:
+                            - rowheader:
+                              - generic: View finances
+                              - generic: Can look, cannot change anything
+                            - cell:
+                              - generic:
+                                - radio
+                            - cell:
+                              - generic:
+                                - radio [checked]
+                            - cell:
+                              - generic:
+                                - radio
+                            - cell:
+                              - generic:
+                                - radio
+                          - row:
+                            - rowheader:
+                              - generic: Approve expenses
+                              - generic: Can act up to the scenario's spend limit
+                            - cell:
+                              - generic:
+                                - radio
+                            - cell:
+                              - generic:
+                                - radio
+                            - cell:
+                              - generic:
+                                - radio [checked]
+                            - cell:
+                              - generic:
+                                - radio
+                          - row:
+                            - rowheader:
+                              - generic: Manage payroll
+                              - generic: Cannot see or do this
+                            - cell:
+                              - generic:
+                                - radio [checked]
+                            - cell:
+                              - generic:
+                                - radio
+                            - cell:
+                              - generic:
+                                - radio
+                            - cell:
+                              - generic:
+                                - radio
+                          - row:
+                            - rowheader:
+                              - generic: Issue refunds
+                              - generic: Can act up to the scenario's spend limit
+                            - cell:
+                              - generic:
+                                - radio
+                            - cell:
+                              - generic:
+                                - radio
+                            - cell:
+                              - generic:
+                                - radio [checked]
+                            - cell:
+                              - generic:
+                                - radio
+                          - row:
+                            - rowheader:
+                              - generic: Schedule staff
+                              - generic: Can act without a ceiling
+                            - cell:
+                              - generic:
+                                - radio
+                            - cell:
+                              - generic:
+                                - radio
+                            - cell:
+                              - generic:
+                                - radio
+                            - cell:
+                              - generic:
+                                - radio [checked]
+                          - row:
+                            - rowheader:
+                              - generic: Contact vendors
+                              - generic: Can act without a ceiling
+                            - cell:
+                              - generic:
+                                - radio
+                            - cell:
+                              - generic:
+                                - radio
+                            - cell:
+                              - generic:
+                                - radio
+                            - cell:
+                              - generic:
+                                - radio [checked]
+                          - row:
+                            - rowheader:
+                              - generic: Sign contracts
+                              - generic: Cannot see or do this
+                            - cell:
+                              - generic:
+                                - radio [checked]
+                            - cell:
+                              - generic:
+                                - radio
+                            - cell:
+                              - generic:
+                                - radio
+                            - cell:
+                              - generic:
+                                - radio
+              - paragraph:
+                - generic: These levels govern Orion only. Banks, payroll providers, landlords, insurers, and licensing boards each require their own authorization and can take days to accept it — arrange those in advance.
+            - region:
+              - generic:
+                - generic:
+                  - heading [level=2]: Automatic triggers
+                  - paragraph: Decide what happens on its own, so coverage does not depend on you asking for help.
+              - generic:
+                - generic:
+                  - generic:
+                    - group:
+                      - generic: When
+                      - generic: This happens
+                      - combobox:
+                        - generic: Manual activation
+                    - group:
+                      - generic: For
+                      - generic: Threshold
+                      - combobox: More than 24 hours
+                    - group:
+                      - generic: Then
+                      - generic:
+                        - generic:
+                          - checkbox [checked]
+                          - generic: Notify partner
+                        - generic:
+                          - checkbox
+                          - generic: Assign operator
+                        - generic:
+                          - checkbox
+                          - generic: Grant temporary permissions
+                        - generic:
+                          - checkbox
+                          - generic: Alert family
+                        - generic:
+                          - checkbox
+                          - generic: Notify accountant
+                        - generic:
+                          - checkbox
+                          - generic: Produce daily report
+                        - generic:
+                          - checkbox
+                          - generic: Freeze high-risk actions
+                        - generic:
+                          - checkbox
+                          - generic: Schedule reassessment
+                    - generic:
+                      - generic: Spend limit while active
+                      - spinbutton: "5000"
+                      - paragraph: The operator can approve expenses up to $5,000 without you.
+                    - button: Create rule
+                - generic:
+                  - list:
+                    - listitem:
+                      - generic:
+                        - generic:
+                          - paragraph: When the owner marks themselves unavailable for more than 24 hours, notify the primary partner, grant operational dashboard access, notify the accountant, send a daily business summary to the owner, and allow expenses up to $5,000.
+                          - generic:
+                            - generic:
+                              - switch [checked]
+                              - generic: Active
+                            - button:
+                              - text: Delete
+                              - generic: "rule: When the owner marks themselves unavailable for more than 24 hours, notify the primary partner, grant operational dashboard access, notify the accountant, send a daily business summary to the owner, and allow expenses up to $5,000."
+                    - listitem:
+                      - generic:
+                        - generic:
+                          - paragraph: When check-ins are missed for 2 consecutive missed check-ins, notify the primary partner, alert the family contact, freeze high-risk actions, and allow expenses up to $1,500.
+                          - generic:
+                            - generic:
+                              - switch [checked]
+                              - generic: Active
+                            - button:
+                              - text: Delete
+                              - generic: "rule: When check-ins are missed for 2 consecutive missed check-ins, notify the primary partner, alert the family contact, freeze high-risk actions, and allow expenses up to $1,500."
+                    - listitem:
+                      - generic:
+                        - generic:
+                          - paragraph: When a calendar absence is recorded for more than 5 days, assign a backup operator, send a daily business summary to the owner, schedule a reassessment, and allow expenses up to $2,500.
+                          - generic:
+                            - generic:
+                              - switch
+                              - generic: Paused
+                            - button:
+                              - text: Delete
+                              - generic: "rule: When a calendar absence is recorded for more than 5 days, assign a backup operator, send a daily business summary to the owner, schedule a reassessment, and allow expenses up to $2,500."
+            - region:
+              - generic:
+                - generic:
+                  - heading [level=2]: Emergency contacts
+                  - paragraph: The people your operator can reach when a decision is bigger than the shop.
+              - generic:
+                - generic:
+                  - generic:
+                    - table:
+                      - rowgroup:
+                        - row:
+                          - columnheader: Role
+                          - columnheader: Name
+                          - columnheader: Phone
+                          - columnheader: Email
+                          - columnheader: Status
+                      - rowgroup:
+                        - row:
+                          - cell: Attorney
+                          - cell:
+                            - text: Nora Kim
+                            - generic: Kim & Associates
+                          - cell: —
+                          - cell: nora@kimlaw.example.com
+                          - cell:
+                            - button:
+                              - text: Add phone number
+                              - generic: for the attorney contact
+                        - row:
+                          - cell: Insurance
+                          - cell: Not added
+                          - cell: —
+                          - cell: —
+                          - cell:
+                            - button:
+                              - text: Add name and phone number
+                              - generic: for the insurance contact
+                        - row:
+                          - cell: Family
+                          - cell: Rafael Ruiz
+                          - cell: (626) 555-0142
+                          - cell: rafael.ruiz@example.com
+                          - cell:
+                            - generic: Complete
+                        - row:
+                          - cell: Accountant
+                          - cell:
+                            - text: Amanda Cole
+                            - generic: Cole Financial
+                          - cell: (626) 555-0188
+                          - cell: amanda@colefinancial.example.com
+                          - cell:
+                            - generic: Complete
+                        - row:
+                          - cell: Primary partner
+                          - cell:
+                            - text: Marcus Okafor
+                            - generic: Verve Coffee
+                          - cell: (626) 555-0110
+                          - cell: marcus@example.com
+                          - cell:
+                            - generic: Complete
+                        - row:
+                          - cell: Backup partner
+                          - cell: Lena Whitfield
+                          - cell: (626) 555-0173
+                          - cell: lena@example.com
+                          - cell:
+                            - generic: Complete
+            - region:
+              - generic:
+                - generic:
+                  - heading [level=2]: Setup checklist
+                  - paragraph: The steps that move readiness up the fastest.
+                - generic:
+                  - link:
+                    - /url: /dashboard/operations
+                    - text: See readiness breakdown
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: 4 of 7 complete
+                      - generic: 57%
+                    - progressbar
+                  - list:
+                    - listitem:
+                      - checkbox [checked]
+                      - generic: Assign primary partner
+                    - listitem:
+                      - checkbox [checked]
+                      - generic: Assign backup partner
+                    - listitem:
+                      - checkbox [checked]
+                      - generic: Document opening procedures
+                    - listitem:
+                      - checkbox
+                      - generic: Document payroll process
+                    - listitem:
+                      - checkbox [checked]
+                      - generic: Define financial limits
+                    - listitem:
+                      - checkbox
+                      - generic: Add emergency contacts
+                    - listitem:
+                      - checkbox
+                      - generic: Test continuity plan
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=f74e753] [cursor=pointer]
+  - alert
+  - dialog [ref=f74e759]:
+    - generic [ref=f74e760]:
+      - heading "Short absence drill · Trigger" [level=2] [ref=f74e761]
+      - paragraph [ref=f74e762]: What starts the plan?
+    - generic [ref=f74e763]:
+      - progressbar "Drill progress, step 1 of 5" [ref=f74e764]
+      - list [ref=f74e766]:
+        - listitem [ref=f74e767]: Trigger ›
+        - listitem [ref=f74e768]: Confirmation ›
+        - listitem [ref=f74e769]: Activation ›
+        - listitem [ref=f74e770]: Access ›
+        - listitem [ref=f74e771]: Review
+    - paragraph [ref=f74e773]: Owner marks themselves unavailable for more than 24 hours.
+    - generic [ref=f74e774]: Rehearsal only — no access is granted
+    - generic [ref=f74e775]:
+      - button "Back" [disabled]
+      - button "Next" [active] [ref=f74e776]
+    - button "Close" [ref=f74e777]

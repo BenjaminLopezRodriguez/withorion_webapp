@@ -1,0 +1,294 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to main content" [ref=e3] [cursor=pointer]:
+      - /url: "#main"
+    - main [ref=e4]:
+      - generic [ref=e5]:
+        - button "Toggle Sidebar" [ref=e6]
+        - paragraph [ref=e8]: Operations
+        - generic [ref=e9]:
+          - button "Search ⌘K" [ref=e10]:
+            - text: Search
+            - generic [ref=e11]: ⌘K
+          - button "Notifications, 4 needing attention" [ref=e12]
+          - button "Account menu for Dana Ruiz" [ref=e14]:
+            - generic [ref=e15]: DR
+      - generic [ref=e19]:
+        - generic [ref=e21]:
+          - heading "Operations" [level=1] [ref=e22]
+          - paragraph [ref=e23]: How your business is running, and how well it could run without you.
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - paragraph [ref=e27]: Northstar Coffee can operate for about one day without you.
+            - paragraph [ref=e28]: Vendor continuity is the weakest link — roaster contract expires in 38 days.
+            - generic [ref=e29]:
+              - generic [ref=e30]:
+                - generic [ref=e31]: Continuity readiness
+                - generic [ref=e32]: 82%
+              - progressbar "Continuity readiness 82 percent" [ref=e33]
+              - paragraph [ref=e35]:
+                - text: Clearing the 4 open risks below takes you to
+                - generic [ref=e36]: 100%
+                - text: .
+            - link "Review your continuity plan" [ref=e37] [cursor=pointer]:
+              - /url: /dashboard/continuity
+          - generic [ref=e38]:
+            - generic [ref=e39]:
+              - heading "Coverage today" [level=3] [ref=e40]
+              - generic [ref=e41]: 1 exposed
+            - list [ref=e42]:
+              - listitem [ref=e43]:
+                - generic [ref=e44]:
+                  - paragraph [ref=e45]:
+                    - text: Open
+                    - generic [ref=e46]: · 6:00 AM – 11:00 AM
+                  - paragraph [ref=e47]: Theo Blake · Shift lead
+                - generic [ref=e48]: "Backup: Marisol Vega"
+              - listitem [ref=e49]:
+                - generic [ref=e50]:
+                  - paragraph [ref=e51]:
+                    - text: Mid
+                    - generic [ref=e52]: · 11:00 AM – 4:00 PM
+                  - paragraph [ref=e53]: Marisol Vega · General manager
+                - generic [ref=e54]: "Backup: Theo Blake"
+              - listitem [ref=e55]:
+                - generic [ref=e56]:
+                  - paragraph [ref=e57]:
+                    - text: Close
+                    - generic [ref=e58]: · 4:00 PM – 7:00 PM
+                  - paragraph [ref=e59]: Marisol Vega · General manager
+                - generic [ref=e60]: Falls to you
+            - paragraph [ref=e63]: Close has no trained backup. If Marisol Vega drops out, you are the only person who can cover it.
+        - region "Prioritized actions" [ref=e64]:
+          - generic [ref=e66]:
+            - heading "Do this next" [level=2] [ref=e67]
+            - paragraph [ref=e68]: Ranked by what breaks first if it is ignored.
+          - list [ref=e69]:
+            - listitem [ref=e70]:
+              - generic [ref=e71]:
+                - generic [ref=e72]:
+                  - generic [ref=e73]: Critical
+                  - generic [ref=e75]: staffing
+                  - generic [ref=e76]: +7 readiness
+                - paragraph [ref=e77]: No backup closer assigned
+                - paragraph [ref=e78]: If Marisol calls out on a Saturday, the shop cannot close.
+                - group [ref=e79]:
+                  - generic "Why this is flagged ›" [ref=e80] [cursor=pointer]:
+                    - text: Why this is flagged
+                    - generic [ref=e81]: ›
+                - link "Assign backup closer" [ref=e82] [cursor=pointer]:
+                  - /url: /dashboard/partners
+            - listitem [ref=e83]:
+              - generic [ref=e84]:
+                - generic [ref=e85]:
+                  - generic [ref=e86]: High
+                  - generic [ref=e88]: vendor
+                  - generic [ref=e89]: +5 readiness
+                - paragraph [ref=e90]: Vendor contract expires soon
+                - paragraph [ref=e91]: You could lose your coffee supply with no alternate lined up.
+                - group [ref=e92]:
+                  - generic "Why this is flagged ›" [ref=e93] [cursor=pointer]:
+                    - text: Why this is flagged
+                    - generic [ref=e94]: ›
+                - link "Review contract" [ref=e95] [cursor=pointer]:
+                  - /url: /dashboard/continuity
+            - listitem [ref=e96]:
+              - generic [ref=e97]:
+                - generic [ref=e98]:
+                  - generic [ref=e99]: High
+                  - generic [ref=e101]: financial
+                  - generic [ref=e102]: +4 readiness
+                - paragraph [ref=e103]: Payroll approval depends on one person
+                - paragraph [ref=e104]: Staff would not get paid on time while you are away.
+                - group [ref=e105]:
+                  - generic "Why this is flagged ›" [ref=e106] [cursor=pointer]:
+                    - text: Why this is flagged
+                    - generic [ref=e107]: ›
+                - link "Add secondary approver" [ref=e108] [cursor=pointer]:
+                  - /url: /dashboard/continuity
+            - listitem [ref=e109]:
+              - generic [ref=e110]:
+                - generic [ref=e111]:
+                  - generic [ref=e112]: Medium
+                  - generic [ref=e114]: documentation
+                  - generic [ref=e115]: +2 readiness
+                - paragraph [ref=e116]: Emergency contacts incomplete
+                - paragraph [ref=e117]: Whoever steps in would not know who to call first.
+                - group [ref=e118]:
+                  - generic "Why this is flagged ›" [ref=e119] [cursor=pointer]:
+                    - text: Why this is flagged
+                    - generic [ref=e120]: ›
+                - link "Complete contacts" [ref=e121] [cursor=pointer]:
+                  - /url: /dashboard/settings
+        - region "Readiness breakdown" [ref=e122]:
+          - generic [ref=e124]:
+            - heading "What the readiness number is made of" [level=2] [ref=e125]
+            - paragraph [ref=e126]: Each factor and the single step that moves it most.
+          - generic [ref=e129]:
+            - generic [ref=e130]:
+              - generic [ref=e131]: 82%
+              - generic [ref=e132]: ready
+            - list [ref=e133]:
+              - listitem [ref=e134]:
+                - generic [ref=e135]:
+                  - generic [ref=e136]: Documentation
+                  - generic [ref=e137]: 88%
+                - progressbar "Documentation readiness" [ref=e138]
+                - paragraph [ref=e140]: Opening and closing documented; payroll partially covered
+                - paragraph [ref=e141]:
+                  - text: Document the payroll run end to end
+                  - generic [ref=e142]: "+3"
+              - listitem [ref=e143]:
+                - generic [ref=e144]:
+                  - generic [ref=e145]: Staffing coverage
+                  - generic [ref=e146]: 74%
+                - progressbar "Staffing coverage readiness" [ref=e147]
+                - paragraph [ref=e149]: No backup closer assigned on weekends
+                - paragraph [ref=e150]:
+                  - text: Assign a backup closer for Saturdays
+                  - generic [ref=e151]: "+7"
+              - listitem [ref=e152]:
+                - generic [ref=e153]:
+                  - generic [ref=e154]: Financial access
+                  - generic [ref=e155]: 91%
+                - progressbar "Financial access readiness" [ref=e156]
+                - paragraph [ref=e158]: Dual approval configured for expenses over $2,500
+              - listitem [ref=e159]:
+                - generic [ref=e160]:
+                  - generic [ref=e161]: Operator availability
+                  - generic [ref=e162]: 80%
+                - progressbar "Operator availability readiness" [ref=e163]
+                - paragraph [ref=e165]: Primary partner available within 24 hours
+                - paragraph [ref=e166]:
+                  - text: Confirm a second operator as backup
+                  - generic [ref=e167]: "+4"
+              - listitem [ref=e168]:
+                - generic [ref=e169]:
+                  - generic [ref=e170]: Vendor continuity
+                  - generic [ref=e171]: 68%
+                - progressbar "Vendor continuity readiness" [ref=e172]
+                - paragraph [ref=e174]: Roaster contract expires in 38 days
+                - paragraph [ref=e175]:
+                  - text: Renew or line up an alternate roaster
+                  - generic [ref=e176]: "+5"
+        - region "Today's numbers" [ref=e177]:
+          - generic [ref=e179]:
+            - heading "Today's numbers" [level=2] [ref=e180]
+            - paragraph [ref=e181]: Compared against the same weekday, so a number always has a baseline.
+          - generic [ref=e182]:
+            - generic [ref=e184]:
+              - paragraph [ref=e185]: Revenue today
+              - generic [ref=e186]:
+                - generic [ref=e187]: $3,420
+                - generic [ref=e188]: +8.2%
+              - paragraph [ref=e192]: vs. same weekday average
+            - generic [ref=e194]:
+              - paragraph [ref=e195]: Active staff
+              - generic [ref=e196]: 7 of 12
+              - paragraph [ref=e198]: 4 on shift now, 3 opening tomorrow
+            - generic [ref=e200]:
+              - paragraph [ref=e201]: Open tasks
+              - generic [ref=e202]:
+                - generic [ref=e203]: "9"
+                - generic [ref=e204]: "-3"
+              - paragraph [ref=e208]: 2 overdue, 7 scheduled today
+        - generic [ref=e209]:
+          - region "Coming up" [ref=e210]:
+            - generic [ref=e212]:
+              - heading "Coming up" [level=2] [ref=e213]
+              - paragraph [ref=e214]: Absences, demand spikes, and commitments, soonest first.
+            - list [ref=e217]:
+              - listitem [ref=e218]:
+                - generic [ref=e219]:
+                  - paragraph [ref=e220]: Aug 8
+                  - paragraph [ref=e221]: in 5d
+                - generic [ref=e222]:
+                  - generic [ref=e223]:
+                    - paragraph [ref=e224]: Weekend closing gap
+                    - generic [ref=e225]: Coverage gap
+                  - paragraph [ref=e226]: No trained closer scheduled Saturday evening
+                  - paragraph [ref=e227]: Aug 8
+              - listitem [ref=e228]:
+                - generic [ref=e229]:
+                  - paragraph [ref=e230]: Aug 9
+                  - paragraph [ref=e231]: in 6d
+                - generic [ref=e232]:
+                  - generic [ref=e233]:
+                    - paragraph [ref=e234]: Rose Bowl event weekend
+                    - generic [ref=e235]: Peak demand
+                  - paragraph [ref=e236]: Expect 2.4× normal morning volume
+                  - paragraph [ref=e237]: Aug 9 – Aug 10
+              - listitem [ref=e238]:
+                - generic [ref=e239]:
+                  - paragraph [ref=e240]: Aug 18
+                  - paragraph [ref=e241]: in 15d
+                - generic [ref=e242]:
+                  - generic [ref=e243]:
+                    - paragraph [ref=e244]: Owner travel
+                    - generic [ref=e245]: Absence
+                  - paragraph [ref=e246]: Dana Ruiz out of state — continuity plan not activated
+                  - paragraph [ref=e247]: Aug 18 – Aug 22
+              - listitem [ref=e248]:
+                - generic [ref=e249]:
+                  - paragraph [ref=e250]: Sep 9
+                  - paragraph [ref=e251]: in 37d
+                - generic [ref=e252]:
+                  - generic [ref=e253]:
+                    - paragraph [ref=e254]: Roaster contract renewal
+                    - generic [ref=e255]: Vendor
+                  - paragraph [ref=e256]: Sightglass agreement requires 30-day notice
+                  - paragraph [ref=e257]: Sep 9
+          - region "Today's activity" [ref=e258]:
+            - generic [ref=e260]:
+              - heading "Today's activity" [level=2] [ref=e261]
+              - paragraph [ref=e262]: What has happened across the shop today.
+            - list [ref=e265]:
+              - listitem [ref=e266]:
+                - generic [ref=e274]:
+                  - generic [ref=e275]:
+                    - paragraph [ref=e276]: Opening checklist completed
+                    - time [ref=e277]: 9 hours ago
+                  - paragraph [ref=e278]: Theo Blake completed all 14 opening items
+              - listitem [ref=e279]:
+                - generic [ref=e286]:
+                  - generic [ref=e287]:
+                    - paragraph [ref=e288]: Manager shift started
+                    - time [ref=e289]: 8 hours ago
+                  - paragraph [ref=e290]: Marisol Vega clocked in for the mid shift
+              - listitem [ref=e291]:
+                - generic [ref=e299]:
+                  - generic [ref=e300]:
+                    - paragraph [ref=e301]: Inventory threshold reached
+                    - time [ref=e302]: 5 hours ago
+                  - paragraph [ref=e303]: Oat milk below par level — 6 cartons remaining
+              - listitem [ref=e304]:
+                - generic [ref=e313]:
+                  - generic [ref=e314]:
+                    - paragraph [ref=e315]: Supplier delivery delayed
+                    - time [ref=e316]: 5 hours ago
+                  - paragraph [ref=e317]: Sightglass delivery pushed to Monday morning
+              - listitem [ref=e318]:
+                - generic [ref=e325]:
+                  - generic [ref=e326]:
+                    - paragraph [ref=e327]: Continuity rule updated
+                    - time [ref=e328]: 4 hours ago
+                  - paragraph [ref=e329]: Spend limit for short absence raised to $5,000
+              - listitem [ref=e330]:
+                - generic [ref=e338]:
+                  - generic [ref=e339]:
+                    - paragraph [ref=e340]: Closing checklist assigned
+                    - time [ref=e341]: 2 hours ago
+                  - paragraph [ref=e342]: Assigned to Priya Nandi for tonight
+              - listitem [ref=e343]:
+                - generic [ref=e350]:
+                  - generic [ref=e351]:
+                    - paragraph [ref=e352]: Backup operator confirmed availability
+                    - time [ref=e353]: 2 hours ago
+                  - paragraph [ref=e354]: Marcus Okafor confirmed coverage for Aug 18–22
+              - listitem [ref=e355]:
+                - generic [ref=e363]:
+                  - generic [ref=e364]:
+                    - paragraph [ref=e365]: Espresso machine service logged
+                    - time [ref=e366]: 20 minutes ago
+                  - paragraph [ref=e367]: Quarterly maintenance completed by La Marzocco tech
+  - region "Notifications alt+T"

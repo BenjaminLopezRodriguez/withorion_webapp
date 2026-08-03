@@ -1,0 +1,119 @@
+- generic [active] [ref=f77e1]:
+  - generic [ref=f77e2]:
+    - main [ref=f77e3]:
+      - generic [ref=f77e5]:
+        - link [ref=f77e6] [cursor=pointer]:
+          - /url: /
+          - img "Atlas Labs" [ref=f77e7]
+          - heading "atlas" [level=1] [ref=f77e8]
+        - generic [ref=f77e9]:
+          - button "Sign in" [ref=f77e10] [cursor=pointer]
+          - button "Get Atlas" [ref=f77e11] [cursor=pointer]
+      - region [ref=f77e12]:
+        - generic [ref=f77e13]:
+          - heading "What are we building today?" [level=1] [ref=f77e14]
+          - generic [ref=f77e16]:
+            - generic [ref=f77e17]: Atlas
+            - generic [ref=f77e18]:
+              - textbox "Atlas" [ref=f77e19]:
+                - /placeholder: Learn our architecture and review every pull request.
+              - generic [ref=f77e20]:
+                - generic [ref=f77e21]:
+                  - button "Add" [ref=f77e23]
+                  - link "Sign in" [ref=f77e24] [cursor=pointer]:
+                    - /url: /sign-in
+                - generic [ref=f77e35]:
+                  - button "Select AI model" [ref=f77e36]:
+                    - generic [ref=f77e37]: Auto
+                    - generic [ref=f77e38]: ·
+                    - generic [ref=f77e39]: high
+                  - button "Start" [disabled]
+          - paragraph [ref=f77e42]: iOS app coming soon — keep building from your phone
+      - region [ref=f77e46]:
+        - generic [ref=f77e47]:
+          - generic [ref=f77e48]:
+            - heading "An agentic coding workspace" [level=2] [ref=f77e49]
+            - paragraph [ref=f77e50]: Atlas gives you and your agents a shared cloud machine to work in — real files, a real shell, a real URL. Start from the browser or the CLI, and pick the work back up wherever you left it.
+          - generic [ref=f77e51]:
+            - article [ref=f77e52]:
+              - generic [ref=f77e53]:
+                - heading "Spaces that stay up" [level=3] [ref=f77e54]
+                - paragraph [ref=f77e55]: Every project gets a cloud machine with a persistent filesystem and shell. Close the tab, come back tomorrow, and your work is exactly where you left it.
+            - article [ref=f77e56]:
+              - generic [ref=f77e57]:
+                - heading "Agents edit real files" [level=3] [ref=f77e58]
+                - paragraph [ref=f77e59]: Prompt from the chat and the agent writes to the space itself — not a sandbox copy you have to reconcile later.
+            - article [ref=f77e60]:
+              - generic [ref=f77e61]:
+                - heading "Browser or terminal" [level=3] [ref=f77e62]
+                - paragraph [ref=f77e63]: Drive a space from the web app or the Atlas CLI. Same machine, same files, whichever one you have open.
+            - article [ref=f77e64]:
+              - generic [ref=f77e65]:
+                - heading "Ship from the same box" [level=3] [ref=f77e66]
+                - paragraph [ref=f77e67]: Run the dev server, expose a port, and share a public URL. What the agent built is live without a deploy step in between.
+      - region [ref=f77e68]:
+        - generic [ref=f77e69]:
+          - heading "From prompt to running code." [level=2] [ref=f77e71]
+          - generic [ref=f77e72]:
+            - article [ref=f77e73]:
+              - heading "Open a space" [level=3] [ref=f77e74]
+              - paragraph [ref=f77e75]: A cloud machine with a filesystem, a shell, and ports you can expose. Nothing to install on your laptop.
+            - article [ref=f77e76]:
+              - heading "Prompt" [level=3] [ref=f77e77]
+              - paragraph [ref=f77e78]: Describe the change and the agent works in the space — reading the repo, editing files, running commands.
+            - article [ref=f77e79]:
+              - heading "Take over" [level=3] [ref=f77e80]
+              - paragraph [ref=f77e81]: Jump in from the Atlas CLI whenever you want the keyboard. Same machine, same files, no handoff.
+            - article [ref=f77e82]:
+              - heading "Ship" [level=3] [ref=f77e83]
+              - paragraph [ref=f77e84]: Serve it on a port and share the public URL, or push from the space. The work ends where it was built.
+          - generic [ref=f77e85]:
+            - generic [ref=f77e86]:
+              - generic [ref=f77e87]: workspace
+              - radiogroup "View" [ref=f77e92]:
+                - radio "Spaces" [checked] [ref=f77e93]
+                - radio "Agents" [ref=f77e94]
+            - list [ref=f77e95]:
+              - listitem [ref=f77e96]:
+                - generic [ref=f77e97]:
+                  - paragraph [ref=f77e98]: checkout-rewrite
+                  - paragraph [ref=f77e99]: Running · dev server on :3000
+                - generic [ref=f77e100]: Space
+              - listitem [ref=f77e104]:
+                - generic [ref=f77e105]:
+                  - paragraph [ref=f77e106]: docs-site
+                  - paragraph [ref=f77e107]: Running · public URL live
+                - generic [ref=f77e108]: Space
+              - listitem [ref=f77e112]:
+                - generic [ref=f77e113]:
+                  - paragraph [ref=f77e114]: api-migration
+                  - paragraph [ref=f77e115]: Idle · 4 threads, 812 files
+                - generic [ref=f77e116]: Space
+              - listitem [ref=f77e120]:
+                - generic [ref=f77e121]:
+                  - paragraph [ref=f77e122]: scratch
+                  - paragraph [ref=f77e123]: Idle · resumes on next prompt
+                - generic [ref=f77e124]: Space
+      - region [ref=f77e128]:
+        - generic [ref=f77e130]:
+          - heading "Get a space" [level=2] [ref=f77e131]
+          - paragraph [ref=f77e132]: A cloud machine for you and your agents to build in, from the browser or the CLI. We're opening access in cohorts.
+          - generic [ref=f77e133]:
+            - textbox "you@company.com" [ref=f77e134]
+            - button "Request access" [ref=f77e135]
+    - contentinfo [ref=f77e136]:
+      - generic [ref=f77e137]:
+        - generic [ref=f77e138]:
+          - generic [ref=f77e139]: atlas
+          - generic [ref=f77e140]: An agentic coding workspace.
+        - generic [ref=f77e141]:
+          - link "Product" [ref=f77e142] [cursor=pointer]:
+            - /url: "#product"
+          - link "Privacy" [ref=f77e143] [cursor=pointer]:
+            - /url: "#"
+          - link "Terms" [ref=f77e144] [cursor=pointer]:
+            - /url: "#"
+          - link "Contact" [ref=f77e145] [cursor=pointer]:
+            - /url: mailto:hello@atlaslabs.com
+          - generic [ref=f77e146]: © 2026
+  - alert [ref=f77e147]

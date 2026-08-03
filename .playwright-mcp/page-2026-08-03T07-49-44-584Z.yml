@@ -1,0 +1,47 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to main content" [ref=e3] [cursor=pointer]:
+      - /url: "#main"
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]: Orion
+        - list [ref=e16]:
+          - listitem [ref=e17]:
+            - 'button "Current business: Northstar Coffee. Switch business" [ref=e18]':
+              - generic [ref=e24]:
+                - generic [ref=e25]: Northstar Coffee
+                - generic [ref=e26]: Pasadena, California
+      - generic [ref=e31]:
+        - generic [ref=e32]: Workspace
+        - list [ref=e34]:
+          - listitem [ref=e35]:
+            - link "Operations" [ref=e36] [cursor=pointer]:
+              - /url: /dashboard/operations
+          - listitem [ref=e42]:
+            - link "Partners" [ref=e43] [cursor=pointer]:
+              - /url: /dashboard/partners
+          - listitem [ref=e50]:
+            - link "Continuity" [ref=e51] [cursor=pointer]:
+              - /url: /dashboard/continuity
+          - listitem [ref=e56]:
+            - link "Settings" [ref=e57] [cursor=pointer]:
+              - /url: /dashboard/settings
+      - list [ref=e63]:
+        - listitem [ref=e64]:
+          - link "Help and support" [ref=e65] [cursor=pointer]:
+            - /url: mailto:support@orion.example
+      - button "Toggle Sidebar" [ref=e74]
+    - main [ref=e75]:
+      - generic [ref=e76]:
+        - button "Toggle Sidebar" [ref=e77]
+        - generic [ref=e79]: Continuity
+        - generic [ref=e80]:
+          - button "Search ⌘K" [ref=e81]:
+            - text: Search
+            - generic [ref=e85]: ⌘K
+          - button "Change theme" [ref=e86]
+          - button "Notifications, 4 needing attention" [ref=e87]
+          - button "Account menu for Dana Ruiz" [ref=e89]:
+            - generic [ref=e90]: DR
+      - generic [ref=e92]: Loading the bypass case
+  - region "Notifications alt+T"

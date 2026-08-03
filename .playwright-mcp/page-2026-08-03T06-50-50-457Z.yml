@@ -1,0 +1,757 @@
+- generic [ref=f41e4]:
+  - generic [ref=f41e5]:
+    - link "Skip to main content" [ref=f41e6] [cursor=pointer]:
+      - /url: "#main-view"
+    - link [ref=f41e9] [cursor=pointer]:
+      - /url: /
+      - img "Spotify" [ref=f41e10]
+    - generic [ref=f41e12]:
+      - button "Home" [ref=f41e13] [cursor=pointer]
+      - search [ref=f41e18]:
+        - button "Search" [ref=f41e20] [cursor=pointer]
+        - generic [ref=f41e24]:
+          - combobox "What do you want to play?" [ref=f41e25]
+          - generic: ⌘ShiftL
+        - button "Browse" [ref=f41e28] [cursor=pointer]
+    - generic [ref=f41e34]:
+      - button "Premium" [ref=f41e35] [cursor=pointer]
+      - button "Support" [ref=f41e36] [cursor=pointer]
+      - button "Download" [ref=f41e37] [cursor=pointer]
+      - link "Install App" [ref=f41e39] [cursor=pointer]:
+        - /url: /download
+      - generic [ref=f41e45]:
+        - button "Sign up" [ref=f41e46] [cursor=pointer]
+        - button "Log in" [ref=f41e47] [cursor=pointer]
+  - generic [ref=f41e49]:
+    - navigation "Main" [ref=f41e50]:
+      - generic [ref=f41e51]:
+        - generic [ref=f41e52]:
+          - generic [ref=f41e55]:
+            - heading "Your Library" [level=1] [ref=f41e57]
+            - button "Create" [ref=f41e59] [cursor=pointer]
+          - generic [ref=f41e65]:
+            - generic [ref=f41e66]:
+              - generic [ref=f41e67]:
+                - generic [ref=f41e68]: Create your first playlist
+                - generic [ref=f41e69]: It's easy, we'll help you
+              - button "Create playlist" [ref=f41e71] [cursor=pointer]
+            - generic [ref=f41e73]:
+              - generic [ref=f41e74]:
+                - generic [ref=f41e75]: Let's find some podcasts to follow
+                - generic [ref=f41e76]: We'll keep you updated on new episodes
+              - link "Browse podcasts" [ref=f41e78] [cursor=pointer]:
+                - /url: /genre/podcasts-web
+            - generic:
+              - grid "Your Library":
+                - generic:
+                  - row
+                  - row
+        - button "English" [ref=f41e82] [cursor=pointer]
+    - generic [ref=f41e87]:
+      - text: Resize main navigation
+      - slider "Resize main navigation" [ref=f41e88]: "350"
+  - complementary "Now playing bar" [ref=f41e90]:
+    - generic [ref=f41e91] [cursor=pointer]:
+      - generic [ref=f41e92]:
+        - paragraph [ref=f41e93]: Preview of Spotify
+        - paragraph [ref=f41e94]: Sign up to get unlimited songs and podcasts with occasional ads. No credit card needed.
+      - button "Sign up free" [ref=f41e95]
+    - generic [ref=f41e97]:
+      - generic "Player controls" [ref=f41e99]:
+        - generic [ref=f41e100]:
+          - generic [ref=f41e101]:
+            - switch "Enable shuffle" [disabled] [ref=f41e102]
+            - button "Previous" [disabled] [ref=f41e107]
+          - button "Pause" [disabled] [ref=f41e111]
+          - generic [ref=f41e116]:
+            - button "Next" [disabled] [ref=f41e117]
+            - checkbox "Disable repeat" [disabled] [ref=f41e121]
+        - generic [ref=f41e125]:
+          - generic [ref=f41e126]: "-:--"
+          - generic [ref=f41e129]:
+            - text: Change progress
+            - slider "Change progress" [disabled] [ref=f41e130]: "0"
+          - generic [ref=f41e136]: "-:--"
+      - generic [ref=f41e138]:
+        - button "Now playing view" [disabled] [ref=f41e139]
+        - generic [ref=f41e144]:
+          - button "Mute" [ref=f41e145] [cursor=pointer]
+          - generic [ref=f41e152]:
+            - text: Change volume
+            - slider "Change volume" [ref=f41e153]: "1"
+  - 'main "Spotify - Web Player: Music for everyone" [active] [ref=f41e164]':
+    - generic [ref=f41e167]:
+      - heading "Home" [level=1] [ref=f41e169]
+      - generic [ref=f41e170]:
+        - region "Trending songs" [ref=f41e171]:
+          - group [ref=f41e173]:
+            - generic [ref=f41e174]:
+              - heading [level=2] [ref=f41e176]:
+                - link [ref=f41e178] [cursor=pointer]:
+                  - /url: /section/0JQ5DB5E8N831KzFzsBBQ2
+                  - text: Trending songs
+              - link "Show all" [ref=f41e180] [cursor=pointer]:
+                - /url: /section/0JQ5DB5E8N831KzFzsBBQ2
+          - grid "Trending songs" [ref=f41e183]:
+            - row [ref=f41e184]:
+              - gridcell [ref=f41e185]:
+                - listitem [ref=f41e186] [cursor=pointer]:
+                  - button "petal Explicit Ariana Grande" [ref=f41e187]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play petal"
+                  - generic [ref=f41e190]:
+                    - link "petal" [ref=f41e191]:
+                      - /url: /album/2k4FmEtXR0WiDW0Ac2QArT?highlight=spotify:track:70pVCVMGjmIWPbWXDwf11e
+                      - paragraph [ref=f41e192]:
+                        - generic [ref=f41e193]: petal
+                    - generic [ref=f41e196]:
+                      - generic "Explicit" [ref=f41e197]: E
+                      - link "Ariana Grande" [ref=f41e200]:
+                        - /url: /artist/66CXWjxzNUsdJxJ2JdwvnR
+            - row [ref=f41e201]:
+              - gridcell [ref=f41e202]:
+                - listitem [ref=f41e203] [cursor=pointer]:
+                  - button "Maverick Intro Explicit Lil Uzi Vert" [ref=f41e204]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Maverick Intro"
+                  - generic [ref=f41e207]:
+                    - link "Maverick Intro" [ref=f41e208]:
+                      - /url: /album/4fClD0ZJtv7YfzCUEwotDo?highlight=spotify:track:6l4zJfhv8Sg0mzaN6JBbvq
+                      - paragraph [ref=f41e209]:
+                        - generic [ref=f41e210]: Maverick Intro
+                    - generic [ref=f41e213]:
+                      - generic "Explicit" [ref=f41e214]: E
+                      - link "Lil Uzi Vert" [ref=f41e217]:
+                        - /url: /artist/4O15NlyKLIASxsJ0PrXPfz
+            - row [ref=f41e218]:
+              - gridcell [ref=f41e219]:
+                - listitem [ref=f41e220] [cursor=pointer]:
+                  - button "august Taylor Swift" [ref=f41e221]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play august"
+                  - generic [ref=f41e224]:
+                    - link "august" [ref=f41e225]:
+                      - /url: /album/2fenSS68JI1h4Fo296JfGr?highlight=spotify:track:3hUxzQpSfdDqwM3ZTFQY0K
+                      - paragraph [ref=f41e226]:
+                        - generic [ref=f41e227]: august
+                    - link "Taylor Swift" [ref=f41e232]:
+                      - /url: /artist/06HL4z0CvFAxyc27GXpf02
+            - row [ref=f41e233]:
+              - gridcell [ref=f41e234]:
+                - listitem [ref=f41e235] [cursor=pointer]:
+                  - button "AH HA Explicit Cardi B" [ref=f41e236]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play AH HA"
+                  - generic [ref=f41e239]:
+                    - link "AH HA" [ref=f41e240]:
+                      - /url: /album/09DQe4Epg024ukkrAI5DGe?highlight=spotify:track:6fQeVMxEg2FSKfsQm5ArVR
+                      - paragraph [ref=f41e241]:
+                        - generic [ref=f41e242]: AH HA
+                    - generic [ref=f41e245]:
+                      - generic "Explicit" [ref=f41e246]: E
+                      - link "Cardi B" [ref=f41e249]:
+                        - /url: /artist/4kYSro6naA4h99UJvo89HB
+            - row [ref=f41e250]:
+              - gridcell [ref=f41e251]:
+                - listitem [ref=f41e252] [cursor=pointer]:
+                  - button "Loser Explicit Tame Impala" [ref=f41e253]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Loser"
+                  - generic [ref=f41e256]:
+                    - link "Loser" [ref=f41e257]:
+                      - /url: /album/5WulAOx9ilWy1h8UGZ1gkI?highlight=spotify:track:7bxaFZ1O3cHkgLKMsdC3xR
+                      - paragraph [ref=f41e258]:
+                        - generic [ref=f41e259]: Loser
+                    - generic [ref=f41e262]:
+                      - generic "Explicit" [ref=f41e263]: E
+                      - link "Tame Impala" [ref=f41e266]:
+                        - /url: /artist/5INjqkS1o8h1imAzPqGZBb
+            - row [ref=f41e267]:
+              - gridcell [ref=f41e268]:
+                - listitem [ref=f41e269] [cursor=pointer]:
+                  - button "Bullets & Blades (feat. Kehlani) Shaboozey, Kehlani" [ref=f41e270]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Bullets & Blades (feat. Kehlani)"
+                  - generic [ref=f41e273]:
+                    - link "Bullets & Blades (feat. Kehlani)" [ref=f41e274]:
+                      - /url: /album/6t5UZQ2C2Rt6PtBA7GPbE2?highlight=spotify:track:1mC3QkmmYh02CysAKb9NM2
+                      - paragraph [ref=f41e275]:
+                        - generic [ref=f41e276]: Bullets & Blades (feat. Kehlani)
+                    - generic [ref=f41e280]:
+                      - link "Shaboozey" [ref=f41e281]:
+                        - /url: /artist/3y2cIKLjiOlp1Np37WiUdH
+                      - text: ","
+                      - link "Kehlani" [ref=f41e282]:
+                        - /url: /artist/0cGUm45nv7Z6M6qdXYQGTX
+            - row [ref=f41e283]:
+              - gridcell [ref=f41e284]:
+                - listitem [ref=f41e285] [cursor=pointer]:
+                  - button "brand new chanel$ Explicit Slayyyter" [ref=f41e286]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play brand new chanel$"
+                  - generic [ref=f41e289]:
+                    - link "brand new chanel$" [ref=f41e290]:
+                      - /url: /album/75NIUjwFzYkzok7nRwNurg?highlight=spotify:track:3FZoov0ORtnr8TznSNI1y2
+                      - paragraph [ref=f41e291]:
+                        - generic [ref=f41e292]: brand new chanel$
+                    - generic [ref=f41e295]:
+                      - generic "Explicit" [ref=f41e296]: E
+                      - link "Slayyyter" [ref=f41e299]:
+                        - /url: /artist/4QM5QCHicznALtX885CnZC
+            - row [ref=f41e300]:
+              - gridcell [ref=f41e301]:
+                - listitem [ref=f41e302] [cursor=pointer]:
+                  - button "Hustle Explicit Rod Wave" [ref=f41e303]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Hustle"
+                  - generic [ref=f41e306]:
+                    - link "Hustle" [ref=f41e307]:
+                      - /url: /album/7yTh2PGGQt9hX9mqA4Nya7?highlight=spotify:track:6nNFD1a4VgwwYVg87jUj4Z
+                      - paragraph [ref=f41e308]:
+                        - generic [ref=f41e309]: Hustle
+                    - generic [ref=f41e312]:
+                      - generic "Explicit" [ref=f41e313]: E
+                      - link "Rod Wave" [ref=f41e316]:
+                        - /url: /artist/45TgXXqMDdF8BkjA83OM7z
+            - row [ref=f41e317]:
+              - gridcell [ref=f41e318]:
+                - listitem [ref=f41e319] [cursor=pointer]:
+                  - button "EoO Explicit Bad Bunny" [ref=f41e320]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play EoO"
+                  - generic [ref=f41e323]:
+                    - link "EoO" [ref=f41e324]:
+                      - /url: /album/5K79FLRUCSysQnVESLcTdb?highlight=spotify:track:6J5kc12BW5HuP3d7C3vvx8
+                      - paragraph [ref=f41e325]:
+                        - generic [ref=f41e326]: EoO
+                    - generic [ref=f41e329]:
+                      - generic "Explicit" [ref=f41e330]: E
+                      - link "Bad Bunny" [ref=f41e333]:
+                        - /url: /artist/4q3ewBCX7sLwd24euuV69X
+            - row [ref=f41e334]:
+              - gridcell [ref=f41e335]:
+                - listitem [ref=f41e336] [cursor=pointer]:
+                  - button "Animal KATSEYE" [ref=f41e337]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Animal"
+                  - generic [ref=f41e340]:
+                    - link "Animal" [ref=f41e341]:
+                      - /url: /album/3ybCwWDhYDt2GYSCYFiF83?highlight=spotify:track:3ouNEk0tv5TTi8VWMe1xbX
+                      - paragraph [ref=f41e342]:
+                        - generic [ref=f41e343]: Animal
+                    - link "KATSEYE" [ref=f41e348]:
+                      - /url: /artist/3c0gDdb9lhnHGFtP4prQpn
+            - row [ref=f41e349]:
+              - gridcell [ref=f41e350]:
+                - listitem [ref=f41e351] [cursor=pointer]:
+                  - button "Been By Now Morgan Wallen" [ref=f41e352]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Been By Now"
+                  - generic [ref=f41e355]:
+                    - link "Been By Now" [ref=f41e356]:
+                      - /url: /album/2CW0gIlEO8iQBUdtRyxnb4?highlight=spotify:track:3xwMjQriBVW0OGEvNKo9c0
+                      - paragraph [ref=f41e357]:
+                        - generic [ref=f41e358]: Been By Now
+                    - link "Morgan Wallen" [ref=f41e363]:
+                      - /url: /artist/4oUHIQIBe0LHzYfvXNW4QM
+            - row [ref=f41e364]:
+              - gridcell [ref=f41e365]:
+                - listitem [ref=f41e366] [cursor=pointer]:
+                  - button "oh yeah? Explicit Steve Lacy" [ref=f41e367]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play oh yeah?"
+                  - generic [ref=f41e370]:
+                    - link "oh yeah?" [ref=f41e371]:
+                      - /url: /album/289GZwycrFReuNB706obBx?highlight=spotify:track:22NHkFYbgxB2Zirj29Gbp8
+                      - paragraph [ref=f41e372]:
+                        - generic [ref=f41e373]: oh yeah?
+                    - generic [ref=f41e376]:
+                      - generic "Explicit" [ref=f41e377]: E
+                      - link "Steve Lacy" [ref=f41e380]:
+                        - /url: /artist/57vWImR43h4CaDao012Ofp
+            - row [ref=f41e381]:
+              - gridcell [ref=f41e382]:
+                - listitem [ref=f41e383] [cursor=pointer]:
+                  - button "Nightmares To Dreams Explicit Meek Mill" [ref=f41e384]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Nightmares To Dreams"
+                  - generic [ref=f41e387]:
+                    - link "Nightmares To Dreams" [ref=f41e388]:
+                      - /url: /album/7pimoRaeILGeWTQPOpwADL?highlight=spotify:track:55t0oslolWtghfZX5VAJ9X
+                      - paragraph [ref=f41e389]:
+                        - generic [ref=f41e390]: Nightmares To Dreams
+                    - generic [ref=f41e393]:
+                      - generic "Explicit" [ref=f41e394]: E
+                      - link "Meek Mill" [ref=f41e397]:
+                        - /url: /artist/20sxb77xiYeusSH8cVdatc
+            - row [ref=f41e398]:
+              - gridcell [ref=f41e399]:
+                - listitem [ref=f41e400] [cursor=pointer]:
+                  - button "MOTION (feat. Juicy J) CORTIS, Juicy J" [ref=f41e401]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play MOTION (feat. Juicy J)"
+                  - generic [ref=f41e404]:
+                    - link "MOTION (feat. Juicy J)" [ref=f41e405]:
+                      - /url: /album/7hkn5DHPOpLwrlUpxAbbnp?highlight=spotify:track:15EbINtnOI4c2jPXXskywy
+                      - paragraph [ref=f41e406]:
+                        - generic [ref=f41e407]: MOTION (feat. Juicy J)
+                    - generic [ref=f41e411]:
+                      - link "CORTIS" [ref=f41e412]:
+                        - /url: /artist/1ebt9HnXdyYA6KgLXr1n4P
+                      - text: ","
+                      - link "Juicy J" [ref=f41e413]:
+                        - /url: /artist/5gCRApTajqwbnHHPbr2Fpi
+            - row [ref=f41e414]:
+              - gridcell [ref=f41e415]:
+                - listitem [ref=f41e416] [cursor=pointer]:
+                  - button "MATADORA Explicit KAROL G" [ref=f41e417]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play MATADORA"
+                  - generic [ref=f41e420]:
+                    - link "MATADORA" [ref=f41e421]:
+                      - /url: /album/0fjs4nBJ9w4qk1A9mg90HW?highlight=spotify:track:6cWxlpfHEcNXojMyCKcIpx
+                      - paragraph [ref=f41e422]:
+                        - generic [ref=f41e423]: MATADORA
+                    - generic [ref=f41e426]:
+                      - generic "Explicit" [ref=f41e427]: E
+                      - link "KAROL G" [ref=f41e430]:
+                        - /url: /artist/790FomKkXshlbRYZFtlgla
+            - row [ref=f41e431]:
+              - gridcell [ref=f41e432]:
+                - listitem [ref=f41e433] [cursor=pointer]:
+                  - button "keep me going (BIRDBRAIN) slayr" [ref=f41e434]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play keep me going (BIRDBRAIN)"
+                  - generic [ref=f41e437]:
+                    - link "keep me going (BIRDBRAIN)" [ref=f41e438]:
+                      - /url: /album/6OOrYEPMhJEryhQVEFYxFR?highlight=spotify:track:2julCvWIxzXfX757t5Bnsn
+                      - paragraph [ref=f41e439]:
+                        - generic [ref=f41e440]: keep me going (BIRDBRAIN)
+                    - link "slayr" [ref=f41e445]:
+                      - /url: /artist/0SL3lfuoRP67mrvkdnwIMA
+            - row [ref=f41e446]:
+              - gridcell [ref=f41e447]:
+                - listitem [ref=f41e448] [cursor=pointer]:
+                  - button "Choosin' Texas Ella Langley" [ref=f41e449]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Choosin' Texas"
+                  - generic [ref=f41e452]:
+                    - link "Choosin' Texas" [ref=f41e453]:
+                      - /url: /album/6nrtxtgaD9zSYBl9APvOCH?highlight=spotify:track:7scFxt9VhL4FJwuPSfRlfN
+                      - paragraph [ref=f41e454]:
+                        - generic [ref=f41e455]: Choosin' Texas
+                    - link "Ella Langley" [ref=f41e460]:
+                      - /url: /artist/6BRxQ8cD3eqnrVj6WKDok8
+            - row [ref=f41e461]:
+              - gridcell [ref=f41e462]:
+                - listitem [ref=f41e463] [cursor=pointer]:
+                  - button "Te Olvido (La La) (with Selena Gomez & Becky G) Explicit benny blanco, Selena Gomez, Becky G" [ref=f41e464]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Te Olvido (La La) (with Selena Gomez & Becky G)"
+                  - generic [ref=f41e467]:
+                    - link "Te Olvido (La La) (with Selena Gomez & Becky G)" [ref=f41e468]:
+                      - /url: /album/0vJ7dYMRW2KFtO8rdbfm3h?highlight=spotify:track:1jwOmkFny7BUQ8ecRVa355
+                      - paragraph [ref=f41e469]:
+                        - generic [ref=f41e470]: Te Olvido (La La) (with Selena Gomez & Becky G)
+                    - generic [ref=f41e473]:
+                      - generic "Explicit" [ref=f41e474]: E
+                      - generic [ref=f41e476]:
+                        - link "benny blanco" [ref=f41e477]:
+                          - /url: /artist/5CiGnKThu5ctn9pBxv7DGa
+                        - text: ","
+                        - link "Selena Gomez" [ref=f41e478]:
+                          - /url: /artist/0C8ZW7ezQVs4URX5aX7Kqx
+                        - text: ","
+                        - link "Becky G" [ref=f41e479]:
+                          - /url: /artist/4obzFoKoKRHIphyHzJ35G3
+            - row [ref=f41e480]:
+              - gridcell [ref=f41e481]:
+                - listitem [ref=f41e482] [cursor=pointer]:
+                  - button "Ain't In LA Explicit ADÉLA" [ref=f41e483]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Ain't In LA"
+                  - generic [ref=f41e486]:
+                    - link "Ain't In LA" [ref=f41e487]:
+                      - /url: /album/3qGInqGfOePTekb0y7AZ4s?highlight=spotify:track:02HyFYmpzt02VJ8k0CqxKj
+                      - paragraph [ref=f41e488]:
+                        - generic [ref=f41e489]: Ain't In LA
+                    - generic [ref=f41e492]:
+                      - generic "Explicit" [ref=f41e493]: E
+                      - link "ADÉLA" [ref=f41e496]:
+                        - /url: /artist/2qanRMyA5bNuTvz1dK45OP
+            - row [ref=f41e497]:
+              - gridcell [ref=f41e498]:
+                - listitem [ref=f41e499] [cursor=pointer]:
+                  - button "Hey Hey Fred again.., LATIN MAFIA" [ref=f41e500]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Hey Hey"
+                  - generic [ref=f41e503]:
+                    - link "Hey Hey" [ref=f41e504]:
+                      - /url: /album/4HZ3fF1dwSZLwztlLwoDYA?highlight=spotify:track:5MQ3m470DyReUYdRjWnlST
+                      - paragraph [ref=f41e505]:
+                        - generic [ref=f41e506]: Hey Hey
+                    - generic [ref=f41e510]:
+                      - link "Fred again.." [ref=f41e511]:
+                        - /url: /artist/4oLeXFyACqeem2VImYeBFe
+                      - text: ","
+                      - link "LATIN MAFIA" [ref=f41e512]:
+                        - /url: /artist/6XTGKOV9jceQ6f67lnhpbF
+        - region "Popular artists" [ref=f41e516]:
+          - group [ref=f41e518]:
+            - generic [ref=f41e519]:
+              - heading [level=2] [ref=f41e521]:
+                - link [ref=f41e523] [cursor=pointer]:
+                  - /url: /section/0JQ5DAnM3wGh0gz1MXnu3C
+                  - text: Popular artists
+              - link "Show all" [ref=f41e525] [cursor=pointer]:
+                - /url: /section/0JQ5DAnM3wGh0gz1MXnu3C
+          - grid "Popular artists" [ref=f41e528]:
+            - row [ref=f41e529]:
+              - gridcell [ref=f41e530]:
+                - listitem [ref=f41e531] [cursor=pointer]:
+                  - button "Kendrick Lamar Artist" [ref=f41e532]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Kendrick Lamar"
+                  - generic [ref=f41e535]:
+                    - link "Kendrick Lamar" [ref=f41e536]:
+                      - /url: /artist/2YZyLoL8N0Wb9xBt1NhZWg
+                      - paragraph [ref=f41e537]:
+                        - generic [ref=f41e538]: Kendrick Lamar
+                    - generic [ref=f41e539]: Artist
+            - row [ref=f41e542]:
+              - gridcell [ref=f41e543]:
+                - listitem [ref=f41e544] [cursor=pointer]:
+                  - button "Drake Artist" [ref=f41e545]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Drake"
+                  - generic [ref=f41e548]:
+                    - link "Drake" [ref=f41e549]:
+                      - /url: /artist/3TVXtAsR1Inumwj472S9r4
+                      - paragraph [ref=f41e550]:
+                        - generic [ref=f41e551]: Drake
+                    - generic [ref=f41e552]: Artist
+            - row [ref=f41e555]:
+              - gridcell [ref=f41e556]:
+                - listitem [ref=f41e557] [cursor=pointer]:
+                  - button "The Weeknd Artist" [ref=f41e558]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play The Weeknd"
+                  - generic [ref=f41e561]:
+                    - link "The Weeknd" [ref=f41e562]:
+                      - /url: /artist/1Xyo4u8uXC1ZmMpatF05PJ
+                      - paragraph [ref=f41e563]:
+                        - generic [ref=f41e564]: The Weeknd
+                    - generic [ref=f41e565]: Artist
+            - row [ref=f41e568]:
+              - gridcell [ref=f41e569]:
+                - listitem [ref=f41e570] [cursor=pointer]:
+                  - button "Morgan Wallen Artist" [ref=f41e571]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Morgan Wallen"
+                  - generic [ref=f41e574]:
+                    - link "Morgan Wallen" [ref=f41e575]:
+                      - /url: /artist/4oUHIQIBe0LHzYfvXNW4QM
+                      - paragraph [ref=f41e576]:
+                        - generic [ref=f41e577]: Morgan Wallen
+                    - generic [ref=f41e578]: Artist
+            - row [ref=f41e581]:
+              - gridcell [ref=f41e582]:
+                - listitem [ref=f41e583] [cursor=pointer]:
+                  - button "Post Malone Artist" [ref=f41e584]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Post Malone"
+                  - generic [ref=f41e587]:
+                    - link "Post Malone" [ref=f41e588]:
+                      - /url: /artist/246dkjvS1zLTtiykXe5h60
+                      - paragraph [ref=f41e589]:
+                        - generic [ref=f41e590]: Post Malone
+                    - generic [ref=f41e591]: Artist
+            - row [ref=f41e594]:
+              - gridcell [ref=f41e595]:
+                - listitem [ref=f41e596] [cursor=pointer]:
+                  - button "Rihanna Artist" [ref=f41e597]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Rihanna"
+                  - generic [ref=f41e600]:
+                    - link "Rihanna" [ref=f41e601]:
+                      - /url: /artist/5pKCCKE2ajJHZ9KAiaK11H
+                      - paragraph [ref=f41e602]:
+                        - generic [ref=f41e603]: Rihanna
+                    - generic [ref=f41e604]: Artist
+            - row [ref=f41e607]:
+              - gridcell [ref=f41e608]:
+                - listitem [ref=f41e609] [cursor=pointer]:
+                  - button "Lady Gaga Artist" [ref=f41e610]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Lady Gaga"
+                  - generic [ref=f41e613]:
+                    - link "Lady Gaga" [ref=f41e614]:
+                      - /url: /artist/1HY2Jd0NmPuamShAr6KMms
+                      - paragraph [ref=f41e615]:
+                        - generic [ref=f41e616]: Lady Gaga
+                    - generic [ref=f41e617]: Artist
+            - row [ref=f41e620]:
+              - gridcell [ref=f41e621]:
+                - listitem [ref=f41e622] [cursor=pointer]:
+                  - button "Billie Eilish Artist" [ref=f41e623]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Billie Eilish"
+                  - generic [ref=f41e626]:
+                    - link "Billie Eilish" [ref=f41e627]:
+                      - /url: /artist/6qqNVTkY8uBg9cP3Jd7DAH
+                      - paragraph [ref=f41e628]:
+                        - generic [ref=f41e629]: Billie Eilish
+                    - generic [ref=f41e630]: Artist
+            - row [ref=f41e633]:
+              - gridcell [ref=f41e634]:
+                - listitem [ref=f41e635] [cursor=pointer]:
+                  - button "Taylor Swift Artist" [ref=f41e636]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Taylor Swift"
+                  - generic [ref=f41e639]:
+                    - link "Taylor Swift" [ref=f41e640]:
+                      - /url: /artist/06HL4z0CvFAxyc27GXpf02
+                      - paragraph [ref=f41e641]:
+                        - generic [ref=f41e642]: Taylor Swift
+                    - generic [ref=f41e643]: Artist
+            - row [ref=f41e646]:
+              - gridcell [ref=f41e647]:
+                - listitem [ref=f41e648] [cursor=pointer]:
+                  - button "Kanye West Artist" [ref=f41e649]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Kanye West"
+                  - generic [ref=f41e652]:
+                    - link "Kanye West" [ref=f41e653]:
+                      - /url: /artist/5K4W6rqBFWDnAN6FQUkS6x
+                      - paragraph [ref=f41e654]:
+                        - generic [ref=f41e655]: Kanye West
+                    - generic [ref=f41e656]: Artist
+        - region "Popular albums and singles" [ref=f41e662]:
+          - group [ref=f41e664]:
+            - generic [ref=f41e665]:
+              - heading [level=2] [ref=f41e667]:
+                - link [ref=f41e669] [cursor=pointer]:
+                  - /url: /section/0JQ5DAnM3wGh0gz1MXnu3B
+                  - text: Popular albums and singles
+              - link "Show all" [ref=f41e671] [cursor=pointer]:
+                - /url: /section/0JQ5DAnM3wGh0gz1MXnu3B
+          - grid "Popular albums and singles" [ref=f41e674]:
+            - row [ref=f41e675]:
+              - gridcell [ref=f41e676]:
+                - listitem [ref=f41e677] [cursor=pointer]:
+                  - button "I’m The Problem Morgan Wallen" [ref=f41e678]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play I’m The Problem by Morgan Wallen"
+                  - generic [ref=f41e681]:
+                    - link "I’m The Problem" [ref=f41e682]:
+                      - /url: /album/5IZ8sY5FjtL9hloXpv0XbD
+                      - paragraph [ref=f41e683]:
+                        - generic [ref=f41e684]: I’m The Problem
+                    - link "Morgan Wallen" [ref=f41e688]:
+                      - /url: /artist/4oUHIQIBe0LHzYfvXNW4QM
+            - row [ref=f41e689]:
+              - gridcell [ref=f41e690]:
+                - listitem [ref=f41e691] [cursor=pointer]:
+                  - button "DeBÍ TiRAR MáS FOToS Bad Bunny" [ref=f41e692]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play DeBÍ TiRAR MáS FOToS by Bad Bunny"
+                  - generic [ref=f41e695]:
+                    - link "DeBÍ TiRAR MáS FOToS" [ref=f41e696]:
+                      - /url: /album/5K79FLRUCSysQnVESLcTdb
+                      - paragraph [ref=f41e697]:
+                        - generic [ref=f41e698]: DeBÍ TiRAR MáS FOToS
+                    - link "Bad Bunny" [ref=f41e702]:
+                      - /url: /artist/4q3ewBCX7sLwd24euuV69X
+            - row [ref=f41e703]:
+              - gridcell [ref=f41e704]:
+                - listitem [ref=f41e705] [cursor=pointer]:
+                  - button "10 Hours of Continuous Rain Sounds for Sleeping White Noise Radiance, Rain Sounds" [ref=f41e706]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play 10 Hours of Continuous Rain Sounds for Sleeping by White Noise Radiance, Rain Sounds"
+                  - generic [ref=f41e709]:
+                    - link "10 Hours of Continuous Rain Sounds for Sleeping" [ref=f41e710]:
+                      - /url: /album/54vGSK50oe08qxz2xXECEC
+                      - paragraph [ref=f41e711]:
+                        - generic [ref=f41e712]: 10 Hours of Continuous Rain Sounds for Sleeping
+                    - generic [ref=f41e715]:
+                      - link "White Noise Radiance" [ref=f41e716]:
+                        - /url: /artist/0QUBaF6Rtta4TTmxYYfzux
+                      - text: ","
+                      - link "Rain Sounds" [ref=f41e717]:
+                        - /url: /artist/5nSGBmlgUdqWNExnOX8VtV
+            - row [ref=f41e718]:
+              - gridcell [ref=f41e719]:
+                - listitem [ref=f41e720] [cursor=pointer]:
+                  - button "HIT ME HARD AND SOFT Billie Eilish" [ref=f41e721]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play HIT ME HARD AND SOFT by Billie Eilish"
+                  - generic [ref=f41e724]:
+                    - link "HIT ME HARD AND SOFT" [ref=f41e725]:
+                      - /url: /album/7aJuG4TFXa2hmE4z1yxc3n
+                      - paragraph [ref=f41e726]:
+                        - generic [ref=f41e727]: HIT ME HARD AND SOFT
+                    - link "Billie Eilish" [ref=f41e731]:
+                      - /url: /artist/6qqNVTkY8uBg9cP3Jd7DAH
+            - row [ref=f41e732]:
+              - gridcell [ref=f41e733]:
+                - listitem [ref=f41e734] [cursor=pointer]:
+                  - button "GNX Kendrick Lamar" [ref=f41e735]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play GNX by Kendrick Lamar"
+                  - generic [ref=f41e738]:
+                    - link "GNX" [ref=f41e739]:
+                      - /url: /album/0hvT3yIEysuuvkK73vgdcW
+                      - paragraph [ref=f41e740]:
+                        - generic [ref=f41e741]: GNX
+                    - link "Kendrick Lamar" [ref=f41e745]:
+                      - /url: /artist/2YZyLoL8N0Wb9xBt1NhZWg
+            - row [ref=f41e746]:
+              - gridcell [ref=f41e747]:
+                - listitem [ref=f41e748] [cursor=pointer]:
+                  - button "$ome $exy $ongs 4 U PARTYNEXTDOOR, Drake" [ref=f41e749]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play $ome $exy $ongs 4 U by PARTYNEXTDOOR, Drake"
+                  - generic [ref=f41e752]:
+                    - link "$ome $exy $ongs 4 U" [ref=f41e753]:
+                      - /url: /album/6Rl6YoCarF2GHPSQmmFjuR
+                      - paragraph [ref=f41e754]:
+                        - generic [ref=f41e755]: $ome $exy $ongs 4 U
+                    - generic [ref=f41e758]:
+                      - link "PARTYNEXTDOOR" [ref=f41e759]:
+                        - /url: /artist/2HPaUgqeutzr3jx5a9WyDV
+                      - text: ","
+                      - link "Drake" [ref=f41e760]:
+                        - /url: /artist/3TVXtAsR1Inumwj472S9r4
+            - row [ref=f41e761]:
+              - gridcell [ref=f41e762]:
+                - listitem [ref=f41e763] [cursor=pointer]:
+                  - button "MUSIC Playboi Carti" [ref=f41e764]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play MUSIC by Playboi Carti"
+                  - generic [ref=f41e767]:
+                    - link "MUSIC" [ref=f41e768]:
+                      - /url: /album/0fSfkmx0tdPqFYkJuNX74a
+                      - paragraph [ref=f41e769]:
+                        - generic [ref=f41e770]: MUSIC
+                    - link "Playboi Carti" [ref=f41e774]:
+                      - /url: /artist/699OTQXzgjhIYAHMy9RyPD
+            - row [ref=f41e775]:
+              - gridcell [ref=f41e776]:
+                - listitem [ref=f41e777] [cursor=pointer]:
+                  - button "Hamilton (Original Broadway Cast Recording) Lin-Manuel Miranda" [ref=f41e778]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Hamilton (Original Broadway Cast Recording) by Lin-Manuel Miranda"
+                  - generic [ref=f41e781]:
+                    - link "Hamilton (Original Broadway Cast Recording)" [ref=f41e782]:
+                      - /url: /album/1kCHru7uhxBUdzkm4gzRQc
+                      - paragraph [ref=f41e783]:
+                        - generic [ref=f41e784]: Hamilton (Original Broadway Cast Recording)
+                    - link "Lin-Manuel Miranda" [ref=f41e788]:
+                      - /url: /artist/4aXXDj9aZnlshx7mzj3W1N
+            - row [ref=f41e789]:
+              - gridcell [ref=f41e790]:
+                - listitem [ref=f41e791] [cursor=pointer]:
+                  - button "Even In Arcadia Sleep Token" [ref=f41e792]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Even In Arcadia by Sleep Token"
+                  - generic [ref=f41e795]:
+                    - link "Even In Arcadia" [ref=f41e796]:
+                      - /url: /album/1lS7FeRcSUuIGqyg99UGpj
+                      - paragraph [ref=f41e797]:
+                        - generic [ref=f41e798]: Even In Arcadia
+                    - link "Sleep Token" [ref=f41e802]:
+                      - /url: /artist/2n2RSaZqBuUUukhbLlpnE6
+            - row [ref=f41e803]:
+              - gridcell [ref=f41e804]:
+                - listitem [ref=f41e805] [cursor=pointer]:
+                  - button "Short n' Sweet Sabrina Carpenter" [ref=f41e806]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Play Short n' Sweet by Sabrina Carpenter"
+                  - generic [ref=f41e809]:
+                    - link "Short n' Sweet" [ref=f41e810]:
+                      - /url: /album/3iPSVi54hsacKKl1xIR2eH
+                      - paragraph [ref=f41e811]:
+                        - generic [ref=f41e812]: Short n' Sweet
+                    - link "Sabrina Carpenter" [ref=f41e816]:
+                      - /url: /artist/74KM79TiuVKeVCqs8QtB0B
+    - separator [ref=f41e821]

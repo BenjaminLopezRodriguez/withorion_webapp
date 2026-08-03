@@ -1,0 +1,3 @@
+[     628ms] [WARNING] [marquee] Attempting to create Marquee instance with index="fs-marquee-2" and direction="ltr" {} @ https://cdn.jsdelivr.net/npm/@finsweet/fs-components@2/dist/chunk-JYJWMUBN.js:8
+[     628ms] [ERROR] [marquee] Invalid height value for fs-marquee-instance="fs-marquee-2". If you are using Images ensure to set loading="eager" or set a specific height value to the image element. {} @ https://cdn.jsdelivr.net/npm/@finsweet/fs-components@2/dist/chunk-JYJWMUBN.js:8
+[     629ms] [WARNING] [marquee] Attempting to create Marquee instance with index="fs-marquee" and direction="ltr" {} @ https://cdn.jsdelivr.net/npm/@finsweet/fs-components@2/dist/chunk-JYJWMUBN.js:8

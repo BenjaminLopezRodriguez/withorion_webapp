@@ -1,0 +1,251 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "Orion home" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: Orion
+      - navigation "Main" [ref=e13]:
+        - list [ref=e14]:
+          - listitem [ref=e15]:
+            - link "Product" [ref=e16] [cursor=pointer]:
+              - /url: "#product"
+          - listitem [ref=e17]:
+            - link "How it works" [ref=e18] [cursor=pointer]:
+              - /url: "#how-it-works"
+          - listitem [ref=e19]:
+            - link "For operators" [ref=e20] [cursor=pointer]:
+              - /url: "#for-operators"
+          - listitem [ref=e21]:
+            - link "Pricing" [ref=e22] [cursor=pointer]:
+              - /url: "#pricing"
+      - generic [ref=e23]:
+        - link "Sign in" [ref=e24] [cursor=pointer]:
+          - /url: /dashboard
+        - link "Get started" [ref=e25] [cursor=pointer]:
+          - /url: /dashboard
+  - main [ref=e26]:
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - heading "Get a partner on demand." [level=1] [ref=e30]
+        - paragraph [ref=e31]: Build trusted operating relationships before illness, burnout, leave, or succession makes them urgent.
+        - generic [ref=e32]:
+          - link "Set up Orion" [ref=e33] [cursor=pointer]:
+            - /url: /dashboard
+          - link "See how it works" [ref=e34] [cursor=pointer]:
+            - /url: /dashboard/partners
+      - generic [ref=e36]:
+        - generic [ref=e37]: Northstar Coffee · Continuity overview
+        - generic [ref=e42]:
+          - generic [ref=e43]:
+            - generic [ref=e44]:
+              - paragraph [ref=e45]: Continuity readiness
+              - paragraph [ref=e46]: 82%
+              - paragraph [ref=e49]: Up 6 points since last month
+            - generic [ref=e50]:
+              - paragraph [ref=e55]: Backup operator
+              - paragraph [ref=e56]: Marcus Okafor
+              - paragraph [ref=e57]: Confirmed · responds within 2 hours
+          - generic [ref=e58]:
+            - generic [ref=e59]:
+              - paragraph [ref=e60]: Available partners
+              - list [ref=e61]:
+                - listitem [ref=e62]:
+                  - generic [ref=e63]: MO
+                  - generic [ref=e64]:
+                    - generic [ref=e65]: Marcus Okafor
+                    - generic [ref=e66]: Multi-unit general manager, Verve Coffee
+                  - generic [ref=e67]: Available this week
+                - listitem [ref=e69]:
+                  - generic [ref=e70]: LW
+                  - generic [ref=e71]:
+                    - generic [ref=e72]: Lena Whitfield
+                    - generic [ref=e73]: Independent operator, former café owner
+                  - generic [ref=e74]: Connected
+                - listitem [ref=e76]:
+                  - generic [ref=e77]: AH
+                  - generic [ref=e78]:
+                    - generic [ref=e79]: Amir Haddad
+                    - generic [ref=e80]: Regional operations manager, Sunrise Hospitality
+                  - generic [ref=e81]: Open to introductions
+            - generic [ref=e83]:
+              - paragraph [ref=e84]: Operational alerts
+              - list [ref=e85]:
+                - listitem [ref=e86]:
+                  - generic [ref=e88]:
+                    - generic [ref=e89]: No backup closer assigned
+                    - generic [ref=e90]: Weekend closing depends entirely on Marisol Vega. A single absence leaves the shop without a trained closer.
+                  - generic [ref=e91]: critical
+                - listitem [ref=e92]:
+                  - generic [ref=e94]:
+                    - generic [ref=e95]: Vendor contract expires soon
+                    - generic [ref=e96]: Sightglass roasting agreement ends in 38 days. No renewal or alternate supplier on record.
+                  - generic [ref=e97]: high
+    - generic [ref=e100]:
+      - heading "Your business should not depend on one person." [level=2] [ref=e101]
+      - generic [ref=e102]:
+        - paragraph [ref=e103]: Most small businesses run on the owner. The schedule, the vendor relationships, the approvals, the judgement calls — all of it lives in one head. That works until the day it does not.
+        - paragraph [ref=e104]: "Orion brings three things together: operational visibility so you can see how the business actually runs, trusted relationships with qualified operators built before you need them, and Continuity planning that says exactly what should happen when you step away."
+        - paragraph [ref=e105]: The goal is not to replace you. It is to make sure the business can keep going while you recover, rest, or handle whatever life puts in front of you.
+    - generic [ref=e107]:
+      - heading "Three things, done properly." [level=2] [ref=e108]
+      - generic [ref=e109]:
+        - generic [ref=e111]:
+          - heading "Operations" [level=3] [ref=e115]
+          - paragraph [ref=e116]: Understand what is happening across the business.
+        - generic [ref=e118]:
+          - heading "Partners" [level=3] [ref=e125]
+          - paragraph [ref=e126]: Build relationships with qualified operators before they are urgently needed.
+        - generic [ref=e128]:
+          - heading "Continuity" [level=3] [ref=e133]
+          - paragraph [ref=e134]: Define how the business should operate during illness, burnout, leave, or emergencies.
+    - generic [ref=e136]:
+      - heading "How it works" [level=2] [ref=e137]
+      - list [ref=e138]:
+        - listitem [ref=e140]:
+          - generic [ref=e141]: "1"
+          - heading "Connect your business" [level=3] [ref=e142]
+          - paragraph [ref=e143]: Add your locations, team, vendors, and the systems you already use.
+        - listitem [ref=e144]:
+          - generic [ref=e145]: "2"
+          - heading "Understand operations" [level=3] [ref=e146]
+          - paragraph [ref=e147]: See the routines, dependencies, and single points of failure in one place.
+        - listitem [ref=e148]:
+          - generic [ref=e149]: "3"
+          - heading "Build your partner network" [level=3] [ref=e150]
+          - paragraph [ref=e151]: Meet qualified operators, work with them in small ways, and earn mutual trust.
+        - listitem [ref=e152]:
+          - generic [ref=e153]: "4"
+          - heading "Create Continuity rules" [level=3] [ref=e154]
+          - paragraph [ref=e155]: Decide in advance who steps in, what they can do, and when it takes effect.
+    - generic [ref=e157]:
+      - generic [ref=e158]:
+        - paragraph [ref=e159]: For operators
+        - heading "Operating experience should count for something." [level=2] [ref=e160]
+        - generic [ref=e161]:
+          - paragraph [ref=e162]: Exceptional employees, managers, previous owners, and experienced operators can build a verified operating reputation on Orion — real assignments, real outcomes, confirmed by the businesses they supported.
+          - paragraph [ref=e163]: That reputation travels with you. It is how owners find you before a crisis, and how short coverage turns into long-term partnership, profit sharing, or eventual ownership.
+        - link "See operator profiles" [ref=e165] [cursor=pointer]:
+          - /url: /dashboard/partners
+      - generic [ref=e166]:
+        - generic [ref=e167]:
+          - generic [ref=e168]: MO
+          - generic [ref=e169]:
+            - generic [ref=e170]:
+              - paragraph [ref=e171]: Marcus Okafor
+              - generic [ref=e172]: Verified operator
+            - paragraph [ref=e176]: Multi-unit general manager · 11 years operating
+        - generic [ref=e177]:
+          - generic [ref=e178]:
+            - term [ref=e179]: Reputation score
+            - definition [ref=e180]: "96"
+          - generic [ref=e181]:
+            - term [ref=e182]: Businesses assisted
+            - definition [ref=e183]: "14"
+        - generic [ref=e184]:
+          - paragraph [ref=e185]: Verified skills
+          - generic [ref=e186]:
+            - generic [ref=e187]: Opening & closing
+            - generic [ref=e188]: Payroll
+            - generic [ref=e189]: Vendor negotiation
+    - generic [ref=e191]:
+      - heading "Pricing" [level=2] [ref=e192]
+      - paragraph [ref=e193]: Start with visibility. Add Continuity when the business is ready to run without you.
+      - generic [ref=e194]:
+        - generic [ref=e195]:
+          - heading "Essential" [level=3] [ref=e197]
+          - paragraph [ref=e198]: $49/mo
+          - paragraph [ref=e199]: See how the business runs and cover the basics.
+          - list [ref=e200]:
+            - listitem [ref=e201]:
+              - generic [ref=e204]: Operations overview
+            - listitem [ref=e205]:
+              - generic [ref=e208]: Basic Continuity plan
+            - listitem [ref=e209]:
+              - generic [ref=e212]: Three partner connections
+          - link "Start with Essential" [ref=e213] [cursor=pointer]:
+            - /url: /dashboard
+        - generic [ref=e214]:
+          - generic [ref=e215]:
+            - heading "Continuity" [level=3] [ref=e216]
+            - generic [ref=e217]: Most popular
+          - paragraph [ref=e218]: $149/mo
+          - paragraph [ref=e219]: Full coverage for owners who need to be able to step away.
+          - list [ref=e220]:
+            - listitem [ref=e221]:
+              - generic [ref=e224]: Advanced Continuity rules
+            - listitem [ref=e225]:
+              - generic [ref=e228]: Unlimited partner connections
+            - listitem [ref=e229]:
+              - generic [ref=e232]: Automations
+            - listitem [ref=e233]:
+              - generic [ref=e236]: Temporary permissions
+          - link "Choose Continuity" [ref=e237] [cursor=pointer]:
+            - /url: /dashboard
+        - generic [ref=e238]:
+          - heading "Legacy" [level=3] [ref=e240]
+          - paragraph [ref=e241]: Custom
+          - paragraph [ref=e242]: For transitions of ownership, not just coverage.
+          - list [ref=e243]:
+            - listitem [ref=e244]:
+              - generic [ref=e247]: Succession planning
+            - listitem [ref=e248]:
+              - generic [ref=e251]: Ownership transition tools
+            - listitem [ref=e252]:
+              - generic [ref=e255]: Profit-sharing modeling
+            - listitem [ref=e256]:
+              - generic [ref=e259]: Priority operator matching
+          - link "Talk to us" [ref=e260] [cursor=pointer]:
+            - /url: /dashboard
+    - generic [ref=e263]:
+      - heading "Build a business that can keep moving without you." [level=2] [ref=e264]
+      - paragraph [ref=e265]: Set up your plan in an afternoon. Adjust it as the business changes.
+      - link "Create your Continuity plan" [ref=e267] [cursor=pointer]:
+        - /url: /dashboard/continuity
+  - contentinfo [ref=e268]:
+    - generic [ref=e269]:
+      - generic [ref=e270]:
+        - generic [ref=e271]: Orion
+        - paragraph [ref=e278]: Operational visibility, trusted operators, and Continuity planning for owner-run businesses.
+      - navigation "Product" [ref=e279]:
+        - heading "Product" [level=2] [ref=e280]
+        - list [ref=e281]:
+          - listitem [ref=e282]:
+            - link "Overview" [ref=e283] [cursor=pointer]:
+              - /url: "#product"
+          - listitem [ref=e284]:
+            - link "How it works" [ref=e285] [cursor=pointer]:
+              - /url: "#how-it-works"
+          - listitem [ref=e286]:
+            - link "Pricing" [ref=e287] [cursor=pointer]:
+              - /url: "#pricing"
+          - listitem [ref=e288]:
+            - link "Continuity" [ref=e289] [cursor=pointer]:
+              - /url: /dashboard/continuity
+      - navigation "Network" [ref=e290]:
+        - heading "Network" [level=2] [ref=e291]
+        - list [ref=e292]:
+          - listitem [ref=e293]:
+            - link "For operators" [ref=e294] [cursor=pointer]:
+              - /url: "#for-operators"
+          - listitem [ref=e295]:
+            - link "Partner network" [ref=e296] [cursor=pointer]:
+              - /url: /dashboard/partners
+          - listitem [ref=e297]:
+            - link "Sign in" [ref=e298] [cursor=pointer]:
+              - /url: /dashboard
+      - navigation "Company" [ref=e299]:
+        - heading "Company" [level=2] [ref=e300]
+        - list [ref=e301]:
+          - listitem [ref=e302]:
+            - link "About" [ref=e303] [cursor=pointer]:
+              - /url: "#product"
+          - listitem [ref=e304]:
+            - link "Privacy" [ref=e305] [cursor=pointer]:
+              - /url: "#product"
+          - listitem [ref=e306]:
+            - link "Terms" [ref=e307] [cursor=pointer]:
+              - /url: "#product"
+    - paragraph [ref=e309]: © 2026 Orion. All rights reserved.
+  - region "Notifications alt+T"

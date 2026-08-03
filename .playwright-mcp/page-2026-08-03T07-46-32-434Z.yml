@@ -1,0 +1,268 @@
+- generic [ref=f83e1]:
+  - generic [ref=f83e2]:
+    - link "Skip to main content" [ref=f83e3] [cursor=pointer]:
+      - /url: "#main"
+    - generic [ref=f83e6]:
+      - generic [ref=f83e7]:
+        - generic [ref=f83e8]: Orion
+        - list [ref=f83e16]:
+          - listitem [ref=f83e17]:
+            - 'button "Current business: Northstar Coffee. Switch business" [ref=f83e18]':
+              - generic [ref=f83e24]:
+                - generic [ref=f83e25]: Northstar Coffee
+                - generic [ref=f83e26]: Pasadena, California
+      - generic [ref=f83e31]:
+        - generic [ref=f83e32]: Workspace
+        - list [ref=f83e34]:
+          - listitem [ref=f83e35]:
+            - link "Operations" [ref=f83e36] [cursor=pointer]:
+              - /url: /dashboard/operations
+          - listitem [ref=f83e42]:
+            - link "Partners" [ref=f83e43] [cursor=pointer]:
+              - /url: /dashboard/partners
+          - listitem [ref=f83e50]:
+            - link "Continuity" [ref=f83e51] [cursor=pointer]:
+              - /url: /dashboard/continuity
+          - listitem [ref=f83e56]:
+            - link "Settings" [ref=f83e57] [cursor=pointer]:
+              - /url: /dashboard/settings
+      - list [ref=f83e63]:
+        - listitem [ref=f83e64]:
+          - link "Help and support" [ref=f83e65] [cursor=pointer]:
+            - /url: mailto:support@orion.example
+      - button "Toggle Sidebar" [ref=f83e74]
+    - main [ref=f83e75]:
+      - generic [ref=f83e76]:
+        - button "Toggle Sidebar" [ref=f83e77]
+        - generic [ref=f83e79]: Partners
+        - generic [ref=f83e80]:
+          - button "Search ⌘K" [ref=f83e81]:
+            - text: Search
+            - generic [ref=f83e85]: ⌘K
+          - 'button "Theme: Light. Change theme" [ref=f83e86]'
+          - button "Notifications, 4 needing attention" [ref=f83e87]
+          - button "Account menu for Dana Ruiz" [ref=f83e89]:
+            - generic [ref=f83e90]: DR
+      - generic [ref=f83e94]:
+        - generic [ref=f83e96]:
+          - heading "Partners" [level=1] [ref=f83e97]
+          - paragraph [ref=f83e98]: Develop the people who could run your business — your own team first, the operator network second.
+        - generic [ref=f83e100]:
+          - tablist [ref=f83e102]:
+            - tab "Your bench (5)" [ref=f83e103]
+            - tab "Find operators" [active] [selected] [ref=f83e104]
+            - tab "Saved (3)" [ref=f83e105]
+          - tabpanel "Find operators" [ref=f83e275]:
+            - search [ref=f83e276]:
+              - generic [ref=f83e277]:
+                - generic [ref=f83e278]: Search
+                - searchbox "Search" [ref=f83e279]
+              - generic [ref=f83e280]:
+                - generic [ref=f83e281]: Availability
+                - combobox "Availability" [ref=f83e282]:
+                  - generic: Any availability
+              - button "More filters" [ref=f83e283]
+              - paragraph [ref=f83e284]: 5 of 5 operators
+            - generic [ref=f83e285]:
+              - generic [ref=f83e287]:
+                - generic [ref=f83e288]:
+                  - generic [ref=f83e289]: MO
+                  - generic [ref=f83e291]:
+                    - heading "Marcus Okafor" [level=3] [ref=f83e292]
+                    - paragraph [ref=f83e293]: Multi-unit general manager, Verve Coffee
+                  - button "More actions for Marcus Okafor" [ref=f83e294]
+                - generic [ref=f83e295]:
+                  - generic [ref=f83e296]: Available this week
+                  - generic [ref=f83e298]: 2 mi away
+                - generic [ref=f83e302]:
+                  - paragraph [ref=f83e303]:
+                    - text: Named backup operator
+                    - generic [ref=f83e304]: · stage 5 of 5
+                  - 'list "Trust stage: Named backup operator, stage 5 of 5" [ref=f83e305]':
+                    - listitem [ref=f83e306]
+                    - listitem [ref=f83e308]
+                    - listitem [ref=f83e310]
+                    - listitem [ref=f83e312]
+                    - listitem [ref=f83e314]
+                - generic [ref=f83e316]:
+                  - paragraph [ref=f83e317]:
+                    - generic [ref=f83e318]: 94% fit
+                    - generic [ref=f83e319]: — same city, coffee operations, weekend availability, and two mutual connections.
+                  - paragraph [ref=f83e320]: "Orion does not know: has not run your point-of-sale system or your payroll provider."
+                - generic [ref=f83e321]:
+                  - generic [ref=f83e322]:
+                    - term [ref=f83e323]: Operating
+                    - definition [ref=f83e324]: 11 years
+                  - generic [ref=f83e325]:
+                    - term [ref=f83e326]: Availability
+                    - definition [ref=f83e327]: Weekends and short-notice coverage
+                - generic [ref=f83e328]:
+                  - paragraph [ref=f83e329]: Demonstrated across 14 recorded assignments
+                  - list [ref=f83e330]:
+                    - listitem [ref=f83e331]: Opening & closing
+                    - listitem [ref=f83e332]: Payroll
+                    - listitem [ref=f83e333]: Vendor negotiation
+                    - listitem [ref=f83e334]: +2 more
+                - button "Invite for a trial shift" [ref=f83e336]
+              - generic [ref=f83e338]:
+                - generic [ref=f83e339]:
+                  - generic [ref=f83e340]: LW
+                  - generic [ref=f83e342]:
+                    - heading "Lena Whitfield" [level=3] [ref=f83e343]
+                    - paragraph [ref=f83e344]: Independent operator, former café owner
+                  - button "More actions for Lena Whitfield" [ref=f83e345]
+                - generic [ref=f83e346]:
+                  - generic [ref=f83e347]: Connected
+                  - generic [ref=f83e349]: 5 mi away
+                - generic [ref=f83e353]:
+                  - paragraph [ref=f83e354]:
+                    - text: Worked a shift
+                    - generic [ref=f83e355]: · stage 3 of 5
+                  - 'list "Trust stage: Worked a shift, stage 3 of 5" [ref=f83e356]':
+                    - listitem [ref=f83e357]
+                    - listitem [ref=f83e359]
+                    - listitem [ref=f83e361]
+                    - listitem [ref=f83e363]
+                    - listitem [ref=f83e365]
+                - generic [ref=f83e367]:
+                  - paragraph [ref=f83e368]:
+                    - generic [ref=f83e369]: 88% fit
+                    - generic [ref=f83e370]: — five miles away, coffee and bakery experience, and has worked four shifts at Northstar.
+                  - paragraph [ref=f83e371]: "Orion does not know: available two days a week — cannot cover a full week alone."
+                - generic [ref=f83e372]:
+                  - generic [ref=f83e373]:
+                    - term [ref=f83e374]: Operating
+                    - definition [ref=f83e375]: 8 years
+                  - generic [ref=f83e376]:
+                    - term [ref=f83e377]: Availability
+                    - definition [ref=f83e378]: Two days per week
+                - generic [ref=f83e379]:
+                  - paragraph [ref=f83e380]: Demonstrated across 9 recorded assignments
+                  - list [ref=f83e381]:
+                    - listitem [ref=f83e382]: Opening & closing
+                    - listitem [ref=f83e383]: Inventory
+                    - listitem [ref=f83e384]: Food safety
+                    - listitem [ref=f83e385]: +1 more
+                - button "Invite for a trial shift" [ref=f83e387]
+              - generic [ref=f83e389]:
+                - generic [ref=f83e390]:
+                  - generic [ref=f83e391]: AH
+                  - generic [ref=f83e393]:
+                    - heading "Amir Haddad" [level=3] [ref=f83e394]
+                    - paragraph [ref=f83e395]: Regional operations manager, Sunrise Hospitality
+                  - button "More actions for Amir Haddad" [ref=f83e396]
+                - generic [ref=f83e397]:
+                  - generic [ref=f83e398]: Open to introductions
+                  - generic [ref=f83e400]: 9 mi away
+                - generic [ref=f83e404]:
+                  - paragraph [ref=f83e405]:
+                    - text: Discovered
+                    - generic [ref=f83e406]: · stage 1 of 5
+                  - 'list "Trust stage: Discovered, stage 1 of 5" [ref=f83e407]':
+                    - listitem [ref=f83e408]
+                    - listitem [ref=f83e410]
+                    - listitem [ref=f83e412]
+                    - listitem [ref=f83e414]
+                    - listitem [ref=f83e416]
+                - generic [ref=f83e418]:
+                  - paragraph [ref=f83e419]:
+                    - generic [ref=f83e420]: 79% fit
+                    - generic [ref=f83e421]: — fifteen years of multi-site operations and emergency-transition experience.
+                  - paragraph [ref=f83e422]: "Orion does not know: nine miles away, emergency assignments only, no prior shift at Northstar."
+                - generic [ref=f83e423]:
+                  - generic [ref=f83e424]:
+                    - term [ref=f83e425]: Operating
+                    - definition [ref=f83e426]: 15 years
+                  - generic [ref=f83e427]:
+                    - term [ref=f83e428]: Availability
+                    - definition [ref=f83e429]: Emergency coverage only
+                - generic [ref=f83e430]:
+                  - paragraph [ref=f83e431]: Demonstrated across 21 recorded assignments
+                  - list [ref=f83e432]:
+                    - listitem [ref=f83e433]: Payroll
+                    - listitem [ref=f83e434]: Vendor negotiation
+                    - listitem [ref=f83e435]: P&L management
+                    - listitem [ref=f83e436]: +2 more
+                - button "Connect with Amir" [ref=f83e438]
+              - generic [ref=f83e440]:
+                - generic [ref=f83e441]:
+                  - generic [ref=f83e442]: SF
+                  - generic [ref=f83e444]:
+                    - heading "Soleil Ferrand" [level=3] [ref=f83e445]
+                    - paragraph [ref=f83e446]: Shift lead, Cafe Mistral
+                  - button "More actions for Soleil Ferrand" [ref=f83e447]
+                - generic [ref=f83e448]:
+                  - generic [ref=f83e449]: Available this week
+                  - generic [ref=f83e451]: 1 mi away
+                - generic [ref=f83e455]:
+                  - paragraph [ref=f83e456]:
+                    - text: Connected
+                    - generic [ref=f83e457]: · stage 2 of 5
+                  - 'list "Trust stage: Connected, stage 2 of 5" [ref=f83e458]':
+                    - listitem [ref=f83e459]
+                    - listitem [ref=f83e461]
+                    - listitem [ref=f83e463]
+                    - listitem [ref=f83e465]
+                    - listitem [ref=f83e467]
+                - generic [ref=f83e469]:
+                  - paragraph [ref=f83e470]:
+                    - generic [ref=f83e471]: 86% fit
+                    - generic [ref=f83e472]: — one mile away, strong closing record, and available on the weekend evenings you are short.
+                  - paragraph [ref=f83e473]: "Orion does not know: four years operating — has not run payroll or a vendor negotiation."
+                - generic [ref=f83e474]:
+                  - generic [ref=f83e475]:
+                    - term [ref=f83e476]: Operating
+                    - definition [ref=f83e477]: 4 years
+                  - generic [ref=f83e478]:
+                    - term [ref=f83e479]: Availability
+                    - definition [ref=f83e480]: Evenings and weekends
+                - generic [ref=f83e481]:
+                  - paragraph [ref=f83e482]: Demonstrated across 3 recorded assignments
+                  - list [ref=f83e483]:
+                    - listitem [ref=f83e484]: Opening & closing
+                    - listitem [ref=f83e485]: Customer recovery
+                    - listitem [ref=f83e486]: Inventory
+                - button "Invite for a trial shift" [ref=f83e488]
+              - generic [ref=f83e490]:
+                - generic [ref=f83e491]:
+                  - generic [ref=f83e492]: GL
+                  - generic [ref=f83e494]:
+                    - heading "Grace Lindqvist" [level=3] [ref=f83e495]
+                    - paragraph [ref=f83e496]: Fractional operator, Anchor Partners
+                  - button "More actions for Grace Lindqvist" [ref=f83e497]
+                - generic [ref=f83e498]:
+                  - generic [ref=f83e499]: Currently assigned
+                  - generic [ref=f83e501]: 14 mi away
+                - generic [ref=f83e505]:
+                  - paragraph [ref=f83e506]:
+                    - text: Discovered
+                    - generic [ref=f83e507]: · stage 1 of 5
+                  - 'list "Trust stage: Discovered, stage 1 of 5" [ref=f83e508]':
+                    - listitem [ref=f83e509]
+                    - listitem [ref=f83e511]
+                    - listitem [ref=f83e513]
+                    - listitem [ref=f83e515]
+                    - listitem [ref=f83e517]
+                - generic [ref=f83e519]:
+                  - paragraph [ref=f83e520]:
+                    - generic [ref=f83e521]: 72% fit
+                    - generic [ref=f83e522]: — nineteen years operating and succession-transition experience.
+                  - paragraph [ref=f83e523]: "Orion does not know: booked through October and fourteen miles away."
+                - generic [ref=f83e524]:
+                  - generic [ref=f83e525]:
+                    - term [ref=f83e526]: Operating
+                    - definition [ref=f83e527]: 19 years
+                  - generic [ref=f83e528]:
+                    - term [ref=f83e529]: Availability
+                    - definition [ref=f83e530]: Booked through October
+                - generic [ref=f83e531]:
+                  - paragraph [ref=f83e532]: Demonstrated across 32 recorded assignments
+                  - list [ref=f83e533]:
+                    - listitem [ref=f83e534]: Succession planning
+                    - listitem [ref=f83e535]: P&L management
+                    - listitem [ref=f83e536]: Vendor negotiation
+                    - listitem [ref=f83e537]: +2 more
+                - button "Connect with Grace" [ref=f83e539]
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=f83e545] [cursor=pointer]
+  - alert [ref=f83e274]

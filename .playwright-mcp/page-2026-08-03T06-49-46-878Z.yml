@@ -1,0 +1,363 @@
+- generic [active] [ref=f29e1]:
+  - banner [ref=f29e2]:
+    - generic [ref=f29e5]:
+      - link "home" [ref=f29e6] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f29e7]:
+        - link "Pricing" [ref=f29e8] [cursor=pointer]:
+          - /url: /pricing
+        - link "Customers" [ref=f29e9] [cursor=pointer]:
+          - /url: /customers
+        - button "Resources" [ref=f29e11] [cursor=pointer]
+        - link "Support" [ref=f29e13] [cursor=pointer]:
+          - /url: /support
+      - link "LOG IN" [ref=f29e14] [cursor=pointer]:
+        - /url: https://app.blacksmith.sh
+  - img "Blacksmith wordmark" [ref=f29e17]
+  - generic [ref=f29e19]:
+    - generic [ref=f29e20]:
+      - link [ref=f29e22] [cursor=pointer]:
+        - /url: /security-old
+        - img "SOC2 logo" [ref=f29e23]
+      - generic [ref=f29e24]:
+        - generic [ref=f29e25]:
+          - heading "The fastest way to run your GitHub Actions" [level=3] [ref=f29e26]
+          - generic [ref=f29e27]:
+            - generic [ref=f29e28]: "A dead simple, drop-in replacement that costs 60% less than GitHub runners:"
+            - generic [ref=f29e29]: "- runs-on: ubuntu-latest"
+            - generic [ref=f29e33]:
+              - strong [ref=f29e34]: + runs-o
+              - strong [ref=f29e35]: █
+        - generic [ref=f29e36]:
+          - generic [ref=f29e37]:
+            - link "Try for free" [ref=f29e38] [cursor=pointer]:
+              - /url: https://app.blacksmith.sh/?utm_source=webflow&utm_medium=homepage&utm_campaign=try_for_free
+            - generic [ref=f29e40]: No credit card required.
+          - link "CONTACT OUR TEAM" [ref=f29e41] [cursor=pointer]:
+            - /url: /contact-our-team
+    - generic [ref=f29e42]:
+      - generic [ref=f29e43]: Trusted by 3000+ world-class teams
+      - generic [ref=f29e44]:
+        - img "Supabase logo" [ref=f29e45]
+        - img "Ashby logo" [ref=f29e46]
+        - img "Chroma logo" [ref=f29e47]
+        - img "Clerk logo" [ref=f29e48]
+        - img "User Testing logo" [ref=f29e49]
+  - generic [ref=f29e51]:
+    - generic [ref=f29e52]:
+      - heading [level=4] [ref=f29e53]:
+        - strong [ref=f29e54]: 2x faster
+        - text: hardware
+      - generic [ref=f29e55]: We run your GitHub Actions on bare metal gaming CPUs with the highest single-core performance.
+    - generic [ref=f29e56]:
+      - heading [level=4] [ref=f29e57]:
+        - strong [ref=f29e58]: 4x faster
+        - text: cache downloads
+      - generic [ref=f29e59]: We co-locate your cache artifacts in the same data center where your jobs are running.
+    - generic [ref=f29e60]:
+      - heading [level=5] [ref=f29e61]:
+        - strong [ref=f29e62]: 40x faster
+        - text: Docker Builds
+      - generic [ref=f29e63]: We persist your Docker layers across CI runs on our blazing-fast NVMe drives.
+  - generic [ref=f29e74]:
+    - generic [ref=f29e75]:
+      - generic [ref=f29e76]: / Console
+      - generic [ref=f29e77]: ■
+    - generic [ref=f29e78]:
+      - generic [ref=f29e79]:
+        - heading "GitHub Actions, but actually observable" [level=4] [ref=f29e80]
+        - generic [ref=f29e81]: "We fill the gap GitHub left: quickly seeing what's happening in your CI pipeline when something goes wrong."
+      - link "Explore console" [ref=f29e83] [cursor=pointer]:
+        - /url: https://app.blacksmith.sh
+    - generic [ref=f29e85]:
+      - generic [ref=f29e86]:
+        - generic [ref=f29e87]:
+          - heading "Spot failing and slow jobs" [level=6] [ref=f29e88]
+          - generic [ref=f29e89]: You’ll be able to spot misconfigurations and fix performance regressions.
+        - img "Images of Blacksmith's dashboard" [ref=f29e90]
+      - generic [ref=f29e92]:
+        - heading "Debug flaky tests and bugs" [level=6] [ref=f29e93]
+        - generic [ref=f29e94]: You’ll be able to run a global search across all your CI logs.
+      - generic [ref=f29e96]:
+        - heading "Fix failing tests on your PRs" [level=6] [ref=f29e97]
+        - generic [ref=f29e98]: You’ll be able to see inline logs of failed tests posted as a GitHub comment.
+  - region "Scrolling marquee content" [ref=f29e100]:
+    - generic [ref=f29e102]:
+      - generic [ref=f29e105]:
+        - generic [ref=f29e106]: 3000+
+        - generic [ref=f29e108]: Organizations TRUST US
+      - generic [ref=f29e111]:
+        - generic [ref=f29e112]: 50M+
+        - generic [ref=f29e114]: Jobs processed monthly
+      - generic [ref=f29e117]:
+        - generic [ref=f29e118]: 30K+
+        - generic [ref=f29e120]: Happy developers
+      - generic [ref=f29e123]:
+        - generic [ref=f29e124]: 3000+
+        - generic [ref=f29e126]: Organizations TRUST US
+      - generic [ref=f29e129]:
+        - generic [ref=f29e130]: 50M+
+        - generic [ref=f29e132]: Jobs processed monthly
+      - generic [ref=f29e135]:
+        - generic [ref=f29e136]: 30K+
+        - generic [ref=f29e138]: Happy developers
+      - generic [ref=f29e141]:
+        - generic [ref=f29e142]: 3000+
+        - generic [ref=f29e144]: Organizations TRUST US
+      - generic [ref=f29e147]:
+        - generic [ref=f29e148]: 50M+
+        - generic [ref=f29e150]: Jobs processed monthly
+      - generic [ref=f29e153]:
+        - generic [ref=f29e154]: 30K+
+        - generic [ref=f29e156]: Happy developers
+      - generic [ref=f29e159]:
+        - generic [ref=f29e160]: 3000+
+        - generic [ref=f29e162]: Organizations TRUST US
+      - generic [ref=f29e165]:
+        - generic [ref=f29e166]: 50M+
+        - generic [ref=f29e168]: Jobs processed monthly
+      - generic [ref=f29e171]:
+        - generic [ref=f29e172]: 30K+
+        - generic [ref=f29e174]: Happy developers
+  - generic [ref=f29e177]:
+    - generic [ref=f29e178]:
+      - generic [ref=f29e179]:
+        - img "Chroma logo" [ref=f29e185]
+        - img "Play button icon" [ref=f29e186] [cursor=pointer]
+      - link "Ashby logo ■ Read story Ashby slashes GitHub Actions costs by 75% and doubles deployment frequency" [ref=f29e187] [cursor=pointer]:
+        - /url: https://www.blacksmith.sh/customer-stories/ashby
+        - img "Ashby logo" [ref=f29e188]
+        - generic [ref=f29e189]:
+          - generic [ref=f29e190]: ■ Read story
+          - generic [ref=f29e191]: Ashby slashes GitHub Actions costs by 75% and doubles deployment frequency
+    - generic [ref=f29e192]:
+      - link "Mintlify logo \"Blacksmith was such a low-effort way for us to instantly benefit from fast CI, allowing us to ship faster. We love Blacksmith.\" — Hahnbee Lee, Co-founder" [ref=f29e193] [cursor=pointer]:
+        - /url: https://www.blacksmith.sh/customer-stories/mintlify
+        - img "Mintlify logo"
+        - generic [ref=f29e194]: "\"Blacksmith was such a low-effort way for us to instantly benefit from fast CI, allowing us to ship faster. We love Blacksmith.\" — Hahnbee Lee, Co-founder"
+      - link "Veed logo ■ Read story VEED deploys 2x faster while cutting GitHub Actions costs by 70%" [ref=f29e196] [cursor=pointer]:
+        - /url: https://www.blacksmith.sh/customer-stories/veed
+        - img "Veed logo"
+        - generic [ref=f29e197]:
+          - generic [ref=f29e198]: ■ Read story
+          - generic [ref=f29e199]: VEED deploys 2x faster while cutting GitHub Actions costs by 70%
+      - link "Meet our customers" [ref=f29e201] [cursor=pointer]:
+        - /url: /customers
+  - generic [ref=f29e204]:
+    - generic [ref=f29e205]:
+      - generic [ref=f29e206]: / Tool
+      - generic [ref=f29e207]: ■
+    - generic [ref=f29e208]:
+      - generic [ref=f29e209]:
+        - heading "Blacksmith cuts the time it takes to merge code in half" [level=4] [ref=f29e210]
+        - generic [ref=f29e211]: Nobody wants to review a PR that's still waiting for builds and tests to pass.
+      - link "Read docs" [ref=f29e213] [cursor=pointer]:
+        - /url: https://docs.blacksmith.sh/introduction/why-blacksmith
+    - generic [ref=f29e215]:
+      - generic [ref=f29e216]:
+        - generic [ref=f29e217]:
+          - generic [ref=f29e218]:
+            - strong [ref=f29e219]: ■
+            - text: "01"
+          - generic [ref=f29e220]:
+            - heading "Instantly provision microVMs" [level=5] [ref=f29e221]
+            - generic [ref=f29e222]: We work hard so you never have to see "Waiting for a runner to pick up this job" again.
+        - generic [ref=f29e223]:
+          - generic [ref=f29e224]:
+            - strong [ref=f29e225]: ■
+            - text: "02"
+          - generic [ref=f29e226]:
+            - heading "Absurdly fast CI" [level=5] [ref=f29e227]
+            - generic [ref=f29e228]: We cut your build, test, and deploy time in half, so you get feedback on your PRs right away.
+        - generic [ref=f29e229]:
+          - generic [ref=f29e230]:
+            - strong [ref=f29e231]: ■
+            - text: "03"
+          - generic [ref=f29e232]:
+            - heading "75% more cost-efficient" [level=5] [ref=f29e233]
+            - generic [ref=f29e234]: We built faster CI in a way that doesn't break your bank. We aren't even asking you to spend more.
+      - generic [ref=f29e240]:
+        - generic [ref=f29e241]:
+          - generic [ref=f29e242]:
+            - generic [ref=f29e243]: Select your tech and compare Blacksmith.
+            - button "node.js [Github Actions] Down arrow icon" [ref=f29e245] [cursor=pointer]:
+              - generic [ref=f29e246]: node.js [Github Actions]
+              - img "Down arrow icon" [ref=f29e247]
+          - img "Blacksmith GPU"
+        - generic [ref=f29e248]:
+          - tabpanel "Tab 4" [ref=f29e252]:
+            - generic [ref=f29e253]:
+              - generic [ref=f29e254]:
+                - generic [ref=f29e255]: 100M
+                - generic [ref=f29e257]: 180M
+              - generic [ref=f29e258]:
+                - generic [ref=f29e259]: $0.44
+                - generic [ref=f29e261]: $1.44
+          - generic [ref=f29e262]:
+            - generic [ref=f29e263]: Blacksmith
+            - generic [ref=f29e266]: GitHub
+  - generic [ref=f29e270]:
+    - generic [ref=f29e271]:
+      - generic [ref=f29e272]: / Compare
+      - generic [ref=f29e273]: ■
+    - generic [ref=f29e274]:
+      - generic [ref=f29e275]:
+        - heading "Deploying with Blacksmith versus the rest" [level=4] [ref=f29e276]
+        - generic [ref=f29e277]: Our product comes with batteries included and costs less than GitHub, and far less than what self-hosted really costs you.
+      - link "Read docs" [ref=f29e279] [cursor=pointer]:
+        - /url: https://docs.blacksmith.sh/introduction/why-blacksmith
+    - generic [ref=f29e281]:
+      - generic:
+        - img "World globe"
+      - generic [ref=f29e282]:
+        - generic [ref=f29e284]:
+          - generic [ref=f29e285]: Blacksmith
+          - generic [ref=f29e287]: Github
+          - generic [ref=f29e289]: Self-hosted
+        - generic [ref=f29e291]:
+          - generic [ref=f29e292]:
+            - heading "Performance" [level=5] [ref=f29e294]
+            - generic [ref=f29e295]:
+              - generic [ref=f29e296]:
+                - generic [ref=f29e297]: Highest single-core performance
+                - img "Checkmark regular icon" [ref=f29e300]
+              - generic [ref=f29e301]:
+                - generic [ref=f29e302]: Instant provisioning
+                - img "Checkmark regular icon" [ref=f29e305]
+              - generic [ref=f29e306]:
+                - generic [ref=f29e307]: Unlimited concurrency
+                - generic [ref=f29e308]:
+                  - img "Checkmark regular icon" [ref=f29e310]
+                  - img "Checkmark regular icon" [ref=f29e312]
+              - generic [ref=f29e313]:
+                - generic [ref=f29e314]: co-located dependency caching
+                - generic [ref=f29e315]:
+                  - img "Checkmark regular icon" [ref=f29e317]
+                  - img "Checkmark regular icon" [ref=f29e319]
+              - generic [ref=f29e320]:
+                - generic [ref=f29e321]: Managed Docker pull caching
+                - img "Checkmark regular icon" [ref=f29e324]
+              - generic [ref=f29e325]:
+                - generic [ref=f29e326]: Managed Docker layer cache
+                - img "Checkmark regular icon" [ref=f29e329]
+          - generic [ref=f29e330]:
+            - heading "Cost" [level=5] [ref=f29e332]
+            - generic [ref=f29e333]:
+              - generic [ref=f29e334]:
+                - generic [ref=f29e335]: Compute costs
+                - generic [ref=f29e336]:
+                  - generic [ref=f29e337]: Low
+                  - generic [ref=f29e339]: High
+                  - generic [ref=f29e341]: Low
+              - generic [ref=f29e343]:
+                - generic [ref=f29e344]: Storage costs
+                - generic [ref=f29e345]:
+                  - generic [ref=f29e346]: Low
+                  - generic [ref=f29e348]: Low
+                  - generic [ref=f29e350]: Low
+              - generic [ref=f29e352]:
+                - generic [ref=f29e353]: Operational costs
+                - generic [ref=f29e354]:
+                  - generic [ref=f29e355]: Low
+                  - generic [ref=f29e357]: Low
+                  - generic [ref=f29e359]: High
+  - generic [ref=f29e362]:
+    - generic [ref=f29e363]:
+      - img "Blacksmith wordmark" [ref=f29e364]
+      - generic [ref=f29e365]:
+        - generic [ref=f29e366]: / By the Numbers
+        - generic [ref=f29e367]: ■
+    - generic [ref=f29e368]:
+      - generic [ref=f29e369]:
+        - generic [ref=f29e370]:
+          - heading "Not just trusted by the best — backed by them too" [level=4] [ref=f29e371]
+          - generic [ref=f29e372]: Including angels like Kelsey Hightower, Spencer Kimball, and NFL athlete Kelvin Beachum of the Arizona Cardinals.
+          - generic [ref=f29e373]:
+            - generic [ref=f29e374]:
+              - img "Y-Combinator icon" [ref=f29e375]
+              - generic [ref=f29e376]: Y Combinator
+            - generic [ref=f29e377]:
+              - img "Google Ventures icon" [ref=f29e378]
+              - generic [ref=f29e379]: Google Ventures
+        - link "Meet the team" [ref=f29e380] [cursor=pointer]:
+          - /url: /company
+      - generic [ref=f29e382]:
+        - generic [ref=f29e383]:
+          - heading "50M+" [level=2] [ref=f29e384]
+          - generic [ref=f29e385]: Jobs processed monthly
+        - generic [ref=f29e386]:
+          - heading "30K+" [level=2] [ref=f29e387]
+          - generic [ref=f29e388]: Happy developers
+        - generic [ref=f29e389]:
+          - heading "3000+" [level=2] [ref=f29e390]
+          - generic [ref=f29e391]: Organizations saving time
+  - generic [ref=f29e394]:
+    - img "World globe"
+    - generic [ref=f29e395]:
+      - heading "Start with 3,000 free minutes per month or book a live demo with our engineers" [level=3] [ref=f29e397]
+      - generic [ref=f29e398]:
+        - link "Try for free" [ref=f29e399] [cursor=pointer]:
+          - /url: https://app.blacksmith.sh
+        - link "Contact Our Team" [ref=f29e401] [cursor=pointer]:
+          - /url: /contact-our-team
+  - generic [ref=f29e404]:
+    - generic [ref=f29e406]:
+      - text: We use cookies for performance and analytics. Accept or manage in Settings. View
+      - link "Privacy Policy" [ref=f29e407] [cursor=pointer]:
+        - /url: https://docs.blacksmith.sh/about/privacy-policy
+      - text: .
+    - generic [ref=f29e408]:
+      - button "ACCEPT" [ref=f29e409] [cursor=pointer]
+      - button "SETTINGS" [ref=f29e410] [cursor=pointer]
+  - generic [ref=f29e413]:
+    - generic [ref=f29e414]:
+      - generic [ref=f29e415]:
+        - generic [ref=f29e416]: / Sign up for news
+        - form "Email Form" [ref=f29e419]:
+          - textbox "Email*" [ref=f29e420]
+      - generic [ref=f29e421]:
+        - generic [ref=f29e422]:
+          - generic [ref=f29e423]: / Product
+          - generic [ref=f29e425]:
+            - link "Pricing" [ref=f29e426] [cursor=pointer]:
+              - /url: /pricing
+            - link "Docs" [ref=f29e427] [cursor=pointer]:
+              - /url: https://docs.blacksmith.sh/introduction/why-blacksmith
+            - link "Security" [ref=f29e428] [cursor=pointer]:
+              - /url: /security-old
+            - link "■ Status" [ref=f29e429] [cursor=pointer]:
+              - /url: https://status.blacksmith.sh/
+        - generic [ref=f29e430]:
+          - generic [ref=f29e431]: / Resources
+          - generic [ref=f29e433]:
+            - link "Support" [ref=f29e434] [cursor=pointer]:
+              - /url: /support
+            - link "Customers" [ref=f29e435] [cursor=pointer]:
+              - /url: /customers
+            - link "Blog" [ref=f29e436] [cursor=pointer]:
+              - /url: /blog
+            - link "Guides" [ref=f29e437] [cursor=pointer]:
+              - /url: /guides
+        - generic [ref=f29e438]:
+          - generic [ref=f29e439]: / Company
+          - generic [ref=f29e441]:
+            - link "About" [ref=f29e442] [cursor=pointer]:
+              - /url: /company
+            - link "Careers" [ref=f29e443] [cursor=pointer]:
+              - /url: /careers
+            - link "Terms" [ref=f29e444] [cursor=pointer]:
+              - /url: https://docs.blacksmith.sh/about/terms-of-service
+            - link "Privacy" [ref=f29e445] [cursor=pointer]:
+              - /url: https://docs.blacksmith.sh/about/privacy-policy
+    - generic [ref=f29e446]:
+      - generic [ref=f29e447]:
+        - link [ref=f29e448] [cursor=pointer]:
+          - /url: https://x.com/useblacksmith
+        - link [ref=f29e449] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/blacksmithrun
+        - link [ref=f29e450] [cursor=pointer]:
+          - /url: https://www.youtube.com/@useblacksmith
+      - generic [ref=f29e451]:
+        - text: ©
+        - strong [ref=f29e452]: "2026"
+        - text: Blacksmith Software Inc

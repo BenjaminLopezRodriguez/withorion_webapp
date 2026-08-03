@@ -1,0 +1,71 @@
+[     157ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[     190ms] [LOG] [Fast Refresh] done in 134ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[     293ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[     371ms] [LOG] [Fast Refresh] done in 180ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[     453ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_react-dom_016ff004._.js:14537
+[   44919ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   44992ms] [LOG] [Fast Refresh] done in 127ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[   45107ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   45140ms] [LOG] [Fast Refresh] done in 134ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[   45226ms] ReferenceError: Surface is not defined
+    at BusinessStatus (about://React/Server/file:///Users/benji/projects/withorion/withorion_webapp/.next/server/chunks/ssr/%5Broot-of-the-server%5D__2f6752fb._.js?250:410:392)
+    at resolveErrorDev (http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_23aeed89._.js:4306:48)
+    at processFullStringRow (http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_23aeed89._.js:4554:29)
+    at processFullBinaryRow (http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_23aeed89._.js:4513:9)
+    at processBinaryChunk (http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_23aeed89._.js:4622:98)
+    at progress (http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_23aeed89._.js:4790:25)
+[   50933ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   51099ms] [LOG] [Fast Refresh] done in 121ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[   51451ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_react-dom_016ff004._.js:14537
+[   58766ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   58863ms] [LOG] [Fast Refresh] done in 67ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[   58918ms] ReferenceError: ActionQueue is not defined
+    at OperationsPage (about://React/Server/file:///Users/benji/projects/withorion/withorion_webapp/.next/server/chunks/ssr/%5Broot-of-the-server%5D__d3f83a35._.js?159:1259:412)
+    at resolveErrorDev (http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_23aeed89._.js:4306:48)
+    at processFullStringRow (http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_23aeed89._.js:4554:29)
+    at processFullBinaryRow (http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_23aeed89._.js:4513:9)
+    at processBinaryChunk (http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_23aeed89._.js:4622:98)
+    at progress (http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_23aeed89._.js:4790:25)
+[   66733ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   67024ms] [LOG] [Fast Refresh] done in 224ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[   67304ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_react-dom_016ff004._.js:14537
+[   67409ms] ReferenceError: Card is not defined
+    at OperationsPage (about://React/Server/file:///Users/benji/projects/withorion/withorion_webapp/.next/server/chunks/ssr/%5Broot-of-the-server%5D__795558c4._.js?23:1477:401)
+    at resolveErrorDev (http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_23aeed89._.js:4306:48)
+    at processFullStringRow (http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_23aeed89._.js:4554:29)
+    at processFullBinaryRow (http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_23aeed89._.js:4513:9)
+    at processBinaryChunk (http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_23aeed89._.js:4622:98)
+    at progress (http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_23aeed89._.js:4790:25)
+[   74598ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   74717ms] [LOG] [Fast Refresh] done in 88ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[   74928ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_react-dom_016ff004._.js:14537
+[   74989ms] ReferenceError: Card is not defined
+    at OperationsPage (about://React/Server/file:///Users/benji/projects/withorion/withorion_webapp/.next/server/chunks/ssr/%5Broot-of-the-server%5D__795558c4._.js?23:1578:420)
+    at resolveErrorDev (http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_23aeed89._.js:4306:48)
+    at processFullStringRow (http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_23aeed89._.js:4554:29)
+    at processFullBinaryRow (http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_23aeed89._.js:4513:9)
+    at processBinaryChunk (http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_23aeed89._.js:4622:98)
+    at progress (http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_23aeed89._.js:4790:25)
+[   83826ms] [ERROR] ./src/app/(dashboard)/dashboard/operations/page.tsx:230:29
+Parsing ecmascript source code failed
+  228 |                   })}
+  229 |                 </ul>
+> 230 |               </CardContent>
+      |                             ^
+> 231 |             </Card>
+      | ^^^^^^^^^^^^^
+  232 |           )}
+  233 |         </section>
+  234 |
+
+Expected '</', got 'jsx text (
+            )' @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_d8d3ba12._.js:2417
+[   83829ms] [LOG] {file: Object} @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_next-devtools_index_8cea3767.js:16058
+[   83834ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   98204ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   98215ms] [LOG] [Fast Refresh] done in 112ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[   98320ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[   98381ms] [LOG] [Fast Refresh] done in 161ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816
+[   98733ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_compiled_react-dom_016ff004._.js:14537
+[  105544ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5956
+[  105688ms] [LOG] [Fast Refresh] done in 80ms @ http://localhost:3001/_next/static/chunks/3c2b7_next_dist_client_0ff63111._.js:5816

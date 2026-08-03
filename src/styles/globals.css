@@ -1,0 +1,416 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ============================================================================
+   Orion design tokens
+   ----------------------------------------------------------------------------
+   One centralized system. Components must consume these tokens, never literal
+   hex/px values. See docs/orion-design-system.md for usage rules and
+   docs/visual-reference-study.md for where the values came from.
+
+   Colour values were solved against WCAG 2.2 AA rather than eyeballed: every
+   text pair below clears 4.5:1 on every surface it is allowed to sit on. The
+   spec's suggested --primary (#078f80) measured 4.00:1 against white and was
+   darkened to #078577 (4.54:1) so white button labels pass. Do not lighten
+   these without re-running the contrast check.
+   ========================================================================== */
+
+/* Scales are defined once, here, in @theme — Tailwind emits them to :root, so
+   both the utilities (rounded-surface, h-control-md, text-2xl) and hand-written
+   `var(--radius-surface)` resolve to the same single source. Defining them in
+   :root as well would create a circular `--x: var(--x)` alias. */
+@theme {
+  /* --- Radius -------------------------------------------------------------
+     A small vocabulary, applied consistently. Every live reference studied
+     concentrated on two or three values plus a pill; none used a continuous
+     ramp. Not every text block gets a container. */
+  --radius-chip: 999px; /* status chips only */
+  --radius-compact: 10px; /* dense controls inside a row */
+  --radius-control: 12px; /* buttons, inputs, nav items */
+  --radius-inset: 14px; /* muted grouping areas */
+  --radius-surface: 20px; /* standard working surface */
+  --radius-workspace: 28px; /* the one dominant surface on a page */
+
+  /* --- Control sizes ------------------------------------------------------
+     44px is the interactive floor (ruleset §1/§56); measured on Ramp's nav and
+     Uber's inputs. 36px is permitted only for controls already inside a 44px
+     row. 52px is the page's one dominant action. */
+  --spacing-control-sm: 36px;
+  --spacing-control-md: 44px;
+  --spacing-control-lg: 52px;
+
+  /* --- Type scale ---------------------------------------------------------
+     Overrides Tailwind's defaults at xl and above so text-xl/2xl/3xl carry the
+     Orion scale rather than two competing ones. */
+  --text-xl: 22px;
+  --text-2xl: 28px;
+  --text-3xl: 36px;
+  --text-display: clamp(42px, 5vw, 72px);
+
+  /* --- Elevation ----------------------------------------------------------
+     Sparingly. Surfaces are separated by canvas and spacing, not by float. */
+  --shadow-xs: 0 1px 2px rgba(17, 19, 17, 0.04);
+  --shadow-sm:
+    0 1px 2px rgba(17, 19, 17, 0.04), 0 4px 12px rgba(17, 19, 17, 0.04);
+  --shadow-md:
+    0 2px 4px rgba(17, 19, 17, 0.04), 0 12px 32px rgba(17, 19, 17, 0.06);
+
+  /* --- Layout -------------------------------------------------------------
+     Tailwind strips the namespace, so these produce max-w-reading / max-w-form
+     / max-w-app. Deliberately NOT named `--container-max`: that would generate
+     `max-w-max` and silently shadow Tailwind's built-in max-content utility. */
+  --container-reading: 720px;
+  --container-form: 860px;
+  --container-app: 1320px;
+}
+
+:root {
+  /* shadcn derives rounded-sm/md/lg/xl from this; based on control radius so
+     inherited components land inside the Orion scale. */
+  --radius: 14px;
+
+  /* --- Surfaces (three layers, never more) --------------------------------
+     canvas -> surface -> inset. Grouping comes from these steps and from
+     spacing; borders are for inputs, selection, permission boundaries,
+     tables, warnings and destructive actions only. */
+  --canvas: #f7f7f4;
+  --surface: #ffffff;
+  --surface-muted: #f0f1ee;
+  --surface-strong: #e7e9e5;
+
+  /* --- Text ---------------------------------------------------------------
+     Two tones. A third near-identical grey earns nothing and tempts unreadable
+     text, so it does not exist. --foreground-faint is explicitly NOT for text. */
+  --foreground: #111311;
+  /* AA (≥4.5:1) on every surface it is allowed to sit on, including the
+     darkest one — surface-strong, which the neutral status chip uses. */
+  --foreground-muted: #646a65;
+  /* Intended for decorative glyphs and rules. It is deliberately IDENTICAL to
+     --foreground-muted rather than lighter: a genuinely faint tone cannot clear
+     4.5:1, and shipping one as a named token made it trivial to reach for as
+     text — which happened within minutes of it existing. Any value light enough
+     to look "faint" fails AA, so the distinction was removed instead of
+     policed. Keep the name for intent; do not lighten it. */
+  --foreground-faint: #646a65;
+
+  --border: rgba(17, 19, 17, 0.08);
+  --border-strong: rgba(17, 19, 17, 0.14);
+
+  /* --- Accent -------------------------------------------------------------
+     Teal means: primary action, selection, active continuity, confirmed
+     relationship, protected state. One filled teal control per screen. */
+  --primary: #078577;
+  --primary-hover: #067064;
+  --primary-soft: #dff4ef;
+  --primary-strong: #067b6e; /* teal text on --primary-soft */
+  --primary-foreground: #ffffff;
+
+  --success: #187b57;
+  --success-soft: #e2f3ea;
+  --warning: #a35c12;
+  --warning-soft: #fff0dd;
+  --danger: #bd3944;
+  --danger-soft: #fde8ea;
+  --info: #456f9d;
+  --info-soft: #e8f0f8;
+
+  /* --- Spacing ------------------------------------------------------------ */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* --- Motion -------------------------------------------------------------
+     Motion explains state changes. It never decorates.
+     Display and page titles run at weight 400–450 with negative tracking:
+     measured on Ramp (64px/400/-0.01em) and Scale (116px/400/-0.01em). Weight
+     600 is retained only below 22px, where size alone cannot carry hierarchy. */
+  --motion-fast: 140ms;
+  --motion-panel: 200ms;
+  --motion-ease: cubic-bezier(0.2, 0, 0, 1);
+
+  /* --- shadcn compatibility ----------------------------------------------
+     Existing ui/* components keep working; they now resolve to Orion values. */
+  --background: var(--canvas);
+  --card: var(--surface);
+  --card-foreground: var(--foreground);
+  --popover: var(--surface);
+  --popover-foreground: var(--foreground);
+  --secondary: var(--surface-muted);
+  --secondary-foreground: var(--foreground);
+  --muted: var(--surface-muted);
+  --muted-foreground: var(--foreground-muted);
+  --accent: var(--primary-soft);
+  --accent-foreground: var(--primary-strong);
+  --destructive: var(--danger);
+  --destructive-foreground: #ffffff;
+  --success-foreground: #ffffff;
+  --warning-foreground: #ffffff;
+  --input: var(--border-strong);
+  --ring: var(--primary);
+
+  /* The sidebar is not a panel — it sits directly on the canvas so the shell
+     reads as working surfaces on a calm field rather than two bordered slabs. */
+  --sidebar: var(--canvas);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: var(--primary-soft);
+  --sidebar-accent-foreground: var(--primary-strong);
+  --sidebar-border: transparent;
+  --sidebar-ring: var(--ring);
+
+  --chart-1: var(--primary);
+  --chart-2: var(--info);
+  --chart-3: var(--success);
+  --chart-4: var(--warning);
+  --chart-5: var(--danger);
+}
+
+/* ============================================================================
+   Dark theme
+   ----------------------------------------------------------------------------
+   Solved independently against WCAG 2.2 AA — this is NOT an inversion of the
+   light palette, and the previous (unreachable) dark block was not restored.
+
+   Two results worth knowing before editing:
+
+   1. The dark accent takes a NEAR-BLACK label, not white. White on the dark
+      teal measures 4.02:1 and fails; `--primary-foreground` is therefore ink
+      here. Do not "fix" it back to white.
+   2. Teal as TEXT needs its own value (`--primary-strong`), because the fill
+      colour alone does not clear 4.5:1 against the darkest surfaces.
+
+   Every text token below clears 4.5:1 on all four dark surfaces.
+   ========================================================================== */
+.dark {
+  /* Surfaces get lighter as they come forward — the inverse of the light ramp's
+     direction, but the same three-layer meaning. */
+  --canvas: #131513;
+  --surface: #1b1e1b;
+  --surface-muted: #242823;
+  --surface-strong: #30352f;
+
+  --foreground: #f2f4f1; /* 11.3:1 worst case */
+  --foreground-muted: #999d99; /* 4.56:1 worst case */
+  /* Same reasoning as the light theme: aliased to --foreground-muted so it can
+     never fall below AA. The previous darker value measured 3.43:1 as text. */
+  --foreground-faint: #999d99;
+
+  /* Hairlines read as light-on-dark here, not dark-on-light. */
+  --border: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.18);
+
+  --primary: #54aba1; /* ink label 7.1:1 */
+  --primary-hover: #69b5ac;
+  --primary-soft: #0c2c28;
+  --primary-strong: #51aaa0; /* teal text, 4.54:1 worst case */
+  --primary-foreground: #0b0f0b;
+
+  --success: #67a890;
+  --success-soft: #0d2a20;
+  --warning: #c19260;
+  --warning-soft: #2e1f0c;
+  --danger: #d7868d;
+  --danger-soft: #331519;
+  --info: #829fbd;
+  --info-soft: #14212e;
+
+  /* Elevation cannot rely on shadow against a dark canvas — surfaces separate
+     by lightness instead, so shadows only deepen the edge. */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4), 0 4px 12px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 2px 4px rgba(0, 0, 0, 0.4), 0 12px 32px rgba(0, 0, 0, 0.35);
+
+  /* shadcn compatibility — same remapping as the light theme. */
+  --background: var(--canvas);
+  --card: var(--surface);
+  --card-foreground: var(--foreground);
+  --popover: var(--surface);
+  --popover-foreground: var(--foreground);
+  --secondary: var(--surface-muted);
+  --secondary-foreground: var(--foreground);
+  --muted: var(--surface-muted);
+  --muted-foreground: var(--foreground-muted);
+  --accent: var(--primary-soft);
+  --accent-foreground: var(--primary-strong);
+  --destructive: var(--danger);
+  --destructive-foreground: #1a0c0e;
+  --success-foreground: #0b1a14;
+  --warning-foreground: #1d1305;
+  --input: var(--border-strong);
+  --ring: var(--primary);
+
+  --sidebar: var(--canvas);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: var(--primary-soft);
+  --sidebar-accent-foreground: var(--primary-strong);
+  --sidebar-border: transparent;
+  --sidebar-ring: var(--ring);
+}
+
+@theme inline {
+  --font-sans:
+    var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+  /* Landing and first-run moments only (see .text-editorial). */
+  --font-serif: var(--font-orion-serif), ui-serif, Georgia, serif;
+
+  /* Orion surfaces */
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-surface-strong: var(--surface-strong);
+  --color-foreground-muted: var(--foreground-muted);
+  --color-foreground-faint: var(--foreground-faint);
+  --color-border-strong: var(--border-strong);
+
+  --color-primary-soft: var(--primary-soft);
+  --color-primary-strong: var(--primary-strong);
+  --color-primary-hover: var(--primary-hover);
+  --color-success-soft: var(--success-soft);
+  --color-warning-soft: var(--warning-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+
+  /* shadcn palette */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-muted: var(--primary-soft);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  /* shadcn's rounded-sm/md/lg/xl, rebased onto the Orion control radius. */
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-canvas text-foreground antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+
+  /* Editorial hierarchy: type establishes rank before boxes and borders do.
+     Weight stays light as size grows — the Ramp/Scale finding. */
+  .text-display {
+    font-size: var(--text-display);
+    font-weight: 420;
+    line-height: 1.02;
+    letter-spacing: -0.022em;
+  }
+
+  /**
+   * The serif moment. Atlas Labs (atlaslabs.id) sets its hero in Libre
+   * Baskerville at weight 400 with -0.025em and uses the serif exactly twice on
+   * the entire page. Orion takes that restraint.
+   *
+   * Permitted: landing hero, first-run and empty-state headlines.
+   * Forbidden: operational interfaces, forms, tables, dense workflows.
+   */
+  .text-editorial {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    letter-spacing: -0.025em;
+    line-height: 1.08;
+  }
+  .text-title-xl {
+    font-size: var(--text-3xl);
+    font-weight: 440;
+    line-height: 1.1;
+    letter-spacing: -0.018em;
+  }
+  .text-title {
+    font-size: var(--text-2xl);
+    font-weight: 450;
+    line-height: 1.18;
+    letter-spacing: -0.015em;
+  }
+  .text-title-sm {
+    font-size: var(--text-xl);
+    font-weight: 460;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+  }
+
+  /* Visible focus everywhere — accessibility floor, do not remove. */
+  :focus-visible {
+    @apply outline-ring outline-2 outline-offset-2;
+  }
+}
+
+@layer utilities {
+  /* Motion that explains state. Durations come from tokens so a single change
+     retunes the whole product. */
+  .transition-orion {
+    transition-duration: var(--motion-fast);
+    transition-timing-function: var(--motion-ease);
+  }
+  .transition-orion-panel {
+    transition-duration: var(--motion-panel);
+    transition-timing-function: var(--motion-ease);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
